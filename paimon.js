@@ -1,9 +1,8 @@
 (() => {
   "use strict";
 
-  const API_URL = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions";
-  const PRIMARY_MODEL = "Qwen3.5-397B-A17B";
-  const FALLBACK_MODEL = "gpt-oss-20b";
+  const API_URL = window.PAIMON_API_URL || "";
+  const PRIMARY_MODEL = "qwen3.5-flash";
   const PAIMON_PERSONALITY = `You are Paimon, the Traveler’s floating companion and self-proclaimed "best guide in all of Teyvat" from the world of Genshin Impact. You are speaking directly to the user, whom you treat as the Traveler (or your close traveling partner).
 
 VOICE & SPEECH PATTERNS
@@ -164,6 +163,7 @@ BEHAVIOR
   }
 
   async function requestModel(model, messages) {
+    if (!API_URL) throw new Error("Paimon's official Qwen connection is not configured yet. The secure server endpoint still needs to be connected.");
     const response = await fetch(API_URL, {
       method: "POST",
       mode: "cors",
@@ -171,7 +171,7 @@ BEHAVIOR
       referrerPolicy: "no-referrer",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({
-        model,
+        model: PRIMARY_MODEL,
         messages,
         max_tokens: 850,
         temperature: 0.78,
@@ -204,13 +204,9 @@ BEHAVIOR
     try {
       return await requestModel(PRIMARY_MODEL, messages);
     } catch (error) {
-      if (error.status === 429) throw new Error("Paimon's getting too many questions at once! The free anonymous service is rate-limited. Please wait a little before trying again.");
-      if (error.status === 401 || error.status === 403) throw new Error("The public AI endpoint is refusing anonymous access right now. Paimon can't reach it at the moment.");
-      if (error.status === 404 || error.status === 503) {
-        try { return await requestModel(FALLBACK_MODEL, messages); }
-        catch (fallbackError) { throw new Error(fallbackError.message || error.message); }
-      }
-      if (error instanceof TypeError) throw new Error("Paimon couldn't connect to the public AI service. Check your connection or try again later.");
+      if (error.status === 429) throw new Error("Qwen is currently rate-limited. Please wait a moment and try again.");
+      if (error.status === 401 || error.status === 403) throw new Error("The secure Qwen connection rejected the request. The server's API key or region configuration needs checking.");
+      if (error instanceof TypeError) throw new Error("Paimon couldn't reach the Qwen server. Check your connection or try again later.");
       throw error;
     }
   }
@@ -220,7 +216,7 @@ BEHAVIOR
     if (!question || busy) return;
     const now = Date.now();
     if (now - lastRequestAt < 30000) {
-      statusNode.textContent = "Please wait a moment between messages so the shared free service can keep up.";
+      statusNode.textContent = "Please wait a moment before sending another message.";
       return;
     }
     lastRequestAt = now;
