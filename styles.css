@@ -35,3 +35,6 @@ html[data-theme="light"] .quest-check{color:#53677f}
 .source-notes a{color:var(--blue);text-decoration:none}
 .source-notes a:hover{text-decoration:underline}
 @media(max-width:700px){.theme-toggle{padding:7px 9px}.theme-label{display:none}.topbar nav{gap:10px}}
+
+.quest-source{display:inline-block;margin-top:9px;color:var(--blue);font-size:10px;text-decoration:none}
+.quest-source:hover{text-decoration:underline}
