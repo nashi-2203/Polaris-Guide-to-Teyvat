@@ -536,6 +536,177 @@ const QUEST_STEP_GUIDES = {
   "Enter the ruins and cross the bubble traps; keep moving when the temporary platforms begin to collapse.",
   "Reach the final chamber and fight the Abyss Herald to complete the quest."
  ]
+ ,
+ "the-crane-returns-on-the-wind":[
+  "Travel to Liyue Harbor and speak with the marked NPCs about the Jade Chamber's return.",
+  "Meet Shenhe and accompany her through the preparations for the construction project.",
+  "Collect the materials requested by the artisans and deliver them to the marked locations.",
+  "Help the group resolve the issues affecting the construction work, following each new marker.",
+  "Travel to the designated mountain area and gather the materials needed for the final preparations.",
+  "Return to Liyue Harbor and attend the reopening of the Jade Chamber.",
+  "Join the defense against the incoming threat and complete the final combat sequence."
+ ],
+ "the-immovable-god-and-the-eternal-euthymia":[
+  "Speak with Katheryne in Liyue Harbor and board the ship bound for Inazuma.",
+  "Arrive at Ritou and meet the officials; complete the local introduction and obtain permission to leave the port.",
+  "Meet Thoma and explore Inazuma City, visiting the marked locations and speaking with the residents.",
+  "Witness the Vision Hunt Decree ceremony, then escape the confrontation and follow the escape route.",
+  "Travel to the resistance's base on Watatsumi Island and meet Sangonomiya Kokomi and Gorou.",
+  "Train with the resistance and complete the combat and target-practice tasks.",
+  "Travel to the front line at Nazuchi Beach and help the resistance repel the Shogunate forces.",
+  "Meet the key resistance members and follow the quest marker to the next confrontation."
+ ],
+ "stillness-the-sublimation-of-shadow":[
+  "Meet the resistance at the designated camp and speak with Teppei.",
+  "Complete the patrol and training tasks assigned by the resistance officers.",
+  "Travel with the group to the front line and defeat the Shogunate soldiers.",
+  "Investigate the strange changes affecting the resistance members and follow the clues to the supply route.",
+  "Track the source of the Delusion distribution and infiltrate the Fatui facility.",
+  "Defeat the enemies inside the factory and deactivate the mechanisms blocking the route.",
+  "Return to the resistance camp, then travel to Tenshukaku when the quest directs you.",
+  "Confront the Raiden Shogun and complete the escape sequence."
+ ],
+ "omnipresence-over-mortals":[
+  "Return to Inazuma City and meet the contacts indicated by the quest marker.",
+  "Travel to the designated locations and help the resistance members prepare their operation.",
+  "Meet the resistance forces and advance toward the Shogunate stronghold.",
+  "Defeat the guards and proceed through Tenshukaku to confront the Raiden Shogun.",
+  "Complete the required boss encounter and follow the story sequence that follows.",
+  "Travel to the Grand Narukami Shrine and speak with Yae Miko.",
+  "Enter the Plane of Euthymia and complete the final confrontation.",
+  "Return to Inazuma City and speak with the marked characters to conclude the act."
+ ],
+ "requiem-of-the-echoing-depths":[
+  "Meet Katheryne in Liyue Harbor and travel to The Chasm to speak with the investigation team.",
+  "Enter the Underground Mines and follow the marker to meet Dainsleif.",
+  "Investigate the ruins and activate the mechanisms that open the sealed route.",
+  "Follow the Abyss Order's traces through the underground chambers and defeat the enemies guarding the path.",
+  "Inspect the strange devices and continue deeper into the ruins with Dainsleif.",
+  "Defeat the Abyss Herald and complete the chamber's mechanism sequence.",
+  "Follow the final clues and speak with Dainsleif to finish the investigation."
+ ],
+ "perilous-trail":[
+  "Meet the group at the entrance to The Chasm and enter the Underground Mines.",
+  "Investigate the disturbance and follow the group into the newly opened domain.",
+  "Complete the domain's combat rooms; use the room mechanisms to change the layout and reach the next area.",
+  "After each domain section, speak with the characters at the temporary camp and follow their dialogue.",
+  "Enter the next domain configuration and solve its rotating-room and route puzzles.",
+  "Complete the final combat encounter and follow the sequence involving the Fantastic Compass.",
+  "Escape the collapsing space and speak with the group to conclude the interlude."
+ ],
+ "through-mists-of-smoke-and-forests-dark":[
+  "Travel to the marked location near the Chasm and follow the route into Sumeru.",
+  "Meet the forest ranger and follow the path toward Gandharva Ville.",
+  "Help the ranger deal with the immediate danger, then travel with the group to the forest settlement.",
+  "Meet Tighnari and Collei and follow their instructions around Gandharva Ville.",
+  "Travel to Sumeru City and meet the marked Akademiya contacts.",
+  "Follow the investigation through the city and the surrounding rainforest, completing the indicated encounters.",
+  "Continue to the next marked settlement and follow the story sequence that introduces the Sabzeruz preparations."
+ ],
+ "the-morn-a-thousand-roses-brings":[
+  "Attend the Sabzeruz Festival preparations and speak with the marked residents in Sumeru City.",
+  "Follow Dehya and Dunyarzad through the festival activities and complete the requested errands.",
+  "When the day repeats, investigate the clues and record the details that differ between loops.",
+  "Question the marked people and compare their accounts to identify the repeated-day pattern.",
+  "Use the knowledge gained from previous loops to choose the correct dialogue and investigation options.",
+  "Follow the trail to the Akademiya and confront the people responsible for the Samsara.",
+  "Complete the final escape and return to the city to conclude the festival sequence."
+ ],
+ "dreams-emptiness-deception":[
+  "Meet the marked contacts in Sumeru City and prepare to travel to the desert.",
+  "Follow the investigation into the Akademiya's plan and speak with the informants at the marked locations.",
+  "Travel to the desert and meet the Eremites involved in the operation.",
+  "Complete the infiltration tasks and gather the information requested by the group.",
+  "Follow the clues to the desert settlement and investigate the situation surrounding the village.",
+  "Return to the Akademiya's network and continue the plan to expose the sages.",
+  "Complete the escape and combat sequences as the plan begins to unravel."
+ ],
+ "king-des hret-and-the-three-magi":[
+  "Travel to Aaru Village and meet the marked members of the group.",
+  "Follow the route into the desert ruins and investigate the first mechanisms.",
+  "Use the Scarlet Sand Slate to access sealed devices and open the routes deeper into the ruins.",
+  "Explore the underground chambers, activate the mechanisms, and follow the quest markers to the next structure.",
+  "Meet the Eremites and investigate the clues connected to the ancient project.",
+  "Complete the ruin challenges and return to the surface when directed.",
+  "Travel to the next marked ruin and follow the story sequence to conclude the act."
+ ],
+ "akasha-pulses-the-kalpa-flame-rises":[
+  "Return to Sumeru City and meet the group to begin the plan against the Akademiya sages.",
+  "Complete the preparation tasks with the marked characters around the city.",
+  "Travel to the designated locations and activate the devices needed for the operation.",
+  "Infiltrate the Akademiya and follow the route through the restricted areas.",
+  "Complete the combat encounters and the sequence involving the Akasha terminal.",
+  "Enter the Sanctuary of Surasthana and complete the confrontation with the Akademiya's plan.",
+  "Follow the final story sequence and speak with the marked characters after the crisis."
+ ],
+ "inversion-of-genesis":[
+  "Travel to the marked location in Sumeru City and meet the person involved in the investigation.",
+  "Follow the clues connected to the Irminsul records and visit the designated locations.",
+  "Enter the memory sequence and follow the path through the altered recollections.",
+  "Complete the domain encounters and speak with the figures who appear in the memory.",
+  "Return to the real world and continue the investigation with Nahida.",
+  "Follow the final sequence at Irminsul and complete the dialogue choices to conclude the interlude."
+ ],
+ "caribert":[
+  "Meet Dainsleif at the designated location near Sumeru and follow him to the abandoned house.",
+  "Investigate the house and collect the clues from the rooms.",
+  "Prepare the medicine and follow the instructions given by the people inside the house.",
+  "Return to the house after the required time and continue the conversation.",
+  "Follow the masked figure into the forest and investigate the strange events.",
+  "Enter the domain and complete the combat and exploration sequence.",
+  "Return to Dainsleif and complete the final conversation."
+ ],
+ "prelude-of-blancheur-and-noirceur":[
+  "Travel from Romaritime Harbor toward the Court of Fontaine and meet the marked guide.",
+  "Follow the route into the city and speak with the residents indicated by the quest marker.",
+  "Meet Lyney and Lynette, then attend the performance at the opera house.",
+  "Investigate the incident at the opera house and examine the marked evidence.",
+  "Follow the clues through the Court of Fontaine and complete the first investigation sequence.",
+  "Speak with the marked characters after the trial to conclude the opening act."
+ ],
+ "as-light-rain-falls-without-reason":[
+  "Meet the marked contact in the Court of Fontaine and continue the investigation with Navia.",
+  "Travel to the locations connected to the case and interview the witnesses.",
+  "Follow the investigation to Poisson and help the group search the affected area.",
+  "Defeat the enemies at the marked site and inspect the evidence left behind.",
+  "Return to the Court of Fontaine and attend the trial at the Opera Epiclese.",
+  "Present the evidence in the order requested by the trial sequence and respond to the contradictions.",
+  "Follow the aftermath of the verdict and speak with the marked characters."
+ ],
+ "to-the-stars-shining-in-the-depths":[
+  "Meet the marked characters in the Court of Fontaine and follow the investigation into the Fortress of Meropide.",
+  "Enter the Fortress and complete the registration and orientation tasks.",
+  "Meet the contacts in the dormitory and production zones, then follow the daily routine instructions.",
+  "Earn the required coupons through the marked activities and complete the requested work shifts.",
+  "Investigate the restricted areas and follow the clues about the strange events in the Fortress.",
+  "Meet the group at the designated location and complete the escape and combat sequence.",
+  "Return to the surface and continue the story with the Fontaine investigation team."
+ ],
+ "cataclysms-quickening":[
+  "Meet the marked characters and follow the next lead connected to the prophecy.",
+  "Travel to the designated location and investigate the evidence left by the previous events.",
+  "Enter the Fortress of Meropide and follow the route through the restricted areas.",
+  "Complete the required stealth and exploration sections, using the marked mechanisms to proceed.",
+  "Meet the allies at the designated location and follow the story sequence toward the next revelation.",
+  "Return to the Court of Fontaine and speak with the marked characters to conclude the act."
+ ],
+ "masquerade-of-the-guilty":[
+  "Meet the marked characters and follow the final preparations for the trial.",
+  "Travel to the Opera Epiclese and complete the investigation sequence before the hearing.",
+  "Attend the trial and present the evidence when prompted, following the deduction sequence.",
+  "Follow the clues through the underwater and submerged areas connected to the prophecy.",
+  "Travel to the designated locations and complete the combat encounters tied to the crisis.",
+  "Return to the Opera Epiclese and follow the final performance and trial sequence.",
+  "Complete the final confrontation and speak with the key characters after the prophecy is resolved."
+ ],
+ "bedtime-story":[
+  "Meet Dainsleif at the marked location and follow his investigation into the latest Abyss activity.",
+  "Travel to the designated settlement and speak with the people connected to the incident.",
+  "Follow the clues through the marked locations and investigate the unusual events.",
+  "Enter the domain and complete its exploration and combat encounters.",
+  "Meet Dainsleif again and follow the final sequence connected to the sibling.",
+  "Return to the surface and speak with the marked characters to conclude the chapter."
+ ]
 };
 function getQuestSteps(q){
  return QUEST_STEP_GUIDES[q.id] || null;
