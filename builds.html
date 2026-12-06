@@ -86,10 +86,10 @@
       const rows=characters.filter(c=>(r==="all"||c.region===r)&&(c.name.toLowerCase().includes(q)||c.region.toLowerCase().includes(q)));
       count.textContent=rows.length+" of "+characters.length+" characters";
       grid.innerHTML=rows.map(c=>{
-        const fallback="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
         const img="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
         const href="build-entry.html?character="+encodeURIComponent(c.slug||slugify(c.name));
-        return '<a class="build-card" href="'+href+'" aria-label="Open '+c.name+' build reference"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+c.name+' portrait" onerror="this.parentElement.style.display=\\'none\\'"></span><span class="build-card-copy"><span class="build-name">'+c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open Polaris guide →</span></span></a>';").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open build guide ↗</span></span></a>';
+        const safeName=c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+        return '<a class="build-card" href="'+href+'" aria-label="Open '+safeName+' build reference"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+safeName+' portrait" onerror="this.parentElement.style.display=\\'none\\'"></span><span class="build-card-copy"><span class="build-name">'+safeName+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open Polaris guide →</span></span></a>';
       }).join("");
       empty.hidden=rows.length!==0;
     }
