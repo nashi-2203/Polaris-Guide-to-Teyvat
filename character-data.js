@@ -129,7 +129,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Snezhnayan hunter whose released character material connects him with the northern wilderness and the people who live beyond the major cities. His profile and Version 7.0 appearances establish his work and personal ties; details not stated in released story material remain open."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Off-field Electro healer / support"
   },
   "amber": {
     "name": "Amber",
@@ -1247,7 +1248,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A member of the Lightkeepers whose duties place him on the front line of Nod-Krai's struggle against threats tied to the region's ancient powers. His profile and released quests establish his affiliations and role in the crisis; details not yet disclosed in game remain unknown."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Off-field Geo and Lunar-Crystallize support"
   },
   "ineffa": {
     "name": "Ineffa",
@@ -1785,7 +1787,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Snowland Fae associated with the augury traditions and the people of Nod-Krai. Her released character material identifies her nature and role in the region's lunar mysteries. Her connections and personal history should be read alongside the quests and profile stories that introduce her."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Bow.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Off-field Geo sub-DPS / healer / Lunar-Crystallize support"
   },
   "lisa": {
     "name": "Lisa",
@@ -1830,7 +1833,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A veteran of Mondstadt's Fifth Company whose service includes an expedition to Nod-Krai. His released profile and story appearances establish his military experience, his place among the Knights, and his ties to the wider northern campaign."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "On-field Cryo DPS / driver"
   },
   "lynette": {
     "name": "Lynette",
@@ -1962,7 +1966,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A specialist of Snezhnaya's Royal Energy Commission and an optimistic scientist willing to challenge the Heavenly Principles. Version 7.2 places him at the center of investigations into the Holy Soil phenomenon and the strange energy affecting the northern territories."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Electro Stellar-Conduct main DPS / sub-DPS"
   },
   "mona": {
     "name": "Mona",
@@ -2181,7 +2186,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "Nicole Reeyn, known as N of the Hexenzirkel, is a Memory-Witch whose nature and long history connect her to the witches' gatherings and the ancient mysteries of Teyvat. Her released profile material identifies her as one of the surviving beings from an earlier age and a guide who communicates through unusual means."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Pyro shielder / ATK buffer"
   },
   "nilou": {
     "name": "Nilou",
@@ -2255,7 +2261,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Snezhnayan prima ballerina whose released profile connects her artistic career to the political and personal histories of the Fatui. Her character material includes links to figures from the nation's past; the archive distinguishes confirmed revelations from unresolved details."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Off-field Cryo Stellar support / sub-DPS"
   },
   "ororon": {
     "name": "Ororon",
@@ -2300,7 +2307,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Mondstadt Witch Hunter who was raised in Nod-Krai and whose released story connects her to Descartes and the wider witch-hunting history. Her profile and quest appearances establish her role and affiliations; any further claims require direct in-game confirmation."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Off-field Anemo support"
   },
   "qiqi": {
     "name": "Qiqi",
@@ -2461,7 +2469,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "The Marionette, one of the Eleven Fatui Harbingers. Her work and identity are closely tied to automata and mechanical research. Her released story appearances establish her place within the Fatui and the larger Snezhnayan conflict; details not yet disclosed in character stories remain open."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Claymore.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "On-field Cryo Stellar-Conduct DPS"
   },
   "sayu": {
     "name": "Sayu",
@@ -2796,7 +2805,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Major of the Armory Palace and a disciplined officer assigned to oversee Mitya's safety. Version 7.2 establishes his military service, his background as the son of a miner, and the close professional bond that links him to Mitya."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Electro support / shielder"
   },
   "varka": {
     "name": "Varka",
@@ -2812,7 +2822,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "The Grand Master of the Knights of Favonius and Knight of Boreas. Varka leads the expedition away from Mondstadt, and his reputation as the nation's strongest knight is balanced by his informal manner and deep trust in his fellow knights."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Claymore.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "On-field Anemo DPS"
   },
   "venti": {
     "name": "Venti",
@@ -2857,7 +2868,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A commander of the Druzhna whose released profile connects her to Vila and to Snezhnaya's military and civic structures. Her role in the northern story is established by Version 7.1 material; further personal history is included only when explicitly disclosed."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Stellar Swirl main DPS"
   },
   "vodyanitsa": {
     "name": "Vodyanitsa",
@@ -2873,7 +2885,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A Snezhnayan character introduced in Version 7.1 whose released profile and story appearances establish her place in the nation's current events. This entry records confirmed character and quest information without inferring details that the game has not revealed."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Hydro support / healer"
   },
   "wanderer": {
     "name": "Wanderer",
@@ -3353,7 +3366,8 @@ window.POLARIS_CHARACTER_DATA = {
       "summary": "A figure connected to Liyue's adeptal traditions and the region's older history, introduced as a playable character in Version 7.2. Her released profile and quest material define her known identity and role; this archive does not add unsourced claims about her past."
     },
     "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
-    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
+    "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+    "role": "Geo Lunar-Crystallize DPS"
   },
   "traveler-aether": {
     "name": "Aether",
