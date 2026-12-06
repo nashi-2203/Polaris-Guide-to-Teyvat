@@ -27,3 +27,14 @@ Progress is stored in the current browser on the current device. It is not synce
 ## Credits
 
 Genshin Impact is a game by HoYoverse. Polaris Guide to Teyvat is an independent fan-made project and is not affiliated with or endorsed by HoYoverse.
+
+## Cloudflare deployment
+
+Deploy this repository as a Cloudflare Pages project (not a regular Worker) so the root-level static site and `functions/api/paimon.js` are deployed together.
+
+- Build command: `echo "No build step required"`
+- Build output directory: `.`
+- Deploy command: `npx wrangler pages deploy . --project-name polaris-guide-to-teyvat`
+- Preview deploy command: `npx wrangler pages deploy . --project-name polaris-guide-to-teyvat --branch "$WORKERS_CI_BRANCH"`
+
+The Pages project must already exist in the Cloudflare account, and the `GEMINI_API_KEY` secret must be configured for that Pages project for Paimon API requests to work.
