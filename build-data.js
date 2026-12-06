@@ -29,4 +29,62 @@ teams:[
 farming:{talents:["Teachings / Guide / Philosophies of Justice — talent books (Tuesday, Friday, Sunday)","Lightless Mass — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Varunada Lazurite — Hydro gemstones","Water That Failed to Transcend — normal boss material","Lakelight Lily — Fontaine local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
 source:{name:"Genshin Track — Furina Build Guide",url:"https://genshintrack.com/dashboard/guides/furina",updated:"3 September 2026",accessed:"6 December 2026"},
 note:"Build choices, rankings, stat ranges, and team suggestions are community recommendations, not official HoYoverse instructions. They may change as the game is updated."
-}};
+},
+noelle:{
+name:"Noelle",rarity:4,element:"Geo",weapon:"Claymore",role:"On-field Geo DPS / shielder / healer",
+overview:"Noelle is a DEF-scaling Geo character who combines on-field damage with shielding and party healing. Her Burst converts her attacks to Geo, expands their reach, and converts DEF into additional ATK. While her Skill shield is active, her attacks can heal the whole party.",
+playstyle:"Use her Skill for protection, then activate her Burst and stay on field to deal Geo damage while restoring party HP through her attacks. Her Burst uptime depends on team Energy generation, so include Geo teammates or other reliable particle support where possible.",
+weapons:[
+{name:"Redhorn Stonethresher",rank:"Best-in-slot",type:"5★ · CRIT DMG",note:"Its DEF bonus and DEF-based Normal and Charged Attack damage directly support Noelle's kit."},
+{name:"Serpent Spine",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"A strong damage weapon with stacking damage bonuses, though taking hits can reduce its stacks."},
+{name:"Whiteblind",rank:"Free-to-play craftable",type:"4★ · DEF",note:"A reliable craftable choice that builds ATK and DEF stacks from Normal and Charged Attack hits."}],
+artifacts:[
+{name:"Husk of Opulent Dreams",rank:"Recommended · 4-piece",bonus:"2-piece: DEF +30%. 4-piece: builds Curiosity stacks that increase DEF and Geo DMG.",note:"A strong general set for a DEF-scaling Noelle who spends time on and off the field."},
+{name:"Night of the Sky's Unveiling",rank:"Lunar-Crystallize team option · 4-piece",bonus:"Provides Elemental Mastery and team Lunar Reaction bonuses when its conditions are met.",note:"Use when Noelle is built into a Lunar-Crystallize team rather than as a conventional Geo hypercarry."}],
+stats:{sands:"DEF%",goblet:"Geo DMG Bonus or DEF%",circlet:"CRIT Rate or CRIT DMG",substats:"DEF%, CRIT Rate, CRIT DMG, then enough Energy Recharge for reliable Burst uptime.",targets:"For a DPS build, around 2,000–2,400 DEF is a useful target. Aim roughly for 70–80% CRIT Rate on Husk, or 60–70% with the alternate Lunar set, and 140–200%+ CRIT DMG. Energy Recharge commonly falls around 110–150%, depending on teammates and particle generation."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Normal Attack is the main damage priority because her Burst-enhanced attacks use this talent. Burst is next because it increases the DEF-to-ATK conversion. Skill is mainly valued for its shield and healing utility.",targets:"Normal Attack 10 · Burst 10 · Skill around 8 for a high-investment DPS build."},
+constellations:[
+["C1","When both Skill and Burst are active, her attacks reliably trigger party healing."],
+["C2","Reduces Charged Attack Stamina cost and increases Charged Attack damage."],
+["C3","Raises her Elemental Skill level."],
+["C4","When her shield expires or breaks, it deals AoE Geo damage."],
+["C5","Raises her Elemental Burst level."],
+["C6","Greatly increases the DEF-to-ATK conversion during Burst and can extend its duration when she defeats enemies. This is a major DPS constellation."]],
+teams:[
+{name:"Noelle Hexerei",members:["Noelle — Main DPS","Durin — Sub-DPS","Albedo — Sub-DPS","Gorou — Support"],note:"A Geo-focused team pairing Noelle's field time with off-field damage and DEF/Geo support."},
+{name:"Noelle Lunar-Crystallize",members:["Noelle — Main DPS","Linnea — Sub-DPS","Columbina — Support","Gorou — Support"],note:"A Lunar-Crystallize direction. The source guide lists several flex replacements depending on which characters are available."},
+{name:"Noelle hypercarry",members:["Noelle — Main DPS","Furina — Sub-DPS","Xilonen — Support","Gorou — Support"],note:"A conventional hypercarry-style setup; ensure Noelle has enough Energy and Furina's HP drain is managed through healing."}],
+farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent books (Tuesday, Friday, Sunday)","Dvalin's Claw — weekly boss material","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"],ascension:["Prithiva Topaz — Geo gemstones","Basalt Pillar — normal boss material","Valberry — Mondstadt local specialty","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"]},
+source:{name:"Genshin Track — Noelle Build Guide",url:"https://genshintrack.com/dashboard/guides/noelle",updated:"9 September 2026",accessed:"6 December 2026"},
+note:"The guide distinguishes C6 DPS Noelle from a more general shielder/healer build. These are community recommendations, not official HoYoverse instructions."
+},
+arlecchino:{
+name:"Arlecchino",rarity:5,element:"Pyro",weapon:"Polearm",role:"On-field Pyro DPS",
+overview:"Arlecchino is an on-field Pyro damage dealer whose enhanced Normal Attacks consume Bond of Life. Her Skill marks enemies, and collecting those marks with a Charged Attack grants Bond of Life. During combat, her Burst is her only way to heal herself, so defensive support is especially valuable.",
+playstyle:"Apply Blood-Debt Directives with Skill, allow them to strengthen, then use a Charged Attack to collect them and gain Bond of Life. Use enhanced Normal Attacks to deal Pyro damage. Keep her Burst available as an emergency heal and reset tool; teammates cannot heal her during combat.",
+weapons:[
+{name:"Crimson Moon's Semblance",rank:"Signature / best-in-slot",type:"5★ · CRIT Rate",note:"The signature polearm synergizes with Bond of Life and grants additional damage while the effect is active."},
+{name:"Staff of the Scarlet Sands",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"A strong alternative that converts Elemental Mastery into ATK and rewards Elemental Skill hits."},
+{name:"Ballad of the Fjords",rank:"Battle Pass alternative",type:"4★ · CRIT Rate",note:"Provides Elemental Mastery when the team contains at least three different elements, making it useful in reaction teams."},
+{name:"White Tassel",rank:"Accessible free-to-play option",type:"3★ · CRIT Rate",note:"A practical early investment that increases Normal Attack damage, the core of her usual damage pattern."}],
+artifacts:[
+{name:"Fragment of Harmonic Whimsy",rank:"Recommended · 4-piece",bonus:"2-piece: ATK +18%. 4-piece: increases damage when Bond of Life changes, stacking up to three times.",note:"Designed around Arlecchino's Bond of Life mechanic and her frequent damage-state changes."},
+{name:"Gladiator's Finale",rank:"Alternative · 4-piece",bonus:"2-piece: ATK +18%. 4-piece: increases Normal Attack damage for Sword, Claymore, and Polearm users.",note:"A useful alternative if it has substantially better substats."}],
+stats:{sands:"ATK% (EM can work in Vaporize or Melt teams)",goblet:"Pyro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%, and Elemental Mastery when playing Vaporize or Melt.",targets:"A general target is around 1,800–2,200 ATK, 70–80% CRIT Rate, and 160–220% CRIT DMG. Reaction-focused teams can aim for roughly 200–300 Elemental Mastery. She generally has low Energy needs at C0."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Normal Attack is the clear first priority because it drives most of her damage. Burst is second for damage and emergency healing utility. Skill is third for most builds.",targets:"Normal Attack 10 · Burst around 8 · Skill around 6 as a baseline high-value investment."},
+constellations:[
+["C1","Improves enhanced Normal Attack damage and gives stronger resistance to interruption."],
+["C2","Blood-Debt marks become stronger immediately; collecting one also triggers a powerful AoE Pyro hit and boosts resistance."],
+["C3","Raises her Normal Attack talent level."],
+["C4","Collecting a mark restores Energy and reduces Burst cooldown."],
+["C5","Raises her Elemental Burst talent level."],
+["C6","Improves Burst damage based on Bond of Life and grants additional CRIT stats after using Skill."]],
+teams:[
+{name:"Arlecchino Melt",members:["Arlecchino — Main DPS","Citlali — Support","Xilonen — Support","Bennett — Support"],note:"A Melt-oriented option; the source guide lists Sucrose or Kazuha as possible alternatives to Xilonen."},
+{name:"Arlecchino Overload",members:["Arlecchino — Main DPS","Durin — Sub-DPS","Fischl — Sub-DPS","Chevreuse — Support"],note:"An Overload team built around Electro application and Chevreuse's reaction support."},
+{name:"Arlecchino Vaporize",members:["Arlecchino — Main DPS","Xingqiu — Sub-DPS","Sucrose — Support","Bennett — Support"],note:"A familiar reaction team using Hydro application, grouping/resistance reduction, and ATK/healing support."}],
+farming:{talents:["Teachings / Guide / Philosophies of Order — talent books (Wednesday, Saturday, Sunday)","Fading Candle — weekly boss material","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Fragment of a Golden Melody — normal boss material","Rainbow Rose — Fontaine local specialty","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"]},
+source:{name:"Genshin Track — Arlecchino Build Guide",url:"https://genshintrack.com/dashboard/guides/arlecchino",updated:"19 August 2026",accessed:"6 December 2026"},
+note:"Arlecchino cannot receive healing from teammates during combat; plan defensive support and use her Burst when self-healing is needed. These are community recommendations, not official HoYoverse instructions."
+}
+};
