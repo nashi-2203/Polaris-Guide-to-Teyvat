@@ -730,4 +730,98 @@ farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent boo
 source:{name:"Genshin Track — Jean Build Guide",url:"https://genshintrack.com/dashboard/guides/jean",updated:"5 September 2026",accessed:"6 December 2026"},
 note:"Jean's standard healer build and Sunfire reaction build use different main stats. Sunfire uses Elemental Mastery, while general healing/support uses ATK and Energy Recharge. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+mona:{
+name:"Mona",recommendedLevel:80,rarity:5,element:"Hydro",weapon:"Catalyst",role:"Hydro support / Omen damage amplifier",
+overview:"Mona is a Hydro support who applies Omen with her Burst, increasing the damage enemies take for a short duration. Her Skill summons a taunting Phantom that deals Hydro damage. With the Hexerei party effect, her Normal and Charged Attacks can strengthen Vaporize reactions and extend Omen; she can also be built as a Burst or Charged Attack damage dealer.",
+playstyle:"Use Skill to apply Hydro and draw enemy attention, then cast Burst before the main damage dealer's high-damage window. Build Energy Recharge so Burst is ready on rotation. Choose Favonius Codex for team Energy or Thrilling Tales for an ATK-scaling carry.",
+weapons:[
+{name:"Favonius Codex",rank:"Best Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits and helps Mona and the team maintain Burst uptime."},
+{name:"Thrilling Tales of Dragon Slayers",rank:"Best ATK-buff option",type:"3★ · HP",note:"Switching from Mona grants the next character a substantial ATK buff."},
+{name:"Prototype Amber",rank:"Craftable support option",type:"4★ · HP",note:"Restores Energy to Mona and heals the party after Burst, adding sustain."},
+{name:"Oathsworn Eye",rank:"Event alternative",type:"4★ · ATK",note:"Skill use increases Energy Recharge for a duration. It is event-limited."}],
+artifacts:[
+{name:"Celestial Gift",rank:"Recommended · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: after Skill use, grants the party an Elemental DMG Bonus matching Mona's element; the Hexerei effect can upgrade this buff.",note:"The source guide recommends this as the strongest support option when Nicole is not already using it."},
+{name:"Noblesse Oblige",rank:"ATK-buff alternative · 4-piece",bonus:"2-piece: Elemental Burst DMG +20%. 4-piece: Burst use increases party ATK.",note:"Use when the party benefits from ATK and no other character carries Noblesse."},
+{name:"Tenacity of the Millelith",rank:"Skill-hit support option · 4-piece",bonus:"2-piece: HP +20%. 4-piece: Skill hits increase party ATK and Shield Strength.",note:"Can be used for its team buff when Mona's Phantom reliably hits enemies."}],
+stats:{sands:"Energy Recharge",goblet:"Hydro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"Energy Recharge, CRIT Rate, CRIT DMG, ATK%.",targets:"Energy Recharge is the main priority for reliable Burst uptime; exact needs depend on team and weapon. Build enough CRIT Rate to trigger Favonius Codex consistently. For a damage-focused Mona, increase CRIT and ATK after meeting her Energy requirement."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the core of her support kit because its level increases the Omen damage bonus. Skill is secondary for Hydro application and off-field damage. Normal Attack is low priority unless using an on-field build.",targets:"Normal Attack 1 · Skill 8 · Burst 10."},
+constellations:[
+["C1","Attacking Omen-affected enemies increases damage from several Hydro-related reactions, with stronger off-field reaction support under Hexerei."],
+["C2","Normal Attacks can trigger a free Charged Attack; Hexerei effects add Elemental Mastery support after Burst."],
+["C3","Increases her Elemental Burst level."],
+["C4","Attacks against Omen-affected enemies gain CRIT Rate; Hexerei characters also gain CRIT DMG."],
+["C5","Increases her Elemental Skill level."],
+["C6","Time spent in her special sprint increases her next Charged Attack damage; Hexerei effects further strengthen it."]],
+teams:[
+{name:"Mualani Vaporize",members:["Mualani — Main DPS","Mavuika — Sub-DPS","Xilonen — Support","Mona — Support"],note:"Xilonen can be replaced by Sucrose."},
+{name:"Varka Hexerei",members:["Varka — Main DPS","Mona — Support","Prune — Support","Vodyanitsa — Support"],note:"The source guide also lists Pyro, Electro, and Cryo variants with Durin, Fischl, Iansan, Nicole, or Citlali."},
+{name:"Vaporize support",members:["Hu Tao — Main DPS","Furina — Sub-DPS","Yelan — Sub-DPS","Mona — Support"],note:"Mona's Omen amplifies a damage window; make sure the rotation aligns with the short buff duration."}],
+farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent books (Tuesday, Friday, Sunday)","Ring of Boreas — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Varunada Lazurite — Hydro gemstones","Cleansing Heart — normal boss material","Philanemo Mushroom — Mondstadt local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
+source:{name:"Genshin Track — Mona Build Guide",url:"https://genshintrack.com/dashboard/guides/mona",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"Mona's Omen window is short, so rotation timing matters. The new Celestial Gift recommendation is Hexerei-dependent; use Noblesse or Tenacity when its conditions are a better fit. Recommendations are community guidance, not official HoYoverse instructions."
+},
+tighnari:{
+name:"Tighnari",recommendedLevel:90,rarity:5,element:"Dendro",weapon:"Bow",role:"On-field Dendro charged-shot DPS / Spread carry",
+overview:"Tighnari is an on-field Dendro damage dealer who uses his Skill to shorten the charge time of his next three fully charged arrows. His charged shots create homing Dendro arrows, and his Burst fires multiple homing arrows for additional damage. He is strongest in Quicken and Spread teams.",
+playstyle:"Use Skill to create the field and quickly fire three charged shots, then use Burst and rotate to off-field supports. Maintain Electro application for Spread and build Elemental Mastery alongside CRIT. Level 90 is valuable in Spread teams because reaction damage scales with character level.",
+weapons:[
+{name:"Hunter's Path",rank:"Signature / best-in-slot",type:"5★ · CRIT Rate",note:"Increases Elemental damage and converts Elemental Mastery into additional Charged Attack damage."},
+{name:"Aqua Simulacra",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides CRIT DMG and a damage bonus while opponents are nearby."},
+{name:"Polar Star",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Improves Skill and Burst damage and builds ATK stacks from different attack types."},
+{name:"The First Great Magic",rank:"5★ Charged Attack alternative",type:"5★ · CRIT DMG",note:"Increases Charged Attack damage and grants ATK stacks based on party elements."},
+{name:"Amos' Bow",rank:"5★ Charged Attack alternative",type:"5★ · ATK",note:"Increases Normal and Charged Attack damage, with a bonus for arrows travelling longer."},
+{name:"Jade Vista",rank:"4★ option",type:"4★ · Elemental Mastery",note:"A reaction-oriented bow option with Elemental Mastery."},
+{name:"Song of Stillness",rank:"Craftable option",type:"4★ · ATK",note:"Being healed temporarily increases damage dealt."},
+{name:"Windblume Ode",rank:"Event alternative",type:"4★ · Elemental Mastery",note:"Skill use temporarily increases ATK. It is event-limited."},
+{name:"Slingshot",rank:"Accessible option",type:"3★ · CRIT Rate",note:"A low-cost option that increases Normal and Charged Attack damage when arrows hit shortly after firing."}],
+artifacts:[
+{name:"Wanderer's Troupe",rank:"Recommended · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: increases Charged Attack damage for Bow and Catalyst users.",note:"A strong set for Tighnari's charged-shot damage."},
+{name:"Gilded Dreams",rank:"Reaction alternative · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: grants ATK or Elemental Mastery based on the party's elemental types after triggering a reaction.",note:"A strong Spread-oriented option depending on team elements and substats."}],
+stats:{sands:"Elemental Mastery or ATK%",goblet:"Dendro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, Elemental Mastery, Energy Recharge, ATK%.",targets:"Aim for around 70–80% CRIT Rate and 140–200% CRIT DMG. Around 200–400 Elemental Mastery is useful for reaction teams. ATK around 1,500–1,800 is reasonable. Energy Recharge can be around 140–160% for reliable Burst use, but varies by team."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Charged shots scale from Normal Attack and are his main damage source, so prioritize it. Burst is next and contributes significant damage. Skill is third because its main utility is reducing charged-shot time.",targets:"Normal Attack 10 · Skill 8 · Burst 9."},
+constellations:[
+["C1","Increases Charged Attack CRIT Rate."],
+["C2","Enemies inside his Skill field grant Tighnari Dendro DMG Bonus."],
+["C3","Increases his Elemental Burst level."],
+["C4","Using Burst grants party Elemental Mastery, with an additional bonus after triggering certain Dendro reactions."],
+["C5","Increases his Elemental Skill level."],
+["C6","Fully charged arrows charge faster and create an additional homing arrow with increased damage."]],
+teams:[
+{name:"Tighnari accessible",members:["Tighnari — Main DPS","Fischl — Sub-DPS","Xingqiu — Sub-DPS","Sucrose — Support"],note:"The source guide's accessible team; adjust Hydro application if it interferes with the Quicken aura."},
+{name:"Tighnari Quickbloom",members:["Tighnari — Main DPS","Furina — Sub-DPS","Lauma — Support","Kuki Shinobu — Support"],note:"Lauma can be replaced by Nahida, Dendro Traveler, or Kirara."},
+{name:"Tighnari Quicken",members:["Tighnari — Main DPS","Fischl — Sub-DPS","Nahida — Support","Sucrose — Support"],note:"Sucrose can be exchanged for Albedo or Nicole to activate Fischl's Hexerei passive."}],
+farming:{talents:["Teachings / Guide / Philosophies of Admonition — talent books (Monday, Thursday, Sunday)","The Meaning of Aeons — weekly boss material","Fungal Spores, Luminescent Pollen, Crystalline Cyst Dust — fungal drops"],ascension:["Nagadus Emerald — Dendro gemstones","Majestic Hooked Beak — normal boss material","Nilotpala Lotus — Sumeru local specialty","Fungal Spores, Luminescent Pollen, Crystalline Cyst Dust — fungal drops"]},
+source:{name:"Genshin Track — Tighnari Build Guide",url:"https://genshintrack.com/dashboard/guides/tighnari",updated:"2 October 2026",accessed:"6 December 2026"},
+note:"Tighnari's charged-shot build and Spread reaction stats are the focus here. Elemental Mastery and ATK Sands are both viable depending on weapon and team buffs. Recommendations are community guidance, not official HoYoverse instructions."
+},
+ororon:{
+name:"Ororon",recommendedLevel:90,rarity:4,element:"Electro",weapon:"Bow",role:"Off-field Electro sub-DPS / Nightsoul and Lunar-Charged support",
+overview:"Ororon is an off-field Electro damage dealer designed for Electro-Charged, Lunar-Charged, and Nightsoul teams. His Skill throws a bouncing Electro orb, while his Burst deals sustained off-field Electro damage. His kit also provides Energy support to teammates and himself.",
+playstyle:"Use Skill and Burst before switching to the on-field character. Trigger Electro-related reactions and Nightsoul effects to activate his team support. Build CRIT and enough Energy Recharge; Elemental Mastery is useful in Hyperbloom and Lunar-Charged but should not replace his main damage stats.",
+weapons:[
+{name:"Elegy for the End",rank:"Best team support option",type:"5★ · Energy Recharge",note:"Provides Energy Recharge and grants party ATK and Elemental Mastery after Skill or Burst hits build Sigils."},
+{name:"Chain Breaker",rank:"Craftable option",type:"4★ · ATK",note:"Grants ATK for each Natlan or different-element teammate; enough qualifying teammates also grant Elemental Mastery."},
+{name:"Song of Stillness",rank:"Craftable damage option",type:"4★ · ATK",note:"Being healed temporarily increases damage dealt, including while Ororon is off-field."},
+{name:"Fading Twilight",rank:"Event alternative",type:"4★ · Energy Recharge",note:"Cycles through three damage-bonus states as attacks hit opponents; it is event-limited."}],
+artifacts:[
+{name:"Scroll of the Hero of Cinder City",rank:"Recommended · 4-piece",bonus:"2-piece: restores Energy after a nearby Nightsoul Burst. 4-piece: grants Elemental DMG Bonus to elements involved in a reaction, with an additional bonus in Nightsoul's Blessing.",note:"The standard support set for his Nightsoul and reaction teams."},
+{name:"Noblesse Oblige",rank:"ATK-buff alternative · 4-piece",bonus:"2-piece: Elemental Burst DMG +20%. 4-piece: Burst use increases party ATK.",note:"Use when the team benefits from ATK and another teammate does not already carry Noblesse."}],
+stats:{sands:"ATK% or Energy Recharge",goblet:"Electro DMG Bonus or ATK%",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, Energy Recharge, ATK%; Elemental Mastery for Hyperbloom/Lunar-Charged.",targets:"If Ororon is the only Electro unit, aim for around 170–180% Energy Recharge; with another Electro teammate, around 120–140% may be enough. Aim for 70–80% CRIT Rate and 140–200% CRIT DMG, with roughly 1,800–2,000 ATK. Around 100–200 Elemental Mastery is useful in reaction teams but should not outrank CRIT."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is his main off-field damage source and should be prioritized. Skill is second for damage and Energy support. Character Level 90 is valuable in Electro and Lunar-Charged or Hyperbloom teams; Level 80 is acceptable in Overload-focused teams.",targets:"Normal Attack 1 · Skill 8 · Burst 10."},
+constellations:[
+["C1","Improves the effect of his bouncing Skill orb and its damage contribution."],
+["C2","Strengthens his Electro damage output through an additional Burst-related effect."],
+["C3","Increases his Elemental Burst level."],
+["C4","Improves the Energy support from his kit."],
+["C5","Increases his Elemental Skill level."],
+["C6","Triggering his A1 attack grants the active character stacking ATK and can trigger additional attacks."]],
+teams:[
+{name:"Mavuika Overload",members:["Mavuika — Main DPS","Ororon — Sub-DPS","Chevreuse — Support","Bennett — Support"],note:"The source guide also lists Rosaria/Iansan and Xingqiu/Kachina variations."},
+{name:"Ifa Lunar-Charged",members:["Ifa — Main DPS","Ineffa — Sub-DPS","Ororon — Sub-DPS","Columbina — Support"],note:"Ineffa can be replaced by Fischl or Aino if Columbina is present; Columbina can be replaced by several Hydro or Electro options if Ineffa is present."},
+{name:"Clorinde Overload",members:["Clorinde — Main DPS","Durin — Sub-DPS","Ororon — Sub-DPS","Chevreuse — Support"],note:"Durin can be replaced by Fischl, Thoma, Xiangling, or Mavuika; Nicole can be used in an alternate lineup."}],
+farming:{talents:["Teachings / Guide / Philosophies of Kindling — talent books (Tuesday, Friday, Sunday)","Lightless Silk String — weekly boss material","Juvenile Fang, Seasoned Fang, Tyrant's Fang — Saurian drops"],ascension:["Vajrada Amethyst — Electro gemstones","Mark of the Binding Blessing — normal boss material","Glowing Hornshroom — Natlan local specialty","Juvenile Fang, Seasoned Fang, Tyrant's Fang — Saurian drops"]},
+source:{name:"Genshin Track — Ororon Build Guide",url:"https://genshintrack.com/dashboard/guides/ororon",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"Ororon's Energy and Elemental Mastery requirements depend on team reactions and whether he is the only Electro unit. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
