@@ -29,7 +29,7 @@ Do not put the API key in GitHub, `paimon.js`, or any browser-visible configurat
 
 ## 3. Connect the website
 
-In `index.html`, set `window.PAIMON_API_URL` to the Worker URL plus `/chat/completions`, before `paimon.js` loads:
+In `index.html`, set `window.PAIMON_API_URL` to the Worker URL, before `paimon.js` loads:
 
 ```html
 <script>window.PAIMON_API_URL = "https://YOUR-WORKER-URL.workers.dev";</script>
