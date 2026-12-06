@@ -116,6 +116,17 @@ add("Fontaine","Character Story · Recommended Side Content","Story Quest","Igni
 add("Natlan","Character Story · Recommended Side Content","Story Quest","Sol Invictus","Mavuika's story provides additional context about Natlan and its Archon.","Recommended after the main Natlan conflict.","Spend a Story Key and meet the in-game unlock requirements.","https://teyvatica.com/story/order");
 add("Nod-Krai","Character Story · Recommended Side Content","Story Quest","Draco Rubedo Chapter","Durin's story explores his identity and the nature of the life he has been given.","Recommended during the Nod-Krai era, after meeting the character in the main story.","Spend a Story Key and meet the in-game unlock requirements.","https://teyvatica.com/story/order");
 
+const APP_BUILD_VERSION = "__BUILD_VERSION__";
+fetch("version.json?check=" + Date.now(), { cache: "no-store" })
+  .then(response => response.ok ? response.json() : null)
+  .then(remote => {
+    if (remote && remote.commit && remote.commit !== APP_BUILD_VERSION) {
+      const fresh = new URL(window.location.href);
+      fresh.searchParams.set("v", remote.commit);
+      window.location.replace(fresh.toString());
+    }
+  })
+  .catch(() => {});
 const $ = selector => document.querySelector(selector);
 const STORAGE_PROGRESS = "polaris-teyvat-completed";
 const STORAGE_THEME = "polaris-teyvat-theme";
