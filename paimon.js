@@ -118,7 +118,7 @@ BEHAVIOR
       if (record.title && question.toLowerCase().includes(record.title.toLowerCase())) score += 10;
       return { record, score };
     }).filter(item => item.score > 0).sort((a,b) => b.score-a.score);
-    return ranked.slice(0, 4).map(item => item.record);
+    return ranked.slice(0, 3).map(item => item.record);
   }
 
   function addMessage(role, text) {
@@ -167,22 +167,34 @@ BEHAVIOR
 
   async function requestModel(model, messages) {
     if (!API_URL) throw new Error("Paimon's Gemini endpoint is not configured. Set the Apps Script web app URL in paimon-config.js.");
-    const response = await fetch(API_URL, {
-      method: "POST",
-      mode: "cors",
-      credentials: "omit",
-      referrerPolicy: "no-referrer",
-      redirect: "follow",
-      headers: { "Content-Type": "text/plain;charset=utf-8", "Accept": "application/json" },
-      body: JSON.stringify({
-        model: PRIMARY_MODEL,
-        messages,
-        max_tokens: 600,
-        temperature: 0.7,
-        stream: false
-      })
-    });
-    const raw = await response.text();
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 45000);
+    let response;
+    let raw;
+    try {
+      response = await fetch(API_URL, {
+        method: "POST",
+        mode: "cors",
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        redirect: "follow",
+        signal: controller.signal,
+        headers: { "Content-Type": "text/plain;charset=utf-8", "Accept": "application/json" },
+        body: JSON.stringify({
+          model: PRIMARY_MODEL,
+          messages,
+          max_tokens: 600,
+          temperature: 0.7,
+          stream: false
+        })
+      });
+      raw = await response.text();
+    } catch (error) {
+      if (error.name === "AbortError") throw new Error("Gemini took too long to respond. Please try again.");
+      throw error;
+    } finally {
+      window.clearTimeout(timeout);
+    }
     let data;
     try { data = JSON.parse(raw); } catch { data = {}; }
     if (data?.error?.message) {
@@ -202,10 +214,10 @@ BEHAVIOR
     await ensureKnowledge();
     const matches = retrieve(question);
     const knowledge = matches.length
-      ? matches.map((item,index) => "["+(index+1)+"] "+item.type+" — "+item.title+"\n"+item.text.slice(0,1200)+"\nPolaris location: "+item.url).join("\n\n")
+      ? matches.map((item,index) => "["+(index+1)+"] "+item.type+" — "+item.title+"\n"+item.text.slice(0,1000)+"\nPolaris location: "+item.url).join("\n\n")
       : "No directly matching entry was found in the loaded Polaris knowledge base. Do not pretend the site confirms the answer. Explain that Polaris does not currently contain a verified answer, then answer from general knowledge only if you are confident and clearly label it as general knowledge.";
     const system = PAIMON_PERSONALITY + "\n\nPOLARIS KNOWLEDGE RULES\nPolaris Guide to Teyvat is your primary reference for Genshin Impact questions. Use the supplied local entries first. The entries below are retrieved from the website's own data; they are not live internet search results. Never invent facts or imply that an incomplete entry is complete. If a useful page is named, tell the Traveler which Polaris section to open. If the question is unrelated to Teyvat, answer it normally in Paimon's voice.\n\nCURRENT PAGE\n"+currentPageContext()+"\n\nRETRIEVED POLARIS INFORMATION\n"+knowledge;
-    const history = conversation.slice(0, -1).slice(-6);
+    const history = conversation.slice(0, -1).slice(-4);
     const messages = [{ role: "system", content: system }, ...history, { role: "user", content: question }];
     try {
       return await requestModel(PRIMARY_MODEL, messages);
@@ -276,4 +288,8 @@ BEHAVIOR
   input.addEventListener("keydown", event => {
     if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); submitMessage(); }
   });
+
+  // Load Polaris reference data while the page is idle, not after the first question.
+  // The first message can then reach Gemini without waiting for four data files.
+  ensureKnowledge().catch(() => {});
 })();
