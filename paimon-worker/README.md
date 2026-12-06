@@ -29,11 +29,10 @@ Do not put the API key in GitHub, `paimon.js`, or any browser-visible configurat
 
 ## 3. Connect the website
 
-In `index.html`, set `window.PAIMON_API_URL` to the Worker URL, before `paimon.js` loads:
+In `paimon-config.js`, set `window.PAIMON_API_URL` to the Worker URL:
 
-```html
-<script>window.PAIMON_API_URL = "https://YOUR-WORKER-URL.workers.dev";</script>
-<script src="./paimon.js"></script>
+```js
+window.PAIMON_API_URL = "https://YOUR-WORKER-URL.workers.dev";
 ```
 
 The Worker accepts POST requests at its root URL (no extra path is required). Keep the allowed website origin list in `worker.js` restricted to the Polaris GitHub Pages origin.
