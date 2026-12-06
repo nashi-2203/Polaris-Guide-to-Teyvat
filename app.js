@@ -1293,3 +1293,7 @@ $("#back-to-regions").addEventListener("click",showRegionHub);
 $("#next-region").addEventListener("click",()=>{const index=REGION_ORDER.indexOf(selectedRegion);if(index>=0&&index<REGION_ORDER.length-1)openRegion(REGION_ORDER[index+1]);});
 $("#search").addEventListener("input",render);$("#type-filter").addEventListener("change",render);
 prepareRegionImages();renderRegionTiles();updateProgress();
+
+
+// Expose the guide's quest catalogue to Paimon's local knowledge retriever.
+window.POLARIS_QUESTS = QUESTS;
