@@ -193,12 +193,13 @@ BEHAVIOR
 
   async function getAnswer(question) {
     await ensureKnowledge();
-    const matches = retrieve(question);
+    const retrievalQuery = conversation.filter(message => message.role === "user").slice(-3).map(message => message.content).join(" ") + " " + question;
+    const matches = retrieve(retrievalQuery);
     const knowledge = matches.length
       ? matches.map((item,index) => "["+(index+1)+"] "+item.type+" — "+item.title+"\n"+item.text.slice(0,2200)+"\nPolaris location: "+item.url).join("\n\n")
       : "No directly matching entry was found in the loaded Polaris knowledge base. Do not pretend the site confirms the answer. Explain that Polaris does not currently contain a verified answer, then answer from general knowledge only if you are confident and clearly label it as general knowledge.";
     const system = PAIMON_PERSONALITY + "\n\nPOLARIS KNOWLEDGE RULES\nPolaris Guide to Teyvat is your primary reference for Genshin Impact questions. Use the supplied local entries first. The entries below are retrieved from the website's own data; they are not live internet search results. Never invent facts or imply that an incomplete entry is complete. If a useful page is named, tell the Traveler which Polaris section to open. If the question is unrelated to Teyvat, answer it normally in Paimon's voice.\n\nCURRENT PAGE\n"+currentPageContext()+"\n\nRETRIEVED POLARIS INFORMATION\n"+knowledge;
-    const history = conversation.slice(-10);
+    const history = conversation.slice(0, -1).slice(-10);
     const messages = [{ role: "system", content: system }, ...history, { role: "user", content: question }];
     try {
       return await requestModel(PRIMARY_MODEL, messages);
