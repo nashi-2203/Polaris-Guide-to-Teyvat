@@ -143,8 +143,7 @@ teams:[
 farming:{talents:["Teachings / Guide / Philosophies of Light — talent books (Wednesday, Saturday, Sunday)","Molten Moment — weekly boss material","Old Handguard, Kageuchi Handguard, Famed Handguard — enemy drops"],ascension:["Vajrada Amethyst — Electro gemstones","Storm Beads — normal boss material","Amakumo Fruit — Inazuma local specialty","Old Handguard, Kageuchi Handguard, Famed Handguard — enemy drops"]},
 source:{name:"Genshin Track — Raiden Shogun Build Guide",url:"https://genshintrack.com/dashboard/guides/raiden-shogun",updated:"1 September 2026",accessed:"6 December 2026"},
 note:"Raiden has different stat and team priorities as a standard Burst DPS versus an off-field Hyperbloom trigger. The stat guidance above is for her standard damage build unless noted. These are community recommendations, not official HoYoverse instructions."
-}
-
+},
 albedo:{
 name:"Albedo",recommendedLevel:90,rarity:5,element:"Geo",weapon:"Sword",role:"Off-field DEF-scaling Geo sub-DPS / Hexerei support",
 overview:"Albedo is a DEF-scaling off-field Geo damage dealer. His Elemental Skill creates a field that triggers additional Geo damage when opponents are hit, letting him contribute while another character stays on field. His Burst deals AoE Geo damage and can grant Elemental Mastery. With the required Hexerei party setup, his additional talent strengthens his off-field contribution and team damage.",
