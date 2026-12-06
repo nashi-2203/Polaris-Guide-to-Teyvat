@@ -294,4 +294,128 @@ source:{name:"Genshin Track — Yelan Build Guide",url:"https://genshintrack.com
 note:"Yelan's Energy Recharge requirement changes substantially with team composition and weapon. Her C6 changes her from a conventional off-field support into a brief on-field damage window. Recommendations are community guidance, not official HoYoverse instructions."
 }
 
+,
+bennett:{
+name:"Bennett",recommendedLevel:90,rarity:4,element:"Pyro",weapon:"Sword",role:"Pyro healer / high Base ATK buffer",
+overview:"Bennett is an off-field Pyro support whose Elemental Burst creates an Inspiration Field. It heals characters below its HP threshold and grants an ATK bonus based on Bennett's Base ATK, which comes only from his character and weapon Base ATK. At C6, the field also grants Pyro DMG Bonus and can infuse certain melee weapons.",
+playstyle:"Use his Skill to generate Pyro particles, then cast Burst before switching to the main damage dealer. Build enough Energy Recharge to Burst every rotation. A high-Base-ATK weapon strengthens his buff; HP and Healing Bonus improve healing but do not increase the ATK buff.",
+weapons:[
+{name:"Aquila Favonia",rank:"High Base ATK option",type:"5★ · Physical DMG",note:"Its high Base ATK strengthens Bennett's Burst buff. Its secondary stat and passive are not central to a support build."},
+{name:"Skyward Blade",rank:"5★ Energy option",type:"5★ · Energy Recharge",note:"Combines high Base ATK with Energy Recharge, helping Bennett maintain Burst uptime."},
+{name:"Mistsplitter Reforged",rank:"5★ high Base ATK option",type:"5★ · CRIT DMG",note:"Its high Base ATK improves the buff; the CRIT stat is incidental for a healer-focused support."},
+{name:"Sapwood Blade",rank:"Craftable support option",type:"4★ · Energy Recharge",note:"Provides Energy Recharge and can create a Leaf after Dendro-related reactions for an Elemental Mastery pickup."},
+{name:"Favonius Sword",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits, helping the whole team. Build enough CRIT Rate to activate it consistently."}],
+artifacts:[
+{name:"Noblesse Oblige",rank:"Recommended · 4-piece",bonus:"2-piece: Elemental Burst DMG +20%. 4-piece: using Burst increases all party members' ATK by 20% for 12 seconds.",note:"The standard support set; its ATK buff does not stack with another Noblesse 4-piece effect."}],
+stats:{sands:"Energy Recharge",goblet:"HP%",circlet:"HP% or Healing Bonus",substats:"Energy Recharge first, then HP%, with CRIT Rate/CRIT DMG only if using Favonius Sword.",targets:"A general Energy Recharge target is about 210–230%, rising toward 250% in demanding teams. A healer-focused Bennett can aim for roughly 25,000–30,000 HP, with more optional for stronger healing. Do not chase ATK%: it does not increase his Burst buff."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the essential talent because it improves both healing and the ATK buff. Skill levels mainly increase personal damage and can be left moderate on a support build.",targets:"Normal Attack 1 · Skill 6 · Burst 10."},
+constellations:[
+["C1","Removes the HP restriction on his Burst ATK buff and increases its value."],
+["C2","Grants Energy Recharge when Bennett is below 70% HP."],
+["C3","Increases his Elemental Skill level."],
+["C4","Adds an extra Pyro hit when a Normal Attack is used during the first charged Skill level."],
+["C5","Increases his Elemental Burst level."],
+["C6","Grants Pyro DMG Bonus and Pyro infusion to eligible melee weapon users in his Burst field; this can override some other infusions."]],
+teams:[
+{name:"Mavuika Melt",members:["Mavuika — Main DPS","Citlali — Support","Iansan — Support","Bennett — Support"],note:"Iansan can be replaced by Xilonen, Sucrose, or Kazuha depending on the account."},
+{name:"Kinich / Emilie core",members:["Kinich — Main DPS","Emilie — Sub-DPS","Mavuika — Sub-DPS","Bennett — Support"],note:"Bennett supplies healing and ATK support; the source guide also lists a Durin/Nicole variant."},
+{name:"Lohen premium",members:["Lohen — Main DPS","Durin — Sub-DPS","Citlali — Support","Bennett — Support"],note:"The source guide notes Bennett can replace Nicole in this Cryo-oriented team."}],
+farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent books (Tuesday, Friday, Sunday)","Dvalin's Plume — weekly boss material","Treasure Hoarder Insignia, Silver Raven Insignia, Golden Raven Insignia — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Everflame Seed — normal boss material","Windwheel Aster — Mondstadt local specialty","Treasure Hoarder Insignia, Silver Raven Insignia, Golden Raven Insignia — enemy drops"]},
+source:{name:"Genshin Track — Bennett Build Guide",url:"https://genshintrack.com/dashboard/guides/bennett",updated:"23 August 2026",accessed:"6 December 2026"},
+note:"The weapon ranking prioritizes Base ATK for his buff, while the artifact and stats target a healer-support build. C6 infusion can conflict with other character infusions. Recommendations are community guidance, not official HoYoverse instructions."
+},
+fischl:{
+name:"Fischl",recommendedLevel:80,rarity:4,element:"Electro",weapon:"Bow",role:"Off-field Electro sub-DPS / particle generation",
+overview:"Fischl's main contribution is Oz, summoned by her Skill or Burst to deal sustained off-field Electro damage and generate Energy. Her passive adds extra Oz attacks when the active character triggers Electro-related reactions. With the required Hexerei party setup, her additional talent also supports Overloaded, Electro-Charged, and Lunar-Charged teams.",
+playstyle:"Summon Oz with Skill, then use Burst when needed to reposition him and maintain uptime. Switch back to Fischl to refresh Oz before the summon expires. In reaction teams, pair her with a character who frequently triggers Electro-related reactions.",
+weapons:[
+{name:"The Daybreak Chronicles",rank:"Best-in-slot",type:"5★ · CRIT DMG",note:"Improves Normal Attack, Skill, and Burst damage, with stronger and easier-to-maintain bonuses when the party activates Hexerei effects."},
+{name:"Elegy for the End",rank:"Team-buff alternative",type:"5★ · Energy Recharge",note:"Adds Energy Recharge and grants party ATK and Elemental Mastery after Skill or Burst hits build its Sigils."},
+{name:"Aqua Simulacra",rank:"5★ personal damage option",type:"5★ · CRIT DMG",note:"Provides HP and a damage bonus against nearby opponents, including while Fischl is off-field."},
+{name:"Polar Star",rank:"5★ personal damage option",type:"5★ · CRIT Rate",note:"Boosts Skill and Burst damage and grants ATK stacks from different attack types."},
+{name:"Song of Stillness",rank:"Craftable option",type:"4★ · ATK",note:"Being healed increases damage dealt; the effect can trigger while Fischl is off-field."},
+{name:"Breezeborne Refrain",rank:"Lunar reaction support option",type:"4★ · CRIT Rate",note:"Provides Energy Recharge and can grant nearby teammates Stellar Glimmer reaction damage after Skill or Burst hits."},
+{name:"Prototype Crescent",rank:"Craftable option",type:"4★ · ATK",note:"A charged-shot weak-point hit temporarily increases ATK and Movement Speed; the passive is less convenient for a quick-swap support."}],
+artifacts:[
+{name:"Golden Troupe",rank:"Recommended · 4-piece",bonus:"2-piece: Elemental Skill DMG +20%. 4-piece: further increases Skill damage, with an additional off-field bonus.",note:"The standard choice because Oz's damage is primarily Elemental Skill damage and Fischl spends most of her time off-field."},
+{name:"Tenacity of the Millelith",rank:"Team-buff alternative · 4-piece",bonus:"2-piece: HP +20%. 4-piece: Skill hits increase nearby party members' ATK and Shield Strength.",note:"A support-oriented option when the team benefits more from the ATK buff than from Fischl's personal damage."}],
+stats:{sands:"ATK%",goblet:"Electro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%; Elemental Mastery can help in Aggravate but is secondary.",targets:"Aim for around 70–80% CRIT Rate, 140–180%+ CRIT DMG, and roughly 1,800–2,200 ATK depending on weapon. Energy Recharge can stay near 100% if Burst is not used every rotation, or around 120–140% when it is. Aggravate can use about 100–200 Elemental Mastery."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"Skill is the priority because Oz's attacks use its talent level. Burst is less important for damage and mainly helps reposition Oz; Normal Attack is low priority for off-field play.",targets:"Normal Attack 1 · Skill 10 · Burst 6–8."},
+constellations:[
+["C1","When Oz is not on the field, Fischl's Normal Attacks deal an additional hit."],
+["C2","Summoning Oz deals additional damage over a larger area."],
+["C3","Increases her Elemental Skill level."],
+["C4","Using Burst deals Electro damage to nearby enemies and heals Fischl when it ends."],
+["C5","Increases her Elemental Burst level."],
+["C6","Extends Oz's duration and adds coordinated Electro attacks with the active character's Normal Attacks; her Hexerei buffs are also doubled."]],
+teams:[
+{name:"Flins accessible team",members:["Flins — Main DPS","Fischl — Sub-DPS","Aino — Support","Sucrose — Support"],note:"Fischl provides off-field Electro while the team builds around Flins."},
+{name:"Arlecchino Overload",members:["Arlecchino — Main DPS","Durin — Sub-DPS","Fischl — Sub-DPS","Chevreuse — Support"],note:"Fischl supplies consistent Electro application for Overload."},
+{name:"Varka premium",members:["Varka — Main DPS","Fischl — Sub-DPS","Prune — Support","Iansan — Support"],note:"The source guide lists multiple Varka element variants; this is its Electro-oriented direction."}],
+farming:{talents:["Teachings / Guide / Philosophies of Ballad — talent books (Wednesday, Saturday, Sunday)","Spirit Locket of Boreas — weekly boss material","Firm Arrowhead, Sharp Arrowhead, Weathered Arrowhead — Hilichurl drops"],ascension:["Vajrada Amethyst — Electro gemstones","Lightning Prism — normal boss material","Small Lamp Grass — Mondstadt local specialty","Firm Arrowhead, Sharp Arrowhead, Weathered Arrowhead — Hilichurl drops"]},
+source:{name:"Genshin Track — Fischl Build Guide",url:"https://genshintrack.com/dashboard/guides/fischl",updated:"16 September 2026",accessed:"6 December 2026"},
+note:"Fischl's weapon choice changes with her role: personal damage, team buffing, or Lunar reaction support. Recommendations are community guidance, not official HoYoverse instructions."
+},
+"hu-tao":{
+name:"Hu Tao",recommendedLevel:90,rarity:5,element:"Pyro",weapon:"Polearm",role:"On-field HP-scaling Pyro Charged Attack DPS",
+overview:"Hu Tao is an on-field Pyro damage dealer who converts HP into ATK during her Skill state and infuses her attacks with Pyro. She deals increased Pyro damage while below half HP, and her Burst provides damage and self-healing. Her Charged Attacks and Vaporize reactions are central to her standard playstyle.",
+playstyle:"Use Skill to enter her Pyro state, then weave Normal Attacks into Charged Attacks to apply Hydro or Cryo reactions. Keep her below half HP when safe to benefit from her passive, but use Burst when survival requires it. Pair her with consistent Hydro application and a defensive support.",
+weapons:[
+{name:"Staff of Homa",rank:"Signature / best-in-slot",type:"5★ · CRIT DMG",note:"Increases HP and converts Max HP into ATK, with a stronger ATK bonus at low HP."},
+{name:"Staff of the Scarlet Sands",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Converts Elemental Mastery into ATK and gains additional ATK from Skill hits."},
+{name:"Ballad of the Fjords",rank:"Battle Pass reaction option",type:"4★ · CRIT Rate",note:"Increases Elemental Mastery when the party has at least three different elements."},
+{name:"Deathmatch",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"Provides ATK based on the number of nearby opponents, with a larger bonus against a single target."},
+{name:"Dragon's Bane",rank:"Reaction-focused option",type:"4★ · Elemental Mastery",note:"Increases damage against enemies affected by Hydro or Pyro, making it strong in Vaporize teams."},
+{name:"White Tassel",rank:"Accessible option",type:"3★ · CRIT Rate",note:"Provides CRIT Rate and increases Normal Attack damage; it is a low-cost early option."}],
+artifacts:[
+{name:"Shimenawa's Reminiscence",rank:"Recommended · 4-piece",bonus:"2-piece: ATK +18%. 4-piece: Skill use consumes Energy to increase Normal, Charged, and Plunging Attack damage for a duration.",note:"A strong Charged Attack-focused set, though its Energy consumption can make Burst timing less convenient."},
+{name:"Crimson Witch of Flames",rank:"Reaction alternative · 4-piece",bonus:"2-piece: Pyro DMG Bonus +15%. 4-piece: increases Overloaded, Burning, Burgeon, Vaporize, and Melt damage; Skill use strengthens its Pyro bonus.",note:"A strong reaction set, especially for Vaporize and Melt teams."}],
+stats:{sands:"HP% or Elemental Mastery (EM for Vaporize/Melt)",goblet:"Pyro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, HP%, Elemental Mastery, then ATK%.",targets:"Aim for about 70–80% CRIT Rate and 160–220% CRIT DMG. Around 28,000–35,000 HP is a useful range. If she already has roughly 150–200 Elemental Mastery, an HP% Sands is generally preferred; otherwise an EM Sands can be stronger in Vaporize/Melt."},
+talents:{priority:["Normal Attack","Elemental Skill","Elemental Burst"],levels:"Normal Attack and Skill are the main priorities: Normal Attack governs her infused attack damage, while Skill increases the HP-to-ATK conversion. Burst is useful but is lower priority.",targets:"Normal Attack 10 · Skill 10 · Burst 8."},
+constellations:[
+["C1","Charged Attacks no longer consume Stamina during her Skill state; a major quality-of-life and damage constellation."],
+["C2","Increases Blood Blossom damage based on Max HP and lets Burst apply Blood Blossom."],
+["C3","Increases her Elemental Skill level."],
+["C4","Defeating a marked enemy grants the rest of the party CRIT Rate."],
+["C5","Increases her Elemental Burst level."],
+["C6","When Hu Tao falls to very low HP or takes lethal damage, she temporarily gains extreme CRIT Rate, resistance, and interruption resistance."]],
+teams:[
+{name:"Accessible Vaporize",members:["Hu Tao — Main DPS","Xingqiu — Sub-DPS","Fischl — Sub-DPS","Sucrose — Support"],note:"The source guide lists Mona in place of Fischl as another accessible option."},
+{name:"Vaporize + Melt",members:["Hu Tao — Main DPS","Furina — Sub-DPS","Yelan — Sub-DPS","Citlali — Support"],note:"Furina or Yelan can be replaced by Xingqiu; Citlali can be replaced by Diona or Rosaria."},
+{name:"Double Hydro",members:["Hu Tao — Main DPS","Xingqiu — Sub-DPS","Yelan — Sub-DPS","Zhongli — Support"],note:"Strong Hydro application with Zhongli providing interruption resistance and protection."}],
+farming:{talents:["Teachings / Guide / Philosophies of Diligence — talent books (Tuesday, Friday, Sunday)","Shard of a Foul Legacy — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Juvenile Jade — normal boss material","Silk Flower — Liyue local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
+source:{name:"Genshin Track — Hu Tao Build Guide",url:"https://genshintrack.com/dashboard/guides/hu-tao",updated:"19 August 2026",accessed:"6 December 2026"},
+note:"Hu Tao's HP, EM, and Energy balance depend on weapon and reaction team. The source guide prioritizes C1 for Charged Attack stamina comfort. Recommendations are community guidance, not official HoYoverse instructions."
+},
+nahida:{
+name:"Nahida",recommendedLevel:90,rarity:5,element:"Dendro",weapon:"Catalyst",role:"Off-field Dendro sub-DPS / Elemental Mastery support",
+overview:"Nahida is an Elemental Mastery-scaling Dendro support and sub-DPS who marks enemies with her Skill and links them so reactions or Dendro Core damage trigger coordinated Dendro damage. Her Burst creates a field that gains different effects from Pyro, Electro, and Hydro teammates, and her passive shares Elemental Mastery with the active character.",
+playstyle:"Hold Skill to mark groups of enemies, then use Burst to activate the team-dependent field. Switch to the reaction driver while her marks deal off-field damage. Prioritize Elemental Mastery until her useful threshold, then improve CRIT and Energy Recharge without sacrificing reaction consistency.",
+weapons:[
+{name:"A Thousand Floating Dreams",rank:"Signature / best-in-slot",type:"5★ · Elemental Mastery",note:"Gives Nahida Elemental Mastery or Elemental DMG based on party elements and shares Elemental Mastery with nearby teammates."},
+{name:"Kagura's Verity",rank:"5★ damage alternative",type:"5★ · CRIT DMG",note:"Skill use builds stacks that increase Skill damage and eventually all Elemental damage."},
+{name:"Sacrificial Fragments",rank:"Accessible Elemental Mastery option",type:"4★ · Elemental Mastery",note:"Provides Elemental Mastery and can reset her Skill cooldown after damaging an opponent."},
+{name:"Wandering Evenstar",rank:"Team-buff alternative",type:"4★ · Elemental Mastery",note:"Converts some of the wielder's Elemental Mastery into ATK for nearby teammates."},
+{name:"The Widsith",rank:"Damage option",type:"4★ · CRIT DMG",note:"Provides a random ATK, Elemental DMG, or Elemental Mastery buff when Nahida takes the field."}],
+artifacts:[
+{name:"Deepwood Memories",rank:"Recommended · 4-piece",bonus:"2-piece: Dendro DMG Bonus +15%. 4-piece: Skill or Burst hits reduce enemy Dendro RES for a duration, even while the wielder is off-field.",note:"The default set when Nahida is the team's Dendro RES shredder; build Elemental Mastery before chasing CRIT."},
+{name:"Golden Troupe",rank:"Off-field damage alternative · 4-piece",bonus:"2-piece: Elemental Skill DMG +20%. 4-piece: further increases Skill damage, with an additional off-field bonus.",note:"Use when another teammate already carries Deepwood Memories and Nahida's personal Skill damage is the focus."},
+{name:"Gilded Dreams",rank:"Reaction stat alternative · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: grants ATK or Elemental Mastery based on the party's elemental types after triggering a reaction.",note:"A strong alternative when another teammate supplies Deepwood's Dendro RES reduction."}],
+stats:{sands:"Elemental Mastery",goblet:"Elemental Mastery (Dendro DMG only if 800+ EM remains)",circlet:"Elemental Mastery (CRIT if 800+ EM remains)",substats:"Energy Recharge, Elemental Mastery, CRIT Rate, CRIT DMG.",targets:"Aim for about 800–900 Elemental Mastery, with 1,000 optional rather than mandatory. Energy Recharge is commonly around 140%, with about 160% as a practical upper target. Her passive supplies up to 24% Skill CRIT Rate, so a displayed 30–36% CRIT Rate can be sufficient."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"Skill is her main off-field damage source and the first priority. Burst is next for field utility and the Elemental Mastery share. Normal Attack is low priority on a support build.",targets:"Normal Attack 1 · Skill 9–10 · Burst 8."},
+constellations:[
+["C1","Her Burst counts an additional Pyro, Electro, and Hydro party member for its effects."],
+["C2","Marked enemies take stronger reaction damage; selected Dendro reactions can CRIT and Quicken reactions reduce enemy DEF."],
+["C3","Increases her Elemental Skill level."],
+["C4","Grants Nahida up to 160 Elemental Mastery based on the number of nearby marked enemies."],
+["C5","Increases her Elemental Burst level."],
+["C6","After Burst, her Normal and Charged Attacks against marked enemies trigger additional Dendro damage for a short window."]],
+teams:[
+{name:"Nefer / Lunar Bloom",members:["Nefer — Main DPS","Lauma — Support","Columbina — Support","Nahida — Support"],note:"The source guide also lists Nilou or Sucrose as alternatives depending on constellations and team needs."},
+{name:"Alhaitham Quicken",members:["Alhaitham — Main DPS","Nahida — Sub-DPS","Fischl — Sub-DPS","Kuki Shinobu — Support"],note:"Nahida supplies Dendro application and buffs the active character's Elemental Mastery."},
+{name:"Columbina reaction team",members:["Columbina — Main DPS","Lauma — Support","Nahida — Support","Nilou — Support"],note:"A Lunar-Bloom oriented direction; team performance and role assignment depend on the selected reaction build."}],
+farming:{talents:["Teachings / Guide / Philosophies of Ingenuity — talent books (Tuesday, Friday, Sunday)","Puppet Strings — weekly boss material","Fungal Spores, Luminescent Pollen, Crystalline Cyst Dust — fungal drops"],ascension:["Nagadus Emerald — Dendro gemstones","Quelled Creeper — normal boss material","Kalpalata Lotus — Sumeru local specialty","Fungal Spores, Luminescent Pollen, Crystalline Cyst Dust — fungal drops"]},
+source:{name:"Genshin Track — Nahida Build Guide",url:"https://genshintrack.com/dashboard/guides/nahida",updated:"9 August 2026",accessed:"6 December 2026"},
+note:"Nahida's artifact priority changes if another teammate already carries Deepwood Memories. Build Elemental Mastery before CRIT until the team's reaction requirements are met. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
