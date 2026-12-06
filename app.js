@@ -621,7 +621,7 @@ const QUEST_STEP_GUIDES = {
   "Return to the Akademiya's network and continue the plan to expose the sages.",
   "Complete the escape and combat sequences as the plan begins to unravel."
  ],
- "king-des hret-and-the-three-magi":[
+ "king-deshret-and-the-three-magi":[
   "Travel to Aaru Village and meet the marked members of the group.",
   "Follow the route into the desert ruins and investigate the first mechanisms.",
   "Use the Scarlet Sand Slate to access sealed devices and open the routes deeper into the ruins.",
@@ -682,7 +682,7 @@ const QUEST_STEP_GUIDES = {
   "Meet the group at the designated location and complete the escape and combat sequence.",
   "Return to the surface and continue the story with the Fontaine investigation team."
  ],
- "cataclysms-quickening":[
+ "cataclysm-s-quickening":[
   "Meet the marked characters and follow the next lead connected to the prophecy.",
   "Travel to the designated location and investigate the evidence left by the previous events.",
   "Enter the Fortress of Meropide and follow the route through the restricted areas.",
@@ -706,6 +706,206 @@ const QUEST_STEP_GUIDES = {
   "Enter the domain and complete its exploration and combat encounters.",
   "Meet Dainsleif again and follow the final sequence connected to the sibling.",
   "Return to the surface and speak with the marked characters to conclude the chapter."
+ ]
+ ,
+ "flowers-resplendent-on-the-sun-scorched-sojourn":[
+  "Travel to Natlan's entrance and follow the marked route toward the Stadium of the Sacred Flame.",
+  "Meet the guide and explore the Stadium, speaking with the marked representatives of the tribes.",
+  "Register for the pilgrimage and complete the introductory challenges at the designated locations.",
+  "Travel with the group to the first settlement and help the locals with the immediate threat.",
+  "Meet the key members of the chosen tribe and follow their instructions through the local area.",
+  "Complete the combat challenge and return to the Stadium for the next part of the ceremony."
+ ],
+ "black-stone-under-a-white-stone":[
+  "Meet the marked characters in the Stadium and follow the investigation into the latest Abyss threat.",
+  "Travel to the designated tribe settlement and speak with the people involved in the incident.",
+  "Follow the clues to the affected area and defeat the enemies attacking the settlement.",
+  "Investigate the marked sites and collect the information needed by the group.",
+  "Return to the Stadium and continue the preparations for the next stage of the conflict.",
+  "Complete the combat sequence and follow the story events to conclude the act."
+ ],
+ "beyond-the-smoke-and-mirrors":[
+  "Meet the marked contacts and travel to the location where the new crisis is unfolding.",
+  "Investigate the scene and speak with the people who witnessed the incident.",
+  "Follow the trail through the marked locations, completing the Saurian traversal and combat tasks.",
+  "Enter the Night Kingdom sequence and follow the objective markers through the trial.",
+  "Complete the combat encounters and return to the surface when prompted.",
+  "Report the findings to the group and follow the next story marker."
+ ],
+ "the-rainbow-destined-to-burn":[
+  "Meet the tribe representatives and prepare for the next stage of the conflict.",
+  "Travel to the marked locations and help evacuate or protect the people caught in the danger.",
+  "Follow the route toward the battlefield and defeat the Abyss forces at each marked point.",
+  "Complete the Night Kingdom trial and follow the objective markers through its combat rooms.",
+  "Return to the main settlement and speak with the leaders after the battle.",
+  "Follow the final sequence that resolves the act's central conflict."
+ ],
+ "all-fires-fuel-the-flame":[
+  "Return to the marked settlement after the Natlan crisis and speak with the people affected by the aftermath.",
+  "Meet the key characters and investigate the new disturbance around the ancient site.",
+  "Travel to the marked locations and collect the clues needed to understand the device.",
+  "Activate the mechanisms in the order indicated by the quest and defeat the enemies that appear.",
+  "Complete the final investigation and speak with the group to conclude the interlude."
+ ],
+ "incandescent-ode-of-resurrection":[
+  "Meet the marked characters and travel to the location of the renewed Abyss threat.",
+  "Prepare the defenses with the tribe members and complete the requested combat preparations.",
+  "Travel between the marked battlefronts and defeat the Abyss forces threatening the settlements.",
+  "Follow the quest markers through the Night Kingdom and complete the required trials.",
+  "Return to the main battlefield and participate in the final defense sequence.",
+  "Complete the boss encounter and follow the story aftermath to conclude the act."
+ ],
+ "paralogism":[
+  "Meet the marked contact in Natlan and investigate the ancient device connected to the new disturbance.",
+  "Travel to the device's location and inspect its components and surrounding clues.",
+  "Follow the leads through the marked settlements and speak with the people connected to the incident.",
+  "Activate the device mechanisms when prompted and complete the combat encounters guarding them.",
+  "Return to the main location and follow the final sequence to resolve the mystery."
+ ],
+ "a-space-and-time-for-you":[
+  "Meet the marked characters and follow the new lead connected to the Traveler's journey.",
+  "Travel to the designated locations across Natlan and speak with the people involved.",
+  "Investigate the clues and complete the combat encounters at the marked sites.",
+  "Follow the route into the special story area and complete its traversal and mechanism objectives.",
+  "Meet the key characters for the final sequence and complete the concluding encounter."
+ ],
+ "shadows-of-the-mountains":[
+  "Find the starting NPC or clue at the marked Natlan location and accept the investigation.",
+  "Follow the trail into the mountain area and speak with the people encountered along the route.",
+  "Investigate the marked sites, defeat the local enemies, and collect the quest clues.",
+  "Use the relevant Saurian traversal abilities to reach the elevated and blocked areas.",
+  "Complete the final mechanism or combat objective and report back to the quest giver."
+ ],
+ "lost-traveler-in-the-ashen-realm":[
+  "Find the quest's starting clue during Natlan exploration and follow the marker to the Ashen Realm entrance.",
+  "Enter the Ashen Realm and speak with the guide at the designated meeting point.",
+  "Explore each marked area, activate the mechanisms, and clear the enemies blocking the route.",
+  "Complete the realm's traversal challenges and collect the required quest objects.",
+  "Return to the guide and follow the final objective to complete the chain."
+ ],
+ "the-journey-home":[
+  "Travel to the marked meeting point and speak with the characters preparing the journey north.",
+  "Follow the route toward Nod-Krai and complete the introductory conversations and travel sequence.",
+  "Meet the local guide and follow the marked path into the first settlement.",
+  "Investigate the disturbance affecting the area and defeat the enemies at the marked site.",
+  "Speak with the key local characters and complete the Prelude's final story sequence."
+ ],
+ "a-dance-of-snowy-tides-and-hoarfrost-groves":[
+  "Meet the marked contact in Nod-Krai and follow the route into the northern settlement.",
+  "Speak with the local faction representatives and investigate the conflict affecting the area.",
+  "Travel to the marked sites and complete the exploration and combat objectives.",
+  "Follow the clues through the snow-covered area and activate the mechanisms blocking the route.",
+  "Meet the group at the designated location and complete the act's concluding encounter."
+ ],
+ "elegy-of-dust-and-lamplight":[
+  "Meet the marked characters and continue the investigation into the factions' activities.",
+  "Travel between the settlement and the marked outposts, speaking with the informants.",
+  "Investigate the evidence at each location and defeat the enemies guarding it.",
+  "Follow the trail into the underground or restricted area and activate the route mechanisms.",
+  "Return to the group and complete the final sequence for the act."
+ ],
+ "a-nation-that-doesn-t-exist":[
+  "Meet the marked contact and follow the lead toward the location described in the investigation.",
+  "Explore the marked area and speak with the people who know its history.",
+  "Collect the clues and activate the mechanisms needed to access the hidden route.",
+  "Complete the combat encounters and follow the story sequence deeper into the area.",
+  "Return to the main settlement and report the findings."
+ ],
+ "an-elegy-for-faded-moonlight":[
+  "Meet the group at the marked location and investigate the latest development in the northern conflict.",
+  "Travel to the designated sites and complete the tasks assigned by the local allies.",
+  "Follow the route through the moonlit area, solving the mechanisms that open the path.",
+  "Defeat the enemies guarding the objective and collect the required evidence.",
+  "Return to the group and complete the act's final story sequence."
+ ],
+ "a-nocturne-of-the-far-north":[
+  "Speak with the marked characters and follow the investigation into the northern mystery.",
+  "Travel to the designated settlement and gather information from the local residents.",
+  "Follow the quest marker through the restricted area and complete its exploration puzzles.",
+  "Defeat the enemies at the marked locations and activate the devices that advance the investigation.",
+  "Meet the group for the concluding sequence of the act."
+ ],
+ "melting-moonlight-in-the-morning-mist":[
+  "Meet the marked contact and travel to the location where the new incident occurred.",
+  "Investigate the scene and collect the clues indicated by the quest markers.",
+  "Follow the trail through the mist-covered area and activate the mechanisms along the route.",
+  "Complete the combat encounters and speak with the characters waiting at the final location.",
+  "Follow the story sequence to conclude the act."
+ ],
+ "a-traveler-on-a-winter-s-night":[
+  "Meet the marked characters and travel to the next northern destination.",
+  "Speak with the local residents and investigate the event that brings the group together.",
+  "Follow the route through the marked areas, completing the exploration and combat tasks.",
+  "Collect the required clues and report them to the group.",
+  "Complete the final sequence to finish the act."
+ ],
+ "true-moon":[
+  "Travel to the marked location and meet the characters involved in the investigation.",
+  "Follow the clues through the area and activate the mechanisms that reveal the hidden route.",
+  "Complete the domain or special-area objectives and defeat the enemies guarding the final chamber.",
+  "Speak with the key characters and follow the story sequence that resolves the act."
+ ],
+ "as-all-falls-to-emptiness":[
+  "Meet the group at the marked location and investigate the new threat.",
+  "Travel to the designated sites and complete the objectives needed to prepare the next operation.",
+  "Follow the route into the restricted area and solve the mechanisms that unlock the way forward.",
+  "Complete the combat encounters and collect the evidence requested by the quest.",
+  "Return to the group and finish the concluding story sequence."
+ ],
+ "truth-amongst-the-pages-of-purana":[
+  "Meet the marked characters and follow the final investigation of the Nod-Krai chapter.",
+  "Travel to the designated locations and collect the clues connected to the central mystery.",
+  "Complete the exploration and combat objectives in the marked area.",
+  "Follow the final route and speak with the characters involved in the chapter's resolution.",
+  "Complete the final story sequence and return to the main settlement."
+ ],
+ "everwinter-without-mercy":[
+  "Use the Snezhnaya quick-start waypoint if unlocked, then travel to the marked meeting point.",
+  "Speak with the local guide and follow the route into the first Snezhnayan settlement.",
+  "Investigate the energy-supply crisis by speaking with the marked residents and officials.",
+  "Travel to the affected facility and complete the exploration and combat objectives.",
+  "Follow the clues to the next location and meet the characters involved in the crisis.",
+  "Complete the act's final encounter and speak with the group afterward."
+ ],
+ "wraith-s-nocturne":[
+  "Meet the marked characters and continue the investigation in the Snezhnayan theatre district.",
+  "Speak with the performers and officials indicated by the quest markers.",
+  "Investigate the strange events surrounding the production and collect the required evidence.",
+  "Follow the trail through the marked locations and complete the combat encounters.",
+  "Return to the theatre and complete the concluding story sequence."
+ ],
+ "white-night-like-a-dream-upon-waking":[
+  "Meet the group at the marked location and follow the next lead in the Snezhnaya crisis.",
+  "Travel to the designated settlement and speak with the people involved in the incident.",
+  "Investigate the marked sites, collect the evidence, and defeat the enemies guarding the route.",
+  "Follow the quest markers into the restricted area and complete the mechanism sequence.",
+  "Return to the group and conclude the act's story events."
+ ],
+ "a-rekviem-for-the-underworld":[
+  "Meet the marked contact and travel to the location connected to the latest disturbance.",
+  "Investigate the site and follow the clues into the underground area.",
+  "Activate the mechanisms and clear the enemies blocking the route.",
+  "Speak with the key characters and follow the final sequence to conclude the act."
+ ],
+ "hour-of-ruin":[
+  "Begin the act at the marked location and follow the route toward the Kristall City.",
+  "Travel to Novokitezhgrad and speak with the residents and allies indicated by the quest markers.",
+  "Defend the settlement during the Shadow Realm ambush and defeat the attacking enemies.",
+  "Follow the new lead and complete the objectives required to acquire and use the special equipment.",
+  "Meet the group again and complete the preparation sequence for the next operation.",
+  "Travel to the Temple of Space and collect the runes required by the Esoptron mechanism.",
+  "Return the information to the group and attend the meeting at the Zapolyarny Palace.",
+  "Complete the final story sequence to conclude Act V."
+ ],
+ "a-yesterday-sent-from-beyond":[
+  "Meet the marked characters and begin the Trial of Usurper sequence.",
+  "Travel to the Mondstadt trial site and complete the Wind and Freedom objectives.",
+  "Travel to the Inazuma trial site and complete the Thunder and Eternity objectives.",
+  "Travel to the Sumeru trial site and complete the Nature and Wisdom objectives.",
+  "Travel to the Natlan trial site and complete the Fire and War objectives.",
+  "Report the results to the Zapolyarny Palace and speak with the marked officials.",
+  "Follow the group into the final area and complete the concluding encounter.",
+  "Return to the marked characters and finish the final dialogue sequence."
  ]
 };
 function getQuestSteps(q){
