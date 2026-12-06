@@ -66,7 +66,7 @@ export default {
       messages.push({ role: message.role, content: message.content });
     }
 
-    const base = env.QWEN_API_BASE_URL.replace(/\\/+$/, "");
+    const base = env.QWEN_API_BASE_URL.endsWith("/") ? env.QWEN_API_BASE_URL.slice(0, -1) : env.QWEN_API_BASE_URL;
     let upstream;
     try {
       upstream = await fetch(base + "/chat/completions", {
