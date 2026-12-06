@@ -344,12 +344,13 @@ function applyTheme(theme){
 applyTheme(localStorage.getItem(STORAGE_THEME)||"dark");
 $("#theme-toggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem(STORAGE_THEME,next);applyTheme(next);});
 function updateProgress(){
- const count=QUESTS.filter(q=>completed.has(q.id)).length,percent=QUESTS.length?Math.round(count/QUESTS.length*100):0;
+ const scope=selectedRegion?QUESTS.filter(q=>q.region===selectedRegion):QUESTS;
+ const count=scope.filter(q=>completed.has(q.id)).length,percent=scope.length?Math.round(count/scope.length*100):0;
  $("#progress-label").textContent=percent+"%";$("#progress-fill").style.width=percent+"%";
- $("#progress-count").textContent=count+" of "+QUESTS.length+" listed steps completed";
- const next=QUESTS.find(q=>!completed.has(q.id));
+ $("#progress-count").textContent=count+" of "+scope.length+(selectedRegion?" "+selectedRegion+" steps":" listed steps")+" completed";
+ const next=scope.find(q=>!completed.has(q.id));
  $("#next-gate").querySelector("h3").textContent=next?next.title:"All listed steps completed";
- $("#next-gate").querySelector("p").textContent=next?"Next unfinished step in the full journey: "+next.gate:"The current guide checklist is complete. Check for new game updates to continue.";
+ $("#next-gate").querySelector("p").textContent=next?"Next unfinished step in "+(selectedRegion||"the full journey")+": "+next.gate:"The current checklist is complete. Check for new game updates to continue.";
 }
 function renderRegionTiles(){
  const root=$("#region-grid");root.replaceChildren();
