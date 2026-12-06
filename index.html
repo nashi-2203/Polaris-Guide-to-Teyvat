@@ -65,6 +65,12 @@
         <span class="feature-tile-copy"><span class="eyebrow">WORLD ARCHIVE</span><strong>Teyvat Lore Archive</strong><span>Explore the histories, civilizations, characters, and mysteries of Teyvat.</span></span>
         <span class="feature-tile-arrow" aria-hidden="true">↗</span>
       </a>
+      <button class="feature-tile paimon-feature-tile" id="paimon-open" type="button" aria-haspopup="dialog" aria-controls="paimon-dialog">
+        <img class="paimon-feature-art" src="https://webstatic-sea.mihoyo.com/ys/event/e20200910-predrawcard-sea/images/paimeng.5b13a1fb.png" alt="Paimon, the Traveler's floating companion" loading="lazy">
+        <span class="paimon-feature-shade" aria-hidden="true"></span>
+        <span class="paimon-feature-copy"><span class="eyebrow">YOUR TEYVAT COMPANION</span><strong>Paimon</strong><span>Ask Paimon about quests, characters, lore, builds, or anything else!</span></span>
+        <span class="paimon-feature-arrow" aria-hidden="true">↗</span>
+      </button>
     </section>
 
     <section id="region-hub" class="region-hub">
@@ -98,9 +104,35 @@
     </section>
   </main>
 
-    <dialog id="teyvat-spoiler-dialog" class="spoiler-dialog" aria-labelledby="spoiler-title" aria-describedby="spoiler-warning"><div class="spoiler-dialog-content"><span class="region-kicker">TRAVELER, BE ADVISED</span><h2 id="spoiler-title">The world has many secrets.</h2><p id="spoiler-warning">The Teyvat Lore Archive contains major story spoilers, including revelations from Archon Quests, Interludes, World Quests, character stories, and the latest released regions. If you have not completed the story, reading ahead may reveal important twists, character fates, and the truth behind the world.</p><p class="spoiler-emphasis">Continue only if you are comfortable with full-story spoilers.</p><div class="spoiler-actions"><button id="teyvat-proceed" class="primary-link" type="button">Proceed to lore <span aria-hidden="true">→</span></button><button id="teyvat-go-back" class="secondary-action" type="button">Go back</button></div></div></dialog>
+  <dialog id="paimon-dialog" class="paimon-dialog" aria-label="Chat with Paimon">
+    <div class="paimon-chat">
+      <header class="paimon-chat-head">
+        <img class="paimon-chat-avatar" src="https://webstatic-sea.mihoyo.com/ys/event/e20200910-predrawcard-sea/images/paimeng.5b13a1fb.png" alt="">
+        <div class="paimon-chat-title"><strong>Paimon</strong><small>Your self-proclaimed best guide in all of Teyvat!</small></div>
+        <button class="paimon-chat-close" id="paimon-close" type="button" aria-label="Close chat">×</button>
+      </header>
+      <div class="paimon-chat-messages" id="paimon-messages" aria-live="polite">
+        <div class="paimon-message assistant">Hehe! You're finally here! Paimon was waiting! Ask Paimon about Teyvat, quests, characters, or anything on your mind!</div>
+        <div class="paimon-chat-suggestions">
+          <button type="button">What should I complete before Fontaine?</button>
+          <button type="button">Tell me about Furina.</button>
+          <button type="button">What can you help me with?</button>
+        </div>
+      </div>
+      <div class="paimon-chat-foot">
+        <p class="paimon-privacy-note">Chats are temporary and are cleared when this window closes. Messages are sent to a public AI endpoint; avoid sharing personal or sensitive information. Anonymous access is rate-limited and may occasionally be unavailable.</p>
+        <form class="paimon-chat-form" id="paimon-form">
+          <textarea class="paimon-chat-input" id="paimon-input" rows="1" maxlength="2000" placeholder="Ask Paimon something..." aria-label="Message Paimon"></textarea>
+          <button class="paimon-chat-send" id="paimon-send" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <div class="paimon-chat-status" id="paimon-status" role="status"></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="teyvat-spoiler-dialog" class="spoiler-dialog" aria-labelledby="spoiler-title" aria-describedby="spoiler-warning"><div class="spoiler-dialog-content"><span class="region-kicker">TRAVELER, BE ADVISED</span><h2 id="spoiler-title">The world has many secrets.</h2><p id="spoiler-warning">The Teyvat Lore Archive contains major story spoilers, including revelations from Archon Quests, Interludes, World Quests, character stories, and the latest released regions. If you have not completed the story, reading ahead may reveal important twists, character fates, and the truth behind the world.</p><p class="spoiler-emphasis">Continue only if you are comfortable with full-story spoilers.</p><div class="spoiler-actions"><button id="teyvat-proceed" class="primary-link" type="button">Proceed to lore <span aria-hidden="true">→</span></button><button id="teyvat-go-back" class="secondary-action" type="button">Go back</button></div></div></dialog>
   <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
   <script src="app.js?v=20261206-regions1"></script>
   <script src="./pwa.js?v=20261206-pwa1"></script>
+  <script src="./paimon.js?v=20261206-paimon1"></script>
 </body>
 </html>
