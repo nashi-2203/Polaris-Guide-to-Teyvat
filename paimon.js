@@ -54,10 +54,12 @@ BEHAVIOR
         const { pipeline, env } = await import(TRANSFORMERS_URL);
         env.useBrowserCache = true;
         env.allowLocalModels = false;
-        const preferredDevice = navigator.gpu ? "webgpu" : "wasm";
-        const makeGenerator = device => pipeline("text-generation", MODEL_ID, {
-          device,
-          dtype: "q4f16",
+        // Use the broadly supported WebAssembly CPU backend. Some mobile browsers
+        // expose navigator.gpu but cannot create a WebGPU adapter; probing it first
+        // can prevent the model from loading at all.
+        textGenerator = await pipeline("text-generation", MODEL_ID, {
+          device: "wasm",
+          dtype: "q4",
           progress_callback: progress => {
             if (progress.status === "progress" && Number.isFinite(progress.progress)) {
               statusNode.textContent = "Paimon is downloading her local brain… " + Math.round(progress.progress) + "%";
@@ -66,15 +68,7 @@ BEHAVIOR
             }
           }
         });
-        try {
-          textGenerator = await makeGenerator(preferredDevice);
-          modelDevice = preferredDevice;
-        } catch (error) {
-          if (preferredDevice !== "webgpu") throw error;
-          statusNode.textContent = "Paimon's GPU path isn't available. Trying the slower CPU mode…";
-          textGenerator = await makeGenerator("wasm");
-          modelDevice = "wasm";
-        }
+        modelDevice = "wasm";
         return textGenerator;
       })().catch(error => {
         modelPromise = null;
