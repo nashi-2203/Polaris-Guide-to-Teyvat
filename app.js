@@ -1198,8 +1198,9 @@ function updateProgress(){
 }
 function renderRegionTiles(){
  const root=$("#region-grid");root.replaceChildren();
- const teyvat=document.createElement("article");teyvat.className="region-tile teyvat-tile";
- teyvat.innerHTML='<div class="region-tile-content"><span class="region-kicker">THE WORLD</span><h3>Teyvat</h3><p>A world where the seven elements flow and converge. Its ancient history, Archons, and mysteries connect every nation.</p><span class="tile-status">World overview · Coming later</span></div>';root.append(teyvat);
+ const teyvat=document.createElement("button");teyvat.type="button";teyvat.className="region-tile region-button teyvat-tile";teyvat.setAttribute("aria-label","Open Teyvat lore archive — spoiler warning first");
+ teyvat.innerHTML='<div class="region-tile-content"><span class="region-kicker">THE WORLD · FULL LORE ARCHIVE</span><h3>Teyvat</h3><p>Explore the world's origins, ancient civilizations, the Seven, the Abyss, the nations, and the mysteries connecting every age.</p><span class="tile-open">Open lore archive <span aria-hidden="true">↗</span></span></div>';
+ teyvat.addEventListener("click",()=>$("#teyvat-spoiler-dialog").showModal());root.append(teyvat);
  REGION_ORDER.forEach((region,index)=>{
   const info=REGION_INFO[region],items=QUESTS.filter(q=>q.region===region),done=items.filter(q=>completed.has(q.id)).length;
   const tile=document.createElement("button");tile.type="button";tile.className="region-tile region-button";
@@ -1283,6 +1284,11 @@ function render(){
  else{next.disabled=true;next.textContent="You have reached the end of the regional journey";}
  updateProgress();
 }
+
+const teyvatDialog=$("#teyvat-spoiler-dialog");
+$("#teyvat-proceed").addEventListener("click",()=>{window.location.href="lore.html";});
+$("#teyvat-go-back").addEventListener("click",()=>teyvatDialog.close());
+teyvatDialog.addEventListener("click",event=>{if(event.target===teyvatDialog)teyvatDialog.close();});
 $("#back-to-regions").addEventListener("click",showRegionHub);
 $("#next-region").addEventListener("click",()=>{const index=REGION_ORDER.indexOf(selectedRegion);if(index>=0&&index<REGION_ORDER.length-1)openRegion(REGION_ORDER[index+1]);});
 $("#search").addEventListener("input",render);$("#type-filter").addEventListener("change",render);
