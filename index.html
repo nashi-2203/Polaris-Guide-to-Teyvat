@@ -120,7 +120,7 @@
         </div>
       </div>
       <div class="paimon-chat-foot">
-        <p class="paimon-privacy-note">Chats are temporary and are cleared when this window closes. Messages are sent to a public AI endpoint; avoid sharing personal or sensitive information. Anonymous access is rate-limited and may occasionally be unavailable.</p>
+        <p class="paimon-privacy-note">Paimon runs on this device using a locally downloaded AI model. The model is downloaded from Hugging Face on first use and cached by your browser. Your chat messages are not sent to a Gemini or Apps Script endpoint.</p>
         <form class="paimon-chat-form" id="paimon-form">
           <textarea class="paimon-chat-input" id="paimon-input" rows="1" maxlength="2000" placeholder="Ask Paimon something..." aria-label="Message Paimon"></textarea>
           <button class="paimon-chat-send" id="paimon-send" type="submit" aria-label="Send message">➤</button>
@@ -133,7 +133,6 @@
   <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
   <script src="app.js?v=20261206-regions1"></script>
   <script src="./pwa.js?v=20261206-pwa1"></script>
-  <script src="./paimon-config.js?v=20261206-gemini1"></script>
-  <script src="./paimon.js?v=20261206-gemini1"></script>
+  <script src="./paimon.js?v=20261207-local1"></script>
 </body>
 </html>
