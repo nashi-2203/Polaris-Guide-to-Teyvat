@@ -600,4 +600,70 @@ farming:{talents:["Teachings / Guide / Philosophies of Diligence — talent book
 source:{name:"Genshin Track — Ganyu Build Guide",url:"https://genshintrack.com/dashboard/guides/ganyu",updated:"22 August 2026",accessed:"6 December 2026"},
 note:"Ganyu has separate Freeze and Melt setups. Blizzard Strayer's CRIT Rate bonus only applies in its relevant Cryo/Freeze conditions; the stat targets above are specifically for Freeze. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+sucrose:{
+name:"Sucrose",recommendedLevel:80,rarity:4,element:"Anemo",weapon:"Catalyst",role:"Anemo grouper / Elemental Mastery buffer / driver",
+overview:"Sucrose is an Anemo support and on-field driver who groups enemies and shares Elemental Mastery with teammates through her passives. She can Swirl elements to activate Viridescent Venerer's resistance reduction, and her Hexerei talent adds further team damage bonuses when the party meets its requirements.",
+playstyle:"Use Skill and Burst to group enemies and trigger Swirl, then swap to the reaction damage dealer. Her Normal Attacks can drive off-field abilities while applying Anemo. Build Elemental Mastery first, with enough Energy Recharge to use Burst when the rotation needs it.",
+weapons:[
+{name:"Sacrificial Fragments",rank:"Best support option",type:"4★ · Elemental Mastery",note:"Provides Elemental Mastery and can reset Skill cooldown, giving Sucrose extra grouping and particle generation."},
+{name:"Sunny Morning Sleep-In",rank:"Best Swirl damage option",type:"5★ · Elemental Mastery",note:"Grants Elemental Mastery after Swirl, Skill hits, or Burst hits, making it strong for personal Swirl damage."},
+{name:"A Thousand Floating Dreams",rank:"5★ alternative",type:"5★ · Elemental Mastery",note:"Provides Elemental Mastery and shares additional Elemental Mastery with nearby teammates."},
+{name:"Starcaller's Watch",rank:"5★ team-buff option",type:"5★ · Elemental Mastery",note:"Provides Elemental Mastery and increases the active character's damage after Sucrose creates a shield."},
+{name:"Thrilling Tales of Dragon Slayers",rank:"Accessible ATK buffer",type:"3★ · HP",note:"Switching from Sucrose grants the next character an ATK buff, useful for ATK-scaling damage dealers."},
+{name:"Wandering Evenstar",rank:"Team-buff alternative",type:"4★ · Elemental Mastery",note:"Converts a portion of Sucrose's Elemental Mastery into ATK for nearby teammates."},
+{name:"Hakushin Ring",rank:"Electro reaction option",type:"4★ · Energy Recharge",note:"After Electro-related reactions, grants the involved elements a DMG Bonus to nearby teammates."},
+{name:"Favonius Codex",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits; use a CRIT Rate circlet to trigger the passive reliably."}],
+artifacts:[
+{name:"Viridescent Venerer",rank:"Recommended · 4-piece",bonus:"2-piece: Anemo DMG Bonus +15%. 4-piece: increases Swirl damage and reduces enemy RES to the Swirled element.",note:"The standard support set for most elemental teams."},
+{name:"Scroll of the Hero of Cinder City",rank:"Nightsoul team option · 4-piece",bonus:"2-piece: restores Energy after a nearby Nightsoul Burst. 4-piece: grants Elemental DMG Bonus to elements involved in a reaction, with an extra effect in Nightsoul's Blessing.",note:"A team-buff option when the party can activate its Nightsoul conditions."}],
+stats:{sands:"Elemental Mastery",goblet:"Elemental Mastery",circlet:"Elemental Mastery",substats:"Elemental Mastery, Energy Recharge, then CRIT Rate if using Favonius Codex.",targets:"Aim for about 700–800 Elemental Mastery at minimum, with 900–1,000 as a stronger goal. Energy Recharge can be around 160–180% if using Burst every rotation, or 110–130% if not. With Favonius Codex, aim for roughly 40–50% CRIT Rate."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"Her support value mostly comes from Elemental Mastery sharing, Swirl, grouping, and artifact effects, so talent levels are low priority. Character Level 90 improves personal Swirl damage; support builds can remain at 80.",targets:"Normal Attack 1 · Skill 6 · Burst 6."},
+constellations:[
+["C1","Adds an extra charge to her Elemental Skill."],
+["C2","Extends her Burst duration."],
+["C3","Increases her Elemental Skill level."],
+["C4","Normal and Charged Attack hits can reduce her Skill cooldown."],
+["C5","Increases her Elemental Burst level."],
+["C6","When her Burst absorbs an element, the party gains a DMG Bonus for that element; Hexerei characters can gain an additional bonus."]],
+teams:[
+{name:"Flins premium",members:["Flins — Main DPS","Ineffa — Sub-DPS","Columbina — Support","Sucrose — Support"],note:"If Columbina is unavailable, the source guide suggests Aino or suitable Hydro alternatives; other Electro options can replace Ineffa."},
+{name:"Mizuki Stellar Swirl",members:["Yumemizuki Mizuki — Main DPS","Odette — Sub-DPS","Cryo Traveler — Sub-DPS","Sucrose — Support"],note:"The guide also lists a Qiqi variant and a Faruzan alternative depending on constellations."},
+{name:"Wriothesley Stellar-Conduct",members:["Wriothesley — Main DPS","Odette — Sub-DPS","Beidou — Support","Sucrose — Support"],note:"Yae Miko can replace Beidou; Nicole is listed in an alternate lineup."}],
+farming:{talents:["Teachings / Guide / Philosophies of Freedom — talent books (Monday, Thursday, Sunday)","Spirit Locket of Boreas — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Vayuda Turquoise — Anemo gemstones","Hurricane Seed — normal boss material","Windwheel Aster — Mondstadt local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
+source:{name:"Genshin Track — Sucrose Build Guide",url:"https://genshintrack.com/dashboard/guides/sucrose",updated:"2 October 2026",accessed:"6 December 2026"},
+note:"Sucrose's weapon and artifact choice depends on whether she is a pure support, Swirl damage driver, or Nightsoul-team buffer. Recommendations are community guidance, not official HoYoverse instructions."
+},
+"kuki-shinobu":{
+name:"Kuki Shinobu",recommendedLevel:90,rarity:4,element:"Electro",weapon:"Sword",role:"Off-field Electro healer / Hyperbloom trigger",
+overview:"Kuki Shinobu is an off-field Electro healer whose Skill consumes some of her HP to create a ring that follows the active character, applying Electro and healing them. Her healing and damage scale with HP and Elemental Mastery. She is especially valuable in Hyperbloom and Aggravate/Quicken teams.",
+playstyle:"Use Skill to keep the Electro ring active and heal the on-field character. In Hyperbloom, build Elemental Mastery and character level because the reaction damage is determined by the Electro trigger's level and EM. In a pure healer build, prioritize HP and Healing Bonus instead.",
+weapons:[
+{name:"Freedom-Sworn",rank:"5★ team-buff option",type:"5★ · Elemental Mastery",note:"Provides Elemental Mastery and grants the party ATK and Normal, Charged, and Plunging Attack bonuses after reactions build Sigils."},
+{name:"Key of Khaj-Nisut",rank:"5★ HP / EM support option",type:"5★ · HP",note:"Increases HP and converts Skill hits into Elemental Mastery for Kuki and nearby teammates."},
+{name:"Xiphos' Moonlight",rank:"Team Energy option",type:"4★ · Elemental Mastery",note:"Converts Elemental Mastery into Energy Recharge for Kuki and shares part of that bonus with the team."},
+{name:"Iron Sting",rank:"Craftable Hyperbloom option",type:"4★ · Elemental Mastery",note:"Provides Elemental Mastery, which increases Hyperbloom damage when Kuki triggers the reaction."},
+{name:"The Dockhand's Assistant",rank:"HP / EM option",type:"4★ · HP",note:"Healing and receiving healing generate Symbols that can be consumed for Elemental Mastery and Energy."}],
+artifacts:[
+{name:"Tenacity of the Millelith",rank:"Recommended healer support · 4-piece",bonus:"2-piece: HP +20%. 4-piece: Skill hits increase nearby party members' ATK and Shield Strength.",note:"A supportive option for teams that value Kuki's healing and ATK buff."},
+{name:"Song of Days Past",rank:"Healing support alternative · 4-piece",bonus:"2-piece: Healing Bonus +15%. 4-piece: records healing and converts part of it into additional damage for the active character.",note:"A healing-focused option when the party benefits from its recorded-healing damage effect."},
+{name:"Wanderer's Troupe",rank:"Elemental Mastery option · 2-piece",bonus:"2-piece: Elemental Mastery +80. The 4-piece Charged Attack bonus is not relevant to most Kuki support builds.",note:"Use its 2-piece bonus with another useful 2-piece set when building reaction EM."},
+{name:"Vourukasha's Glow",rank:"HP support option · 2-piece",bonus:"2-piece: HP +20%.",note:"Pair with Tenacity for a 2-piece HP + 2-piece HP healer setup."}],
+stats:{sands:"Hyperbloom: Elemental Mastery · Healer: HP%",goblet:"Hyperbloom: Elemental Mastery · Healer: HP%",circlet:"Hyperbloom: Elemental Mastery · Healer: HP% or Healing Bonus",substats:"Hyperbloom: Elemental Mastery first, then HP% and Energy Recharge. Healer: HP%, Elemental Mastery, Energy Recharge.",targets:"For Hyperbloom, prioritize Level 90 and as much Elemental Mastery as possible; the EM/EM/EM main-stat setup is standard. For a pure healer, around 30,000–40,000 HP is a useful target, with roughly 110–130% Energy Recharge usually sufficient; teams that need Burst every rotation may want around 150–170%."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"Skill is the main source of healing and off-field Electro application. Burst is secondary and Normal Attack is low priority. For Hyperbloom, character Level 90 and Elemental Mastery matter much more than talent levels.",targets:"Normal Attack 1 · Skill 10 · Burst 6."},
+constellations:[
+["C1","Increases her Burst's area."],
+["C2","Extends her Skill duration, improving Electro and healing uptime."],
+["C3","Increases her Elemental Skill level."],
+["C4","The active character's Normal, Charged, or Plunging Attacks can trigger an additional Electro hit based on Kuki's Max HP."],
+["C5","Increases her Elemental Burst level."],
+["C6","Prevents a fatal hit once per minute and grants Elemental Mastery when her HP falls very low."]],
+teams:[
+{name:"Alhaitham Quickbloom",members:["Alhaitham — Main DPS","Furina — Sub-DPS","Lauma — Support","Kuki Shinobu — Support"],note:"Lauma can be replaced by Nahida, Dendro Traveler, Yaoyao, or Kirara; Furina can be replaced by Xingqiu or Yelan."},
+{name:"Neuvillette reaction driver",members:["Neuvillette — Main DPS","Lauma — Support","Kuki Shinobu — Support","Nahida — Support"],note:"An alternate team direction using Kuki for off-field Electro application."},
+{name:"Tighnari Quickbloom",members:["Tighnari — Main DPS","Furina — Sub-DPS","Lauma — Support","Kuki Shinobu — Support"],note:"Lauma can be replaced by Nahida, Dendro Traveler, or Kirara."}],
+farming:{talents:["Teachings / Guide / Philosophies of Elegance — talent books (Tuesday, Friday, Sunday)","Tears of the Calamitous God — weekly boss material","Spectral Husk, Spectral Heart, Spectral Nucleus — Specter drops"],ascension:["Vajrada Amethyst — Electro gemstones","Runic Fang — normal boss material","Naku Weed — Inazuma local specialty","Spectral Husk, Spectral Heart, Spectral Nucleus — Specter drops"]},
+source:{name:"Genshin Track — Kuki Shinobu Build Guide",url:"https://genshintrack.com/dashboard/guides/kuki-shinobu",updated:"30 August 2026",accessed:"6 December 2026"},
+note:"The guide presents separate healer, Hyperbloom, and Aggravate/Quicken builds. The stats above distinguish pure healing from Hyperbloom rather than mixing the two. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
