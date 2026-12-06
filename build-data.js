@@ -144,4 +144,155 @@ farming:{talents:["Teachings / Guide / Philosophies of Light — talent books (W
 source:{name:"Genshin Track — Raiden Shogun Build Guide",url:"https://genshintrack.com/dashboard/guides/raiden-shogun",updated:"1 September 2026",accessed:"6 December 2026"},
 note:"Raiden has different stat and team priorities as a standard Burst DPS versus an off-field Hyperbloom trigger. The stat guidance above is for her standard damage build unless noted. These are community recommendations, not official HoYoverse instructions."
 }
+
+albedo:{
+name:"Albedo",recommendedLevel:90,rarity:5,element:"Geo",weapon:"Sword",role:"Off-field DEF-scaling Geo sub-DPS / Hexerei support",
+overview:"Albedo is a DEF-scaling off-field Geo damage dealer. His Elemental Skill creates a field that triggers additional Geo damage when opponents are hit, letting him contribute while another character stays on field. His Burst deals AoE Geo damage and can grant Elemental Mastery. With the required Hexerei party setup, his additional talent strengthens his off-field contribution and team damage.",
+playstyle:"Place his Skill where it can remain active, then swap to the on-field damage dealer. Use his Burst when its damage or Elemental Mastery buff is useful. Protect the flower from bosses and large enemy attacks; build DEF and CRIT while considering Energy Recharge only when his Burst is part of the rotation.",
+weapons:[
+{name:"Peak Patrol Song",rank:"Best team-damage option",type:"5★ · DEF",note:"Its DEF and Elemental DMG bonuses can improve team damage as well as Albedo's own output."},
+{name:"Uraku Misugiri",rank:"Best personal-damage option",type:"5★ · CRIT DMG",note:"Boosts Normal Attack and Skill damage, with stronger effects when a nearby character deals Geo damage; also provides DEF."},
+{name:"Cinnabar Spindle",rank:"Event weapon · strong Skill option",type:"4★ · DEF",note:"Its DEF-based Skill damage bonus is tailored to Albedo. It was event-limited, so it is unavailable to accounts that missed the event."},
+{name:"Flute of Ezpitzal",rank:"Craftable option",type:"4★ · DEF",note:"A craftable DEF weapon whose Skill activation increases DEF, making it a practical accessible choice."},
+{name:"Harbinger of Dawn",rank:"Low-cost option",type:"3★ · CRIT DMG",note:"Offers substantial CRIT value when Albedo can stay above its HP threshold; less reliable when he takes unavoidable damage."}],
+artifacts:[
+{name:"Husk of Opulent Dreams",rank:"Recommended · 4-piece",bonus:"2-piece: DEF +30%. 4-piece: Curiosity stacks increase DEF and Geo DMG.",note:"A strong general set for his DEF-scaling off-field damage."},
+{name:"Golden Troupe",rank:"Skill-focused alternative · 4-piece",bonus:"2-piece: Elemental Skill DMG +20%. 4-piece: further increases Skill damage, with an additional off-field bonus.",note:"A strong option when maximizing the damage from his off-field Skill procs."}],
+stats:{sands:"DEF%",goblet:"Geo DMG Bonus or DEF%",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, DEF%, then Energy Recharge when his Burst is needed.",targets:"A practical target is roughly 70–80% CRIT Rate and 140–160% CRIT DMG, with around 2,700–3,000 DEF. If his Burst's team EM buff matters, consider roughly 130–150% Energy Recharge; otherwise his ER needs can be minimal."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"His Skill is the main source of off-field damage and should receive the most investment. Burst is secondary and can be left lower if used infrequently. Normal Attack is not needed for a standard off-field build.",targets:"Normal Attack 1 · Skill 10 · Burst 8 (lower Burst investment is acceptable for Skill-only play)."},
+constellations:[
+["C1","Restores Energy when his Skill's Transient Blossoms hit and grants DEF after using his Skill."],
+["C2","Transient Blossoms build Fatal Reckoning stacks that can be consumed to increase his Burst damage."],
+["C3","Increases his Elemental Skill level."],
+["C4","Increases Plunging Attack damage for characters inside his Skill field; Hexerei effects add further plunge utility."],
+["C5","Increases his Elemental Burst level."],
+["C6","Improves damage for shielded characters in his Skill field and strengthens his Burst when Fatal Reckoning stacks are consumed."]],
+teams:[
+{name:"Navia damage team",members:["Navia — Main DPS","Furina — Sub-DPS","Albedo — Sub-DPS","Fischl — Sub-DPS"],note:"Albedo supplies off-field Geo damage while Navia drives the team's field time."},
+{name:"Hexerei Geo team",members:["Navia — Main DPS","Furina — Sub-DPS","Durin — Sub-DPS","Nicole — Support"],note:"An alternate Hexerei-oriented setup shown in the source guide."},
+{name:"Itto Geo core",members:["Arataki Itto — Main DPS","Albedo — Sub-DPS","Gorou — Support","Flex support — Flex"],note:"A Geo-focused direction; choose the final slot to meet survivability and energy needs."}],
+farming:{talents:["Teachings / Guide / Philosophies of Ballad — talent books (Wednesday, Saturday, Sunday)","Tusk of Monoceros Caeli — weekly boss material","Divining Scroll, Sealed Scroll, Forbidden Curse Scroll — Samachurl drops"],ascension:["Prithiva Topaz — Geo gemstones","Basalt Pillar — normal boss material","Cecilia — Mondstadt local specialty","Divining Scroll, Sealed Scroll, Forbidden Curse Scroll — Samachurl drops"]},
+source:{name:"Genshin Track — Albedo Build Guide",url:"https://genshintrack.com/dashboard/guides/albedo",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"The source distinguishes team-damage and personal-damage weapon choices. Cinnabar Spindle is event-limited. Recommendations are community guidance, not official HoYoverse instructions."
+},
+gaming:{
+name:"Gaming",recommendedLevel:80,rarity:4,element:"Pyro",weapon:"Claymore",role:"On-field Pyro Plunging Attack DPS",
+overview:"Gaming is an on-field Pyro plunge damage dealer. His Skill launches him into the air and converts his next Plunging Attack into a special Pyro plunge that consumes HP. His Burst heals him, summons Man Chai, and resets his Skill when Man Chai returns, allowing repeated plunges.",
+playstyle:"Use Skill to launch and land the special Pyro plunge. Activate Burst to heal, summon Man Chai, and reset Skill after Man Chai returns. Repeat the Skill-plunge cycle while the Burst remains active. Healing and Energy support help keep the rotation stable.",
+weapons:[
+{name:"A Thousand Blazing Suns",rank:"Best-in-slot",type:"5★ · CRIT Rate",note:"Its Skill/Burst-triggered ATK and CRIT DMG bonuses suit Gaming's repeated Skill and Burst cycle."},
+{name:"Redhorn Stonethresher",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides substantial CRIT DMG and can be a strong stat-stick despite its DEF-oriented passive."},
+{name:"Fruitful Hook",rank:"Strong accessible option",type:"4★ · ATK",note:"Improves Plunging Attack CRIT Rate and increases attack damage after plunge hits, making it especially relevant to Gaming."},
+{name:"Serpent Spine",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"A strong general damage option; avoid taking hits so its stacks remain high."},
+{name:"Tidal Shadow",rank:"Craftable option",type:"4★ · ATK",note:"Healing temporarily increases ATK, which pairs well with Gaming's self-healing and healer-supported teams."},
+{name:"Blade of Atonement",rank:"Craftable reaction option",type:"4★ · ATK",note:"Elemental Reactions grant Elemental Mastery, and Stellar Glimmer reactions can also grant ATK."}],
+artifacts:[
+{name:"Crimson Witch of Flames",rank:"Recommended · 4-piece",bonus:"2-piece: Pyro DMG Bonus +15%. 4-piece: increases Overloaded, Burning and Burgeon damage, and boosts Vaporize and Melt damage; Skill use strengthens the 2-piece effect.",note:"The source guide's preferred set for Gaming's reaction and plunge damage, especially with high CRIT Rate from weapons or constellations."},
+{name:"Marechaussee Hunter",rank:"Furina team alternative · 4-piece",bonus:"2-piece: Normal and Charged Attack DMG +15%. 4-piece: HP changes grant stacking CRIT Rate.",note:"Use when paired with Furina so his HP changes reliably activate the set bonus; watch CRIT Rate overcapping."}],
+stats:{sands:"Elemental Mastery in Vaporize/Melt; ATK% in other teams",goblet:"Pyro DMG Bonus",circlet:"CRIT DMG (or CRIT Rate if needed)",substats:"CRIT Rate, CRIT DMG, Elemental Mastery for Vaporize/Melt, ATK%, then Energy Recharge.",targets:"Aim for roughly 70–80% CRIT Rate on Crimson Witch; with Marechaussee Hunter, account for its CRIT bonus and stay at or below about 64% displayed CRIT Rate. Around 160–220%+ CRIT DMG is useful. EM can be around 150–300 in Vaporize/Melt. ER varies by constellation and team: about 150–160% at C0–C3 with Bennett, higher without him; C4+ can use less."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"His special Plunging Attack damage scales from his Skill talent, not Normal Attack. Burst is also important because it deals damage, heals him, and enables repeated Skill use.",targets:"Normal Attack 1 · Skill 10 · Burst 8."},
+constellations:[
+["C1","Man Chai's return heals Gaming for 15% of his Max HP."],
+["C2","Excess healing grants Gaming an ATK bonus."],
+["C3","Increases his Elemental Skill level."],
+["C4","His special Plunging Attack restores Energy when it hits."],
+["C5","Increases his Elemental Burst level."],
+["C6","His special Plunging Attack gains CRIT Rate, CRIT DMG, and a larger area."]],
+teams:[
+{name:"Gaming Melt",members:["Gaming — Main DPS","Citlali — Support","Xianyun — Support","Bennett — Support"],note:"Citlali can be replaced by Rosaria or Diona; Bennett can be replaced by Nicole. The source guide treats Xianyun as core to this lineup."},
+{name:"Gaming Overload",members:["Gaming — Main DPS","Durin — Sub-DPS","Fischl — Sub-DPS","Chevreuse — Support"],note:"Durin can be replaced by Bennett or Nicole; Fischl can be replaced by Iansan."},
+{name:"Gaming Melt accessible",members:["Gaming — Main DPS","Rosaria — Sub-DPS","Diona — Support","Bennett — Support"],note:"A more accessible Melt direction with Cryo application and healing."}],
+farming:{talents:["Teachings / Guide / Philosophies of Prosperity — talent books (Monday, Thursday, Sunday)","Lightless Mass — weekly boss material","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Emperor's Resolution — normal boss material","Starconch — Liyue local specialty","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"]},
+source:{name:"Genshin Track — Gaming Build Guide",url:"https://genshintrack.com/dashboard/guides/gaming",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"Gaming's best artifact choice depends on his team and CRIT sources. The guide specifically limits Marechaussee Hunter to Furina teams. Recommendations are community guidance, not official HoYoverse instructions."
+},
+"kaedehara-kazuha":{
+name:"Kaedehara Kazuha",recommendedLevel:80,rarity:5,element:"Anemo",weapon:"Sword",role:"Anemo grouping and Elemental DMG buffer",
+overview:"Kaedehara Kazuha is an Elemental Mastery-scaling Anemo support. His Skill groups enemies and launches him for a special Anemo plunge; his Burst creates a field that can absorb Hydro, Pyro, Cryo, or Electro. Swirling an element grants the party an Elemental DMG Bonus for that element based on Kazuha's Elemental Mastery.",
+playstyle:"Apply the element you want to buff, then use Kazuha's Skill or Burst to Swirl it and trigger his DMG Bonus passive. Use his Skill to group enemies and generate particles. Build Elemental Mastery while meeting his Energy Recharge needs; use a CRIT Rate circlet if Favonius Sword needs more reliable procs.",
+weapons:[
+{name:"Freedom-Sworn",rank:"Best-in-slot support",type:"5★ · Elemental Mastery",note:"Elemental Reactions build Sigils that can be consumed to grant the party ATK and Normal, Charged, and Plunging Attack bonuses."},
+{name:"Xiphos' Moonlight",rank:"Team Energy option",type:"4★ · Elemental Mastery",note:"Converts the wielder's Elemental Mastery into Energy Recharge and shares part of that benefit with teammates."},
+{name:"Favonius Sword",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"CRIT hits can generate particles for the team. Build some CRIT Rate to trigger the passive reliably."},
+{name:"Iron Sting",rank:"Craftable option",type:"4★ · Elemental Mastery",note:"Provides Elemental Mastery and gains a damage bonus after dealing Elemental damage."},
+{name:"Silver Light",rank:"Event alternative",type:"4★ · ATK",note:"Skill use grants Elemental Mastery stacks. It is event-limited and may not be available to newer accounts."}],
+artifacts:[
+{name:"Viridescent Venerer",rank:"Recommended · 4-piece",bonus:"2-piece: Anemo DMG Bonus +15%. 4-piece: increases Swirl damage and reduces enemy RES to the Swirled element.",note:"The standard support set because its resistance reduction amplifies the element Kazuha Swirls."}],
+stats:{sands:"Elemental Mastery or Energy Recharge",goblet:"Elemental Mastery",circlet:"Elemental Mastery (CRIT Rate with Favonius Sword)",substats:"Elemental Mastery and Energy Recharge; CRIT Rate if using Favonius Sword.",targets:"Aim for at least about 800 Elemental Mastery, with 900–1,000+ as a strong target. Energy Recharge is commonly around 180% or more, potentially 200% depending on the team and content; Favonius can lower the requirement to roughly 160%. With Favonius, about 20–30% CRIT Rate helps trigger its passive."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the first talent investment, followed by Skill for grouping and damage. Normal Attack is low priority on a support build; his Swirl damage also benefits greatly from character level 90.",targets:"Normal Attack 1 · Skill 8 · Burst 9."},
+constellations:[
+["C1","Reduces Skill cooldown and resets it when Kazuha uses his Burst."],
+["C2","His Burst field grants Kazuha and characters inside it 200 Elemental Mastery."],
+["C3","Increases his Elemental Skill level."],
+["C4","Restores Energy when his Energy is low after using Skill, and restores Energy while gliding."],
+["C5","Increases his Elemental Burst level."],
+["C6","After Skill or Burst, his Normal, Charged, and Plunging Attacks gain Anemo infusion and additional damage based on Elemental Mastery."]],
+teams:[
+{name:"Tartaglia International",members:["Tartaglia — Main DPS","Xiangling — Sub-DPS","Kaedehara Kazuha — Support","Bennett — Support"],note:"A classic Vaporize team. The source guide also lists a Durin/Nicole variant."},
+{name:"Neuvillette Hypercarry",members:["Neuvillette — Main DPS","Furina — Sub-DPS","Kaedehara Kazuha — Support","Zhongli — Support"],note:"Kazuha buffs Hydro damage and groups enemies; the guide also lists a Citlali/Xilonen defensive variant."},
+{name:"Ganyu Melt",members:["Ganyu — Main DPS","Xiangling — Sub-DPS","Kaedehara Kazuha — Support","Bennett — Support"],note:"Kazuha groups and buffs Cryo/Pyro while the team enables Melt."}],
+farming:{talents:["Teachings / Guide / Philosophies of Diligence — talent books (Tuesday, Friday, Sunday)","Gilded Scale — weekly boss material","Treasure Hoarder Insignia, Silver Raven Insignia, Golden Raven Insignia — enemy drops"],ascension:["Vayuda Turquoise — Anemo gemstones","Marionette Core — normal boss material","Sea Ganoderma — Inazuma local specialty","Treasure Hoarder Insignia, Silver Raven Insignia, Golden Raven Insignia — enemy drops"]},
+source:{name:"Genshin Track — Kaedehara Kazuha Build Guide",url:"https://genshintrack.com/dashboard/guides/kaedehara-kazuha",updated:"16 September 2026",accessed:"6 December 2026"},
+note:"This is the standard support build. A personal-damage or C6 on-field Kazuha build has different talent and stat priorities. Recommendations are community guidance, not official HoYoverse instructions."
+},
+keqing:{
+name:"Keqing",recommendedLevel:90,rarity:5,element:"Electro",weapon:"Sword",role:"On-field Electro DPS · Aggravate / Overload / Lunar-Charged",
+overview:"Keqing is an on-field Electro damage dealer who uses her Skill to teleport and infuse her Normal, Charged, and Plunging Attacks with Electro. Her Burst delivers multiple hits of AoE Electro damage. She is particularly effective in Aggravate teams, with additional team paths including Overload and Lunar-Charged.",
+playstyle:"Use her Skill to place a Lightning Stiletto, then teleport to it for Electro infusion or trigger the alternate Skill slash. Use her Burst for damage and its CRIT Rate and Energy Recharge passive. In Aggravate teams, maintain Dendro application and an off-field Electro partner.",
+weapons:[
+{name:"Mistsplitter Reforged",rank:"Best-in-slot",type:"5★ · CRIT DMG",note:"Provides Elemental DMG Bonus and stacks additional damage through Elemental attacks, Burst use, and Energy state."},
+{name:"Haran Geppaku Futsu",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Increases Elemental DMG and builds stacks from nearby teammates' Skill use to strengthen Normal Attacks."},
+{name:"Primordial Jade Cutter",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Provides CRIT Rate, increases HP, and adds ATK based on Max HP."},
+{name:"Lion's Roar",rank:"Accessible option",type:"4★ · ATK",note:"Increases damage against enemies affected by Electro or Pyro, fitting teams that maintain those auras."},
+{name:"Iron Sting",rank:"Craftable reaction option",type:"4★ · Elemental Mastery",note:"Adds Elemental Mastery and grants a damage bonus after dealing Elemental damage."}],
+artifacts:[
+{name:"Thundering Fury",rank:"Recommended · 4-piece",bonus:"2-piece: Electro DMG Bonus +15%. 4-piece: increases several Electro-related reaction damage bonuses and reduces Skill cooldown when reactions are triggered.",note:"A strong Aggravate set that also improves Skill availability through reaction triggers."},
+{name:"Gilded Dreams",rank:"Alternative · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: grants ATK or Elemental Mastery based on the party's elemental types after triggering a reaction.",note:"A reaction-focused alternative when its team-dependent stat bonuses suit the lineup."}],
+stats:{sands:"ATK% or Elemental Mastery",goblet:"Electro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%, and Elemental Mastery.",targets:"Aim for around 1,700–2,000 ATK, 70–80% CRIT Rate, and 150–200% CRIT DMG. Around 150–250 Elemental Mastery is useful in Aggravate. Energy Recharge needs are modest, often around 100–120%."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Normal and Charged Attacks are a major share of her damage, with Burst close behind. Skill is third, though its value rises with Thundering Fury. Character Level 90 is especially valuable in Aggravate.",targets:"Normal Attack 10 · Skill 9 · Burst 9."},
+constellations:[
+["C1","Teleporting with her Skill deals additional AoE Electro damage at the start and end positions."],
+["C2","Attacks against Electro-affected enemies can generate an additional Elemental Particle."],
+["C3","Increases her Elemental Burst level."],
+["C4","Triggering an Electro-related reaction increases her ATK temporarily."],
+["C5","Increases her Elemental Skill level."],
+["C6","Using her Normal Attack, Charged Attack, Skill, and Burst grants stacking Electro DMG Bonus."]],
+teams:[
+{name:"Keqing Aggravate",members:["Keqing — Main DPS","Fischl — Sub-DPS","Nahida — Support","Xilonen — Support"],note:"Xilonen can be replaced by Kazuha, Sucrose, or Zhongli."},
+{name:"Keqing Lunar-Charged",members:["Keqing — Main DPS","Ineffa — Sub-DPS","Columbina — Support","Sucrose — Support"],note:"Sucrose can be replaced by Xilonen, Aino, or Kazuha."},
+{name:"Keqing Overload",members:["Keqing — Main DPS","Durin — Sub-DPS","Chevreuse — Support","Nicole — Support"],note:"Durin can be replaced by Fischl, Xiangling, or Mavuika; Nicole can be replaced by Fischl or Bennett."}],
+farming:{talents:["Teachings / Guide / Philosophies of Prosperity — talent books (Monday, Thursday, Sunday)","Ring of Boreas — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Vajrada Amethyst — Electro gemstones","Lightning Prism — normal boss material","Cor Lapis — Liyue local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
+source:{name:"Genshin Track — Keqing Build Guide",url:"https://genshintrack.com/dashboard/guides/keqing",updated:"16 September 2026",accessed:"6 December 2026"},
+note:"These recommendations follow the source's Aggravate-oriented standard build; Overload and Lunar-Charged variants can change the team and artifact value. Recommendations are community guidance, not official HoYoverse instructions."
+},
+yelan:{
+name:"Yelan",recommendedLevel:90,rarity:5,element:"Hydro",weapon:"Bow",role:"Off-field HP-scaling Hydro sub-DPS / damage buffer",
+overview:"Yelan is an HP-scaling off-field Hydro damage dealer. Her Burst creates a die that performs coordinated Hydro attacks when the active character uses Normal Attacks, while her passive gradually increases the active character's damage. Her Skill deals Hydro damage and helps generate Energy.",
+playstyle:"Use her Skill to deal damage and generate particles, then activate her Burst before switching to a Normal Attack-focused on-field character. Maintain enough Energy Recharge to use Burst every rotation, then invest in HP and CRIT for personal damage.",
+weapons:[
+{name:"Aqua Simulacra",rank:"Signature / best-in-slot",type:"5★ · CRIT DMG",note:"Increases HP and grants a damage bonus while opponents are nearby, including when Yelan is off-field."},
+{name:"Elegy for the End",rank:"Team-buff alternative",type:"5★ · Energy Recharge",note:"Provides Energy Recharge and grants party ATK and Elemental Mastery after Skill or Burst hits build its Sigils."},
+{name:"Fading Twilight",rank:"Event free-to-play option",type:"4★ · Energy Recharge",note:"Cycles through three damage-bonus states and works from off-field. It is event-limited."},
+{name:"Favonius Warbow",rank:"Energy support option",type:"4★ · Energy Recharge",note:"CRIT hits can generate particles, helping Yelan and her team meet Energy needs."},
+{name:"Recurve Bow",rank:"HP-focused accessible option",type:"3★ · HP",note:"Provides HP, which benefits Yelan's HP-scaling damage. Its passive restores HP after defeating an opponent."}],
+artifacts:[
+{name:"Emblem of Severed Fate",rank:"Recommended · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: increases Elemental Burst damage based on Energy Recharge.",note:"The standard set for Yelan because her Burst is her main source of off-field damage and the set rewards her Energy Recharge."}],
+stats:{sands:"HP% or Energy Recharge",goblet:"HP% or Hydro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"Energy Recharge until the team requirement is met, then CRIT Rate, CRIT DMG, HP%.",targets:"Aim for about 30,000–35,000 HP, with 40,000 as a strong goal; around 70–80% CRIT Rate and 140–200% CRIT DMG. With no other Hydro teammate, Energy Recharge can be around 180–220%; with another Hydro unit, around 140–170% may be enough. Favonius Warbow can lower the requirement."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the top priority because it supplies most of her off-field damage and her active-character damage buff. Skill is second for its damage and Energy generation. Normal Attacks are low priority for a standard sub-DPS.",targets:"Normal Attack 1 · Skill 9 · Burst 10."},
+constellations:[
+["C1","Adds an extra charge to her Elemental Skill."],
+["C2","Her Burst periodically fires an additional Hydro arrow based on her Max HP."],
+["C3","Increases her Elemental Burst level."],
+["C4","Hitting enemies with her Skill increases the party's Max HP."],
+["C5","Increases her Elemental Skill level."],
+["C6","After using her Burst, her next five Normal Attacks become special Charged Attacks with increased AoE Hydro damage based on Max HP."]],
+teams:[
+{name:"Hu Tao Vaporize",members:["Hu Tao — Main DPS","Furina — Sub-DPS","Yelan — Sub-DPS","Xilonen — Support"],note:"A Hydro-heavy Vaporize team; the source guide also lists Xingqiu and Zhongli as an alternative lineup."},
+{name:"Raiden Hyperbloom",members:["Lauma — Support","Xingqiu — Sub-DPS","Raiden Shogun — Sub-DPS","Yelan — Sub-DPS"],note:"An off-field Hydro application option in a Dendro/Electro reaction team."},
+{name:"Yoimiya Hypercarry",members:["Yoimiya — Main DPS","Furina — Sub-DPS","Yelan — Sub-DPS","Xilonen — Support"],note:"Yelan supplies coordinated Hydro attacks while Yoimiya stays on field."}],
+farming:{talents:["Teachings / Guide / Philosophies of Prosperity — talent books (Monday, Thursday, Sunday)","Gilded Scale — weekly boss material","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"],ascension:["Varunada Lazurite — Hydro gemstones","Runic Fang — normal boss material","Starconch — Liyue local specialty","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"]},
+source:{name:"Genshin Track — Yelan Build Guide",url:"https://genshintrack.com/dashboard/guides/yelan",updated:"3 September 2026",accessed:"6 December 2026"},
+note:"Yelan's Energy Recharge requirement changes substantially with team composition and weapon. Her C6 changes her from a conventional off-field support into a brief on-field damage window. Recommendations are community guidance, not official HoYoverse instructions."
+}
+
 };
