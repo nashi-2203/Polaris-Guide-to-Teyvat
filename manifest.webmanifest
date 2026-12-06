@@ -1,0 +1,53 @@
+{
+  "id": "./",
+  "name": "Polaris Guide to Teyvat",
+  "short_name": "Polaris Guide",
+  "description": "A story-first journey through Teyvat, with quest order, character builds, and a spoiler-aware lore archive.",
+  "lang": "en",
+  "start_url": "./index.html?source=installed-app",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#081426",
+  "theme_color": "#081426",
+  "categories": [
+    "education",
+    "books",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "./assets/polaris-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/polaris-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Story Journey",
+      "short_name": "Journey",
+      "url": "./index.html#journey"
+    },
+    {
+      "name": "Character Builds",
+      "short_name": "Builds",
+      "url": "./builds.html"
+    },
+    {
+      "name": "Teyvat Lore",
+      "short_name": "Lore",
+      "url": "./lore.html"
+    }
+  ]
+}
