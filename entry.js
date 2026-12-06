@@ -469,6 +469,131 @@
 {title:"A childhood friendship",body:"Sucrose's character stories reveal that she once had two close childhood friends with whom she imagined exploring a special paradise. Their separation left a lasting mark on her, and her research into bio-alchemy is partly connected to her desire to understand life and create something meaningful."},
 {title:"Research and confidence",body:"Sucrose is shy in social situations and often doubts herself, but she is a capable researcher. Her friendship with Albedo and her work with the Knights give her opportunities to grow more confident while pursuing questions that matter deeply to her."}
 ],
+"Barbara":[
+{title:"Deaconess and idol",body:"Barbara is a deaconess of the Church of Favonius and Mondstadt's most popular idol. She uses music and healing to encourage people, and her cheerful public image is built around her wish to make others feel better."},
+{title:"The Gunnhildr and Pegg families",body:"Barbara is Jean's younger sister. Their parents separated when the sisters were young, and Barbara grew up with their father, Seamus Pegg, who became a high-ranking figure in the Church. She admires Jean but sometimes feels overshadowed by her sister's achievements."},
+{title:"A healer's resolve",body:"Barbara's stories reveal the pressure she places on herself to meet the expectations of her fans and the Church. Her healing abilities and performances are both expressions of her desire to help people, even when she is tired or uncertain."}
+],
+"Chevreuse":[
+{title:"Captain of the Special Security and Surveillance Patrol",body:"Chevreuse commands Fontaine's Special Security and Surveillance Patrol, the force responsible for investigating firearms-related crimes and maintaining public safety. She is direct, disciplined, and expects her subordinates to follow procedure."},
+{title:"Family and justice",body:"Her Story Quest reveals the history of her family and a case that shaped her understanding of justice. Chevreuse believes that the law must protect ordinary people, but she also recognizes that rigid procedure can fail when those in power manipulate it."},
+{title:"A professional with a personal code",body:"Chevreuse's work places her between Fontaine's institutions and the people affected by crime. Her character stories show that she is willing to make difficult decisions while remaining accountable for the consequences."}
+],
+"Chiori":[
+{title:"A designer from Inazuma",body:"Chiori is a fashion designer from Inazuma who established Chioriya Boutique in Fontaine. She is independent, outspoken, and uncompromising about the quality of her work. Her success comes from technical skill and a willingness to challenge expectations."},
+{title:"The boutique and its reputation",body:"Chiori's Story Quest follows a fashion event and a conflict involving people who attempt to exploit her designs and reputation. She insists on maintaining control over her work and refuses to let others define her value."},
+{title:"A life chosen on her own terms",body:"Chiori's stories explore the decision to leave Inazuma and build a new life in Fontaine. She remains connected to her homeland but does not allow tradition or social pressure to dictate her choices."}
+],
+"Diona":[
+{title:"The Cat's Tail bartender",body:"Diona works as a bartender at the Cat's Tail in Mondstadt and has an extraordinary talent for mixing drinks. She hates alcohol and wants to destroy the wine industry, yet her drinks are so popular that her efforts have the opposite effect."},
+{title:"Draff and the Spring Fairy",body:"Diona's dislike of alcohol comes from her father Draff's drinking and the effect it had on their family. As a child, she encountered a mysterious Spring Fairy who blessed her with the ability to create delicious drinks from almost any ingredients."},
+{title:"A complicated wish",body:"Diona's stories show that she loves her father despite being angry about his drinking. Her wish to change Mondstadt's wine culture is tied to her desire to protect people from the harm she has seen, even when her own talent works against her goal."}
+],
+"Emilie":[
+{title:"Fontaine's renowned perfumer",body:"Emilie is a perfumer whose work is respected across Fontaine. Her expertise involves more than creating pleasant scents; she understands how smells preserve traces of events and can assist in forensic investigations."},
+{title:"Perfume and forensic work",body:"Emilie's Story Quest follows a case in which scent and memory become important to uncovering the truth. Her professional knowledge allows her to notice details that others overlook, while her calm manner helps her handle disturbing evidence."},
+{title:"The ethics of investigation",body:"Emilie's stories explore the difference between understanding a person's actions and excusing them. She approaches her work with precision and discretion, recognizing that the truth can be painful for the people involved."}
+],
+"Escoffier":[
+{title:"A chef of Fontaine",body:"Escoffier is a celebrated chef from Fontaine whose culinary training and exacting standards have shaped her reputation. Her work connects her to Fontaine's restaurant culture and to the people who value fine cuisine."},
+{title:"Culinary standards and personal history",body:"Her released character material establishes her professional background, her demanding approach to cooking, and the experiences that shaped her standards. She can be severe when judging food, but her work is grounded in a serious respect for craft."},
+{title:"Current confirmed record",body:"This dossier is based on the character profile and released story appearances. Further details about her private history and relationships will be added only when confirmed in game."}
+],
+"Gaming":[
+{title:"A Wushou dancer",body:"Gaming is a Wushou dancer from Liyue who performs with the Sword and Strongbox Secure Transport Agency. He is passionate about keeping the traditional dance alive and often organizes performances despite the practical difficulties of the work."},
+{title:"His father and the family conflict",body:"Gaming's father disapproves of his decision to pursue Wushou dancing and wants him to choose a more stable career. Their disagreement creates distance between them, even though both care deeply about the family."},
+{title:"A performance of his own",body:"Gaming's Story Quest follows his efforts to take part in a major performance and reconcile with his father. The story explores the difference between fulfilling another person's expectations and choosing a meaningful life for oneself."}
+],
+"Keqing":[
+{title:"The Yuheng of the Liyue Qixing",body:"Keqing is the Yuheng of the Liyue Qixing and oversees land development and construction. She believes that humans must take responsibility for their own future rather than relying entirely on the gods."},
+{title:"A challenge to Morax's rule",body:"Keqing was openly skeptical of the long-standing dependence on Morax and questioned whether Liyue could continue to prosper without divine intervention. The crisis involving Osial and the end of the old Archon arrangement led her to reconsider the relationship between humans and adepti."},
+{title:"A new Liyue",body:"Keqing remains committed to practical governance and to a future shaped by human effort. Her stories show how she balances ambition, responsibility, and respect for the traditions that still matter to the people of Liyue."}
+],
+"Kirara":[
+{title:"A nekomata courier",body:"Kirara is a nekomata who works as a courier for the Komaniya Express in Inazuma. She has adapted her supernatural abilities to delivery work and enjoys the freedom of traveling between people and places."},
+{title:"Youkai and the human world",body:"Kirara's character stories explore her youkai nature and her interest in human society. She is comfortable with her own identity but has learned to navigate the expectations and customs of the people she serves."},
+{title:"A life on the road",body:"Her work brings her into contact with customers and communities across Inazuma. Kirara values reliable delivery and the trust that comes from keeping promises, while remaining curious about the wider world."}
+],
+"Lan Yan":[
+{title:"A craftswoman of Chenyu Vale",body:"Lan Yan is a skilled rattan-weaving artisan from the Chenyu Vale area of Liyue. Her craft is rooted in local traditions and requires patience, precision, and knowledge of natural materials."},
+{title:"Tradition and everyday life",body:"Lan Yan's profile and story material establish her connection to the people and customs of Chenyu Vale. Her work reflects the region's relationship with its landscape and the practical knowledge passed between generations."},
+{title:"Confirmed details",body:"The released material gives a clear account of Lan Yan's profession and cultural background. Her deeper personal history is limited to what her character stories and appearances explicitly reveal."}
+],
+"Mika":[
+{title:"Surveyor of the Knights of Favonius",body:"Mika is a Front-Line Land Surveyor in the Knights of Favonius Reconnaissance Company. He specializes in mapping, scouting, and field support, and is known for his careful and modest manner."},
+{title:"Varka's expedition",body:"Mika served on the Grand Master's expedition beyond Mondstadt and returned with experience from the northern regions. His letters and reports provide information about the expedition and the people who traveled with Varka."},
+{title:"Growing confidence",body:"Mika respects the knights around him and wants to become more capable in the field. His stories show that his technical skill and reliability are valued even when he struggles with confidence in social situations."}
+],
+"Nilou":[
+{title:"The Zubayr Theater",body:"Nilou is a dancer at the Zubayr Theater in Sumeru City. Her performances celebrate the cultural traditions of the people and provide a space for art outside the Akademiya's strict control."},
+{title:"The Sabzeruz Festival",body:"During the Akademiya's attempt to control the Sabzeruz Festival, Nilou and the theater community became part of the effort to resist the sages' restrictions. Her willingness to stand up for art and community helped the people of Sumeru reclaim their festival."},
+{title:"Art as a shared language",body:"Nilou's stories emphasize that dance and performance can bring people together across social boundaries. She remains devoted to the theater and to the idea that art should belong to the people who create and enjoy it."}
+],
+"Sayu":[
+{title:"A ninja of the Shuumatsuban",body:"Sayu is a young ninja of the Shuumatsuban, an organization that serves the Yashiro Commission. She is small for her age and believes that growing taller will solve many of her problems, leading her to prioritize sleep whenever possible."},
+{title:"Training and responsibility",body:"Sayu's stories reveal that she was trained by the Shuumatsuban and has a strong sense of loyalty to the people who raised her. Although she often avoids work, she is capable and dependable when a mission requires her skills."},
+{title:"A child's wish",body:"Sayu's Hangout Event explores her desire to grow taller and her relationship with the people who care for her. Her story balances comedy with the pressures of being a young ninja expected to perform adult responsibilities."}
+],
+"Sethos":[
+{title:"The Temple of Silence",body:"Sethos is connected to the Temple of Silence, an organization that preserves secrets and traditions tied to the desert's ancient history. His lineage carries responsibilities linked to the legacy of King Deshret."},
+{title:"Cyno and the Temple's legacy",body:"Sethos's story brings him into conflict and eventual understanding with Cyno, whose own power and history are tied to the Temple. Their relationship reveals the competing interpretations of the Temple's purpose and the responsibilities passed down through their line."},
+{title:"Choosing the future",body:"Sethos must decide how to handle the secrets entrusted to him and whether to continue the Temple's old traditions unchanged. His story explores the difference between inheriting a duty and choosing what to do with it."}
+],
+"Shenhe":[
+{title:"A childhood marked by sacrifice",body:"Shenhe was born into a family that practiced exorcism. After a traumatic incident involving a demon, her father attempted to sacrifice her to save himself. Shenhe survived through her own strength and was later found by Cloud Retainer."},
+{title:"The red ropes",body:"Cloud Retainer trained Shenhe as an adeptal disciple and used red ropes to suppress her powerful emotions. The ritual helped her control dangerous impulses, but it also made her seem distant and unfamiliar with ordinary human behavior."},
+{title:"Returning to Liyue",body:"Shenhe's story follows her return to human society and her gradual reconnection with the people of Liyue. Her bond with the Traveler and her reunion with Chongyun help her understand that she can choose her own place among humans and adepti."}
+],
+"Shikanoin Heizou":[
+{title:"The Tenryou Commission detective",body:"Heizou is a young detective of the Tenryou Commission known for solving cases through intuition, observation, and unconventional methods. He often works independently and prefers to understand the motives behind a crime rather than simply follow procedure."},
+{title:"A personal loss",body:"Heizou's character stories reveal that a close friend died after becoming involved in a case connected to the corruption of the Tenryou Commission. The experience changed his view of justice and pushed him to investigate the truth even when it challenged his superiors."},
+{title:"Justice beyond procedure",body:"Heizou believes that the law must be guided by an understanding of people and their motives. His stories show his ability to read behavior and his willingness to confront uncomfortable truths in order to prevent further harm."}
+],
+"Skirk":[
+{title:"Tartaglia's master",body:"Skirk is the swordswoman who trained Tartaglia after he fell into the Abyss as a child. She is extraordinarily powerful and operates according to rules and knowledge that ordinary people of Teyvat do not understand."},
+{title:"The Abyss and the whale",body:"Skirk's appearance in Fontaine reveals more about the All-Devouring Narwhal and the powers that exist beyond the familiar world. She explains that the whale is connected to the Abyss and that Tartaglia's experience there was part of a much larger history."},
+{title:"A world beyond Teyvat's laws",body:"Skirk's knowledge suggests that the Abyss and the beings associated with it do not follow the same rules as Teyvat's ordinary inhabitants. Her origins, allegiance, and full purpose remain unresolved in released story material."}
+],
+"Varka":[
+{title:"Grand Master of the Knights",body:"Varka is the Grand Master of the Knights of Favonius and the leader of a large expedition that left Mondstadt. He is known for his strength and easygoing manner, and his absence has left Jean serving as Acting Grand Master."},
+{title:"The expedition beyond Mondstadt",body:"Varka's expedition traveled far from Mondstadt, and the letters and reports from its members provide glimpses of the places and people they encountered. The journey connects Mondstadt to the wider events unfolding in the northern regions."},
+{title:"The return and the future",body:"Varka's later appearances reveal more about his personality, his relationships with the knights, and the purpose of the expedition. His full role in Mondstadt's future continues to develop as the story progresses."}
+],
+"Xianyun":[
+{title:"Cloud Retainer",body:"Xianyun is the human identity adopted by the adeptus Cloud Retainer, one of the guardians of Liyue. She is an inventor and former mentor to Ganyu and Shenhe, and she has long observed the relationship between the adepti and the people of Liyue."},
+{title:"Her disciples",body:"Xianyun trained Ganyu and Shenhe, though their different natures and life experiences led them along separate paths. Her Story Quest explores her memories of her disciples and her efforts to understand the lives they have chosen among humans."},
+{title:"Living in Liyue Harbor",body:"After taking human form, Xianyun moves to Liyue Harbor and begins to experience ordinary human society more directly. Her inventions and proud manner create comic situations, but her care for her students and the people of Liyue is genuine."}
+],
+"Xinyan":[
+{title:"A rock musician in Liyue",body:"Xinyan is a rock musician who performs a style of music that many people in Liyue initially found unfamiliar. She uses her performances to challenge expectations and encourage people to express themselves freely."},
+{title:"Music and self-expression",body:"Xinyan's stories show how she developed her musical style despite criticism and a lack of acceptance. Her confidence is not based on universal approval; she continues because music gives her a way to connect with people."},
+{title:"Friendship across Teyvat",body:"Her event appearances introduce her to people from other nations and artistic traditions. Xinyan remains committed to rock music and to helping others feel comfortable being themselves."}
+],
+"Yaoyao":[
+{title:"A disciple of the adepti",body:"Yaoyao is a young disciple of Streetward Rambler, also known as Madame Ping. She has also learned from Cloud Retainer and is familiar with the adepti's traditions. Despite her youth, she is responsible and often looks after older companions."},
+{title:"A childhood in Liyue",body:"Yaoyao spends much of her time in Liyue Harbor and the surrounding mountains. Her teachers want her to learn the adepti's ways while still enjoying an ordinary childhood. Her stories show her kindness, curiosity, and the trust placed in her by the people around her."},
+{title:"The little caretaker",body:"Yaoyao often worries about others and takes it upon herself to help when someone is unwell or overworked. Her character stories emphasize that her maturity comes from compassion rather than from being expected to act like an adult."}
+],
+"Yelan":[
+{title:"An intelligence operative",body:"Yelan works with the Ministry of Civil Affairs and operates as an intelligence agent whose methods and identity are often concealed. She maintains a network of informants and investigates threats that ordinary officials cannot easily reach."},
+{title:"The family and the Chasm",body:"Yelan's family history is connected to the Millelith and to the events surrounding the Chasm. Her ancestors took part in the struggle against the Abyss during the Cataclysm, and the legacy of that mission continues to affect her work."},
+{title:"A life in the shadows",body:"Yelan's Story Quest reveals her willingness to take risks and her ability to manipulate an investigation from behind the scenes. She is cautious about trust, but she is committed to protecting Liyue from threats that might otherwise go unnoticed."}
+],
+"Yumemizuki Mizuki":[
+{title:"A baku and counselor",body:"Yumemizuki Mizuki is a baku associated with Aisa Bathhouse in Inazuma. She works as a psychological counselor and uses her understanding of dreams and emotions to help people process distressing experiences."},
+{title:"Dreams and the youkai world",body:"Her nature as a baku connects her to Inazuma's youkai traditions and to the symbolic world of dreams. Her profile and story material explore the relationship between dreams, memory, and the emotional burdens people carry."},
+{title:"Friends and professional care",body:"Mizuki's stories establish her friendship with Yae Miko and her place in Inazuma's social world. Her work is rooted in empathy and the belief that people can find relief when they are given a safe place to speak."}
+],
+"Yun Jin":[
+{title:"Director of the Yun-Han Opera Troupe",body:"Yun Jin is the director and leading performer of the Yun-Han Opera Troupe. She is a master of traditional Liyue opera and writes new plays as well as performing established works."},
+{title:"Tradition and innovation",body:"Yun Jin respects the history of Liyue opera but does not believe that tradition must remain unchanged. Her stories explore the balance between preserving an art form and allowing it to grow with new audiences."},
+{title:"A performer beyond the stage",body:"Her character stories reveal a more relaxed side of Yun Jin outside the public eye, including her enjoyment of rock music and her friendship with Xinyan. She values the people who support her work and the cultural memory carried by performance."}
+],
+"Zibai":[
+{title:"A newly revealed Liyue figure",body:"Zibai joins the playable roster in Version 7.2. Her released profile and story appearances connect her to Liyue's older traditions and to the wider events affecting Teyvat."},
+{title:"Profile and quest record",body:"The official in-game material establishes Zibai's known identity, affiliations, and role in the story. Her entry is based on those released details rather than extrapolating a complete ancient history from her design or title."},
+{title:"What remains to be revealed",body:"As of Version 7.2, some aspects of Zibai's personal past and future role remain limited by the amount of story material released. This dossier will be updated when further character stories or quests disclose additional facts."}
+],
 "Albedo":[
 {title:"Identity and origins",body:"Albedo is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. He was created through the art of Khemia by the alchemist Rhinedottir, also known as Gold, and is regarded as a synthetic human. He arrived in Mondstadt under the care of the adventurer Alice and was entrusted to the care of her friend, the alchemist known as the Great Scribe."},
 {title:"Khemia, Gold and the Cataclysm",body:"Albedo's origins connect him to the forbidden art of creating life and to the catastrophe in Khaenri'ah five hundred years ago. Rhinedottir created him and later left him with a letter and a task: to travel with his master's master, find the truth of the world, and discover the meaning of his own existence. His relationship to Durin and other creations of Gold remains important to the history of Dragonspine and Mondstadt."},
