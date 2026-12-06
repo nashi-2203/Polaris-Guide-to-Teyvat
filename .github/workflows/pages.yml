@@ -29,6 +29,9 @@ jobs:
           sed -i "s|app.js?v=[^\"]*|app.js?v=$GITHUB_SHA|g" index.html
           sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" lore.html
           sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" lore.html
+          sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" entry.html
+          sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" entry.html
+          sed -i "s|entry.js?v=[^\"]*|entry.js?v=$GITHUB_SHA|g" entry.html
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > version.json
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
