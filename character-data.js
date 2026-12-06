@@ -2039,11 +2039,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Ororon",
     "region": "Natlan",
     "token": "Ororon",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Ororon.png",
-    "talents": [],
+    "element": "Electro",
+    "weaponType": "Bow",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Olorun.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_02.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Olorun_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Olorun_01.png"
+      }
+    ],
     "lore": null
   },
   "prune": {
@@ -2345,11 +2358,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Skirk",
     "region": "Other",
     "token": "Skirk",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Skirk.png",
-    "talents": [],
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_SkirkNew.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_01.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_SkirkNew_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_SkirkNew_01.png"
+      }
+    ],
     "lore": null
   },
   "sucrose": {
@@ -2407,11 +2433,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Thoma",
     "region": "Inazuma",
     "token": "Thoma",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Thoma.png",
-    "talents": [],
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Tohma.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_03.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Tohma_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Tohma_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Inazuma",
       "summary": "A Mondstadt-born housekeeper and fixer for the Kamisato Clan in Inazuma. He serves as Ayaka and Ayato's trusted aide and helped the resistance against the Vision Hunt Decree. His stories explore his mixed cultural identity and the bonds he builds in his adopted home."
