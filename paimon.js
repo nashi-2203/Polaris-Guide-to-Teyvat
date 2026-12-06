@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const MODEL_ID = "onnx-community/Qwen2.5-0.5B-Instruct";
+  const MODEL_ID = "HuggingFaceTB/SmolLM2-360M-Instruct";
   const TRANSFORMERS_URL = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4";
   let modelPromise = null;
   let textGenerator = null;
@@ -57,7 +57,7 @@ BEHAVIOR
         const preferredDevice = navigator.gpu ? "webgpu" : "wasm";
         const makeGenerator = device => pipeline("text-generation", MODEL_ID, {
           device,
-          dtype: "q4",
+          dtype: "q4f16",
           progress_callback: progress => {
             if (progress.status === "progress" && Number.isFinite(progress.progress)) {
               statusNode.textContent = "Paimon is downloading her local brain… " + Math.round(progress.progress) + "%";
