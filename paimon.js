@@ -163,13 +163,14 @@ BEHAVIOR
   }
 
   async function requestModel(model, messages) {
-    if (!API_URL) throw new Error("Paimon's Gemini endpoint is not configured. The Cloudflare Pages API route /api/paimon is unavailable.");
+    if (!API_URL) throw new Error("Paimon's Gemini endpoint is not configured. Set the Apps Script web app URL in paimon-config.js.");
     const response = await fetch(API_URL, {
       method: "POST",
       mode: "cors",
       credentials: "omit",
       referrerPolicy: "no-referrer",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      redirect: "follow",
+      headers: { "Content-Type": "text/plain;charset=utf-8", "Accept": "application/json" },
       body: JSON.stringify({
         model: PRIMARY_MODEL,
         messages,
@@ -205,7 +206,7 @@ BEHAVIOR
       return await requestModel(PRIMARY_MODEL, messages);
     } catch (error) {
       if (error.status === 429) throw new Error("Gemini is currently rate-limited. Please wait a moment and try again.");
-      if (error.status === 401 || error.status === 403) throw new Error("Gemini rejected the request. Check the GEMINI_API_KEY secret in the Cloudflare Pages project.");
+      if (error.status === 401 || error.status === 403) throw new Error("Gemini rejected the request. Check the GEMINI_API_KEY script property in your Google Apps Script project.");
       if (error instanceof TypeError) throw new Error("Paimon couldn't reach the Gemini endpoint. Check your connection or try again later.");
       throw error;
     }
