@@ -182,8 +182,11 @@ BEHAVIOR
     const raw = await response.text();
     let data;
     try { data = JSON.parse(raw); } catch { data = {}; }
+    if (data?.error?.message) {
+      throw new Error(data.error.message);
+    }
     if (!response.ok) {
-      const error = new Error(data?.error?.message || "AI endpoint returned HTTP " + response.status);
+      const error = new Error("AI endpoint returned HTTP " + response.status);
       error.status = response.status;
       throw error;
     }
