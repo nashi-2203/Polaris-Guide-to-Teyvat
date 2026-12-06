@@ -166,7 +166,7 @@ function renderRegionTiles(){
 function openRegion(region){
  selectedRegion=region;const info=REGION_INFO[region];$("#region-hub").hidden=true;$("#journey").hidden=false;
  $("#journey-title").textContent=region;$("#journey-description").textContent=info.subtitle+" — follow the recommended story route for this region.";
- $("#journey").style.setProperty("--region-image",'url("'+info.image+'")');$("#region-filter").value=region;$("#search").value="";$("#type-filter").value="all";
+ $("#journey").style.setProperty("--region-image",'url("'+info.image+'")');$("#search").value="";$("#type-filter").value="all";
  render();window.scrollTo({top:$("#journey").getBoundingClientRect().top+window.scrollY-90,behavior:"smooth"});
 }
 function showRegionHub(){selectedRegion=null;$("#journey").hidden=true;$("#region-hub").hidden=false;renderRegionTiles();window.scrollTo({top:0,behavior:"smooth"});}
