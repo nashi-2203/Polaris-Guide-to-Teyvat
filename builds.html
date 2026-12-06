@@ -55,7 +55,7 @@
         <label class="build-search"><span aria-hidden="true">⌕</span><input id="build-search" type="search" placeholder="Search a character..." autocomplete="off"></label>
         <select id="build-region" aria-label="Filter characters by region"><option value="all">All regions</option></select>
       </div>
-      <p id="build-count" class="build-count" aria-live="polite">Loading character roster…</p>
+      <p id="build-count" class="build-count" aria-live="polite">Loading character roster…</p><p id="build-coverage" class="build-count" aria-live="polite"></p>
       <div id="build-grid" class="build-grid"></div>
       <p id="build-empty" class="build-empty" hidden>No characters match your search. Try a different name or region.</p>
     </section>
@@ -66,10 +66,13 @@
   </main>
   <footer><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
   <script src="atlas.js?v=__BUILD_VERSION__"></script>
+  <script src="build-data.js?v=__BUILD_VERSION__"></script>
   <script>
   (() => {
     "use strict";
     const atlas=window.POLARIS_ATLAS;
+    const buildData=window.POLARIS_BUILDS||{};
+    const coverage=document.getElementById("build-coverage");
     const grid=document.getElementById("build-grid");
     const search=document.getElementById("build-search");
     const region=document.getElementById("build-region");
@@ -85,11 +88,14 @@
       const q=search.value.trim().toLowerCase(),r=region.value;
       const rows=characters.filter(c=>(r==="all"||c.region===r)&&(c.name.toLowerCase().includes(q)||c.region.toLowerCase().includes(q)));
       count.textContent=rows.length+" of "+characters.length+" characters";
+      coverage.textContent=Object.keys(buildData).length+" of "+characters.length+" have fully researched build guides. Other profiles are awaiting researched recommendations.";
       grid.innerHTML=rows.map(c=>{
         const img="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
-        const href="build-entry.html?character="+encodeURIComponent(c.slug||slugify(c.name));
+        const key=c.slug||slugify(c.name);
+        const href="build-entry.html?character="+encodeURIComponent(key);
+        const hasBuild=Boolean(buildData[key]);
         const safeName=c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-        return '<a class="build-card" href="'+href+'" aria-label="Open '+safeName+' build reference"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+safeName+' portrait"></span><span class="build-card-copy"><span class="build-name">'+safeName+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open Polaris guide →</span></span></a>';
+        return `<a class="build-card" href="${href}" aria-label="Open ${safeName} build reference"><span class="build-portrait"><img loading="lazy" src="${img}" alt="${safeName} portrait"></span><span class="build-card-copy"><span class="build-name">${safeName}</span><span class="build-region">${c.region}</span><span class="build-region">${hasBuild?"Detailed build guide":"Profile · guide pending"}</span><span class="build-open">Open Polaris guide →</span></span></a>`;
       }).join("");
       grid.querySelectorAll("img").forEach(img=>img.addEventListener("error",()=>{img.parentElement.style.display="none";},{once:true}));
       empty.hidden=rows.length!==0;
