@@ -48,7 +48,7 @@
     <header class="build-header">
       <div class="build-topline"><a class="build-back" href="index.html">← Back to the journey</a><span class="eyebrow">TRAVELER'S FIELD MANUAL · CHARACTER BUILDS</span></div>
       <h1>Build your team.<br><em>One character at a time.</em></h1>
-      <p class="build-lead">Browse the character roster and open a dedicated build reference for weapons, artifact sets, main stats, substats, talent priorities, team compositions, and farming materials. Build recommendations are provided by Genshin Track and open on its website.</p>
+      <p class="build-lead">Browse the character roster and open a dedicated build reference for weapons, artifact sets, main stats, substats, talent priorities, team compositions, and farming materials. Polaris build pages bring character recommendations together in one place, with a clear source reference for each researched guide.</p>
     </header>
     <section aria-label="Character build directory">
       <div class="build-tools">
@@ -61,7 +61,7 @@
     </section>
     <aside class="build-source">
       <strong>Guide source and attribution</strong><br>
-      Build recommendations link to <a href="https://genshintrack.com/dashboard/guides" target="_blank" rel="noopener">Genshin Track's Character Build Guides</a>, maintained by Doro44 and his team. Its guides are manually maintained and cover weapons, artifacts, talent priorities, stat targets, teams, and farming. Genshin Track currently marks its guide directory as free with an account. Polaris does not copy or claim ownership of its recommendations.
+      Build recommendations are summarized inside Polaris with original wording. Each researched character page includes a direct source link and review date. Genshin Track, maintained by Doro44 and his team, is one reference used for these community recommendations. Characters without a completed, verified entry are clearly marked as still in research.
     </aside>
   </main>
   <footer><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
@@ -78,13 +78,6 @@
     if(!atlas||!Array.isArray(atlas.characters)){count.textContent="The character roster could not be loaded.";return;}
     const characters=atlas.characters.filter(c=>c.name!=="Aether"&&c.name!=="Lumine");
     const slugify=name=>name.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-    const guideSlug=c=>({
-      "Arataki Itto":"arataki-itto","Hu Tao":"hu-tao","Kaedehara Kazuha":"kaedehara-kazuha",
-      "Kamisato Ayaka":"kamisato-ayaka","Kamisato Ayato":"kamisato-ayato","Kujou Sara":"kujou-sara",
-      "Kuki Shinobu":"kuki-shinobu","Raiden Shogun":"raiden-shogun","Sangonomiya Kokomi":"sangonomiya-kokomi",
-      "Shikanoin Heizou":"shikanoin-heizou","Yae Miko":"yae-miko","Yumemizuki Mizuki":"yumemizuki-mizuki",
-      "Yun Jin":"yun-jin","Traveler":"anemo-traveler"
-    }[c.name]||slugify(c.name));
     const token=c=>c.token||c.name.replace(/[^A-Za-z]/g,"");
     const regions=[...new Set(characters.map(c=>c.region))].sort();
     regions.forEach(r=>{const o=document.createElement("option");o.value=r;o.textContent=r;region.append(o);});
@@ -95,8 +88,8 @@
       grid.innerHTML=rows.map(c=>{
         const fallback="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
         const img="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
-        const href="https://genshintrack.com/dashboard/guides/"+guideSlug(c);
-        return '<a class="build-card" href="'+href+'" target="_blank" rel="noopener" aria-label="Open '+c.name+' build guide on Genshin Track"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+c.name+' portrait" onerror="this.parentElement.style.display=\'none\'"></span><span class="build-card-copy"><span class="build-name">'+c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open build guide ↗</span></span></a>';
+        const href="build-entry.html?character="+encodeURIComponent(c.slug||slugify(c.name));
+        return '<a class="build-card" href="'+href+'" aria-label="Open '+c.name+' build reference"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+c.name+' portrait" onerror="this.parentElement.style.display=\\'none\\'"></span><span class="build-card-copy"><span class="build-name">'+c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open Polaris guide →</span></span></a>';").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open build guide ↗</span></span></a>';
       }).join("");
       empty.hidden=rows.length!==0;
     }
