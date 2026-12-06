@@ -1,4 +1,4 @@
-const CACHE_NAME = "polaris-teyvat-shell-v5";
+const CACHE_NAME = "polaris-teyvat-shell-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",
