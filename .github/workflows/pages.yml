@@ -32,6 +32,7 @@ jobs:
           sed -i "s|atlas.js?v=__BUILD_VERSION__|atlas.js?v=$GITHUB_SHA|g" builds.html
           sed -i "s|styles.css?v=__BUILD_VERSION__|styles.css?v=$GITHUB_SHA|g" build-entry.html
           sed -i "s|build-data.js?v=__BUILD_VERSION__|build-data.js?v=$GITHUB_SHA|g" build-entry.html
+          sed -i "s|character-data.js?v=__BUILD_VERSION__|character-data.js?v=$GITHUB_SHA|g" build-entry.html
           sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" lore.html
           sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" entry.html
           sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" entry.html
