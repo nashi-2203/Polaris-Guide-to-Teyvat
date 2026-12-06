@@ -666,3 +666,111 @@ html[data-theme="light"] .region-tile-content{
   html[data-theme="light"] .feature-tile,
   html[data-theme="light"] .region-tile{background:rgba(255,255,255,.88)}
 }
+
+
+/* LIQUID GLASS FINISH — optical highlights, reflective rims and layered depth */
+html[data-theme="light"] .progress-card,
+html[data-theme="light"] .gate-card,
+html[data-theme="light"] .quest-card,
+html[data-theme="light"] .how-grid article,
+html[data-theme="light"] .build-card,
+html[data-theme="light"] .build-section,
+html[data-theme="light"] .entry-hero,
+html[data-theme="light"] .entry-section,
+html[data-theme="light"] .lore-toc,
+html[data-theme="light"] .lore-card,
+html[data-theme="light"] .lore-details,
+html[data-theme="light"] .lore-footnote,
+html[data-theme="light"] .atlas-feature,
+html[data-theme="light"] .atlas-card,
+html[data-theme="light"] .atlas-open-card,
+html[data-theme="light"] .feature-card,
+html[data-theme="light"] .feature-tile{
+  background-image:
+    radial-gradient(ellipse at 12% 0%,rgba(255,255,255,.92) 0%,rgba(255,255,255,.28) 27%,transparent 58%),
+    radial-gradient(ellipse at 100% 100%,rgba(180,222,250,.24),transparent 48%),
+    linear-gradient(145deg,rgba(255,255,255,.56),rgba(255,255,255,.16) 46%,rgba(218,240,255,.30));
+  border:1px solid rgba(255,255,255,.82);
+  box-shadow:
+    0 16px 38px rgba(43,91,132,.13),
+    0 3px 9px rgba(43,91,132,.055),
+    inset 0 1.5px 0 rgba(255,255,255,.98),
+    inset 1px 0 0 rgba(255,255,255,.58),
+    inset -1px 0 0 rgba(255,255,255,.32),
+    inset 0 -1px 0 rgba(111,165,204,.16);
+}
+html[data-theme="light"] .quest-card,
+html[data-theme="light"] .gate-card,
+html[data-theme="light"] .feature-tile,
+html[data-theme="light"] .feature-card,
+html[data-theme="light"] .atlas-card,
+html[data-theme="light"] .atlas-open-card{
+  position:relative;
+}
+html[data-theme="light"] .quest-card:hover,
+html[data-theme="light"] .gate-card:hover,
+html[data-theme="light"] .atlas-open-card:hover,
+html[data-theme="light"] .atlas-feature:hover,
+html[data-theme="light"] .feature-card:hover,
+html[data-theme="light"] .feature-tile:hover{
+  border-color:rgba(255,255,255,.98);
+  box-shadow:
+    0 20px 44px rgba(43,91,132,.17),
+    0 0 0 1px rgba(255,255,255,.26),
+    inset 0 1.5px 0 #fff,
+    inset 1px 0 0 rgba(255,255,255,.72);
+  filter:brightness(1.025);
+}
+html[data-theme="light"] .build-item,
+html[data-theme="light"] .build-stat,
+html[data-theme="light"] .build-team-member,
+html[data-theme="light"] .entry-list article,
+html[data-theme="light"] .entry-fact{
+  background-image:
+    radial-gradient(ellipse at 8% 0%,rgba(255,255,255,.86),transparent 62%),
+    linear-gradient(140deg,rgba(255,255,255,.50),rgba(224,240,252,.30));
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 7px 18px rgba(43,91,132,.07),inset 0 1px 0 rgba(255,255,255,.96),inset 0 -1px 0 rgba(111,165,204,.10);
+}
+html[data-theme="light"] .searchbox,
+html[data-theme="light"] .build-search,
+html[data-theme="light"] .build-tools select,
+html[data-theme="light"] .toolbar select,
+html[data-theme="light"] .atlas-toolbar input,
+html[data-theme="light"] .atlas-toolbar select,
+html[data-theme="light"] .topbar{
+  background-image:
+    linear-gradient(115deg,rgba(255,255,255,.76),rgba(255,255,255,.24) 52%,rgba(215,238,253,.34));
+  border:1px solid rgba(255,255,255,.88);
+  box-shadow:0 10px 26px rgba(43,91,132,.10),inset 0 1.5px 0 rgba(255,255,255,.98),inset 0 -1px 0 rgba(111,165,204,.12);
+}
+html[data-theme="light"] .region-tile{
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 16px 36px rgba(43,91,132,.18),inset 0 1.5px 0 rgba(255,255,255,.84),inset 0 -1px 0 rgba(255,255,255,.18);
+}
+html[data-theme="light"] .region-tile:after{
+  border:1px solid rgba(255,255,255,.16);
+}
+@media(prefers-reduced-transparency:reduce){
+  html[data-theme="light"] .progress-card,
+  html[data-theme="light"] .gate-card,
+  html[data-theme="light"] .quest-card,
+  html[data-theme="light"] .how-grid article,
+  html[data-theme="light"] .build-card,
+  html[data-theme="light"] .build-section,
+  html[data-theme="light"] .entry-hero,
+  html[data-theme="light"] .entry-section,
+  html[data-theme="light"] .lore-toc,
+  html[data-theme="light"] .lore-card,
+  html[data-theme="light"] .lore-details,
+  html[data-theme="light"] .lore-footnote,
+  html[data-theme="light"] .atlas-feature,
+  html[data-theme="light"] .atlas-card,
+  html[data-theme="light"] .atlas-open-card,
+  html[data-theme="light"] .feature-card,
+  html[data-theme="light"] .feature-tile{
+    background-image:none;
+    background-color:rgba(255,255,255,.94);
+    box-shadow:0 5px 18px rgba(31,53,79,.08);
+  }
+}
