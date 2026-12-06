@@ -263,6 +263,62 @@
 {title:"A prison governed by rules",body:"Wriothesley maintains order in Meropide through a mixture of firm rules, practical judgment, and personal authority. He understands that many inmates have nowhere else to go and tries to keep the institution functioning without pretending that it is a normal society."},
 {title:"The prophecy and Fontaine",body:"During Fontaine's crisis, Wriothesley prepared the Fortress for the possibility of a catastrophic flood and helped protect the people inside. His actions show that his responsibility extends beyond punishment; he sees himself as the person accountable for everyone under his care."}
 ],
+"Chasca":[
+{title:"A child of the Flower-Feather Clan",body:"Chasca belongs to the Flower-Feather Clan and was raised by a family that took her in after she was found as a child. Her early life was shaped by danger and by the need to find a place among people who were not her birth family. She grew into a skilled peacekeeper who helps settle disputes."},
+{title:"The Pilgrimage and the Night Kingdom",body:"Chasca's role in Natlan's struggle against the Abyss brings her into the Pilgrimage and the defense of the Sacred Flame. Her story explores the meaning of family and the way a person can choose who they stand beside, even when their origins remain uncertain."},
+{title:"Peacekeeping and responsibility",body:"Chasca's strength is not limited to combat. She takes responsibility for conflicts within her community and tries to prevent violence before it begins. Her character stories connect her personal history to the Flower-Feather Clan's expectations and the wider struggle facing Natlan."}
+],
+"Citlali":[
+{title:"Granny Itztli",body:"Citlali is an elder of the Masters of the Night-Wind and a powerful shaman with deep knowledge of Natlan's spiritual traditions. Despite her age and reputation, she often behaves casually and enjoys ordinary comforts. Her long life has given her a distinctive perspective on the people and history of her nation."},
+{title:"The Wayob and the Night Kingdom",body:"Citlali's work involves communicating with the Wayob and understanding the spiritual structures that connect Natlan's people to the Night Kingdom. Her knowledge becomes important as the Abyss threatens the nation and the ancient systems that sustain its heroes."},
+{title:"A long life and new bonds",body:"Citlali's Story Quest reveals more of her past, her relationship with the people she has outlived, and the loneliness that can accompany a very long life. Her bond with the Traveler allows her to form a new connection without abandoning the responsibilities she carries."}
+],
+"Iansan":[
+{title:"The Collective of Plenty",body:"Iansan is a renowned fitness coach from the Collective of Plenty, one of Natlan's tribes. Her discipline, physical training, and understanding of strength make her an important figure in the tribe's community. Her public reputation is tied to the traditions of Natlan's heroes and the Pilgrimage."},
+{title:"Training and the hero's path",body:"Iansan's released profile and quest appearances establish her role as a trainer and participant in Natlan's struggle. Her approach to strength emphasizes consistent effort and preparation rather than relying on reputation alone."},
+{title:"Confirmed limits of her story",body:"The available in-game material gives clear information about Iansan's profession and tribal identity. Her full personal history and the details of her future role should only be expanded when additional character stories or quests disclose them."}
+],
+"Ifa":[
+{title:"A saurian veterinarian",body:"Ifa is a veterinarian who specializes in caring for saurians and works within the community of the Flower-Feather Clan. His profession gives him a close relationship with Natlan's creatures and with the people whose daily lives depend on them."},
+{title:"Caring for saurians",body:"Ifa's released profile and appearances show his knowledge of saurian behavior and his willingness to help injured creatures. His work reflects Natlan's close relationship with saurians, who are companions, partners, and part of the nation's everyday culture."},
+{title:"A role in Natlan's wider story",body:"Ifa's character material establishes his profession, his connections, and his place among Natlan's people. Any details about his deeper past or future responsibilities beyond those disclosures remain unconfirmed."}
+],
+"Kachina":[
+{title:"A young warrior of the Children of Echoes",body:"Kachina belongs to the Children of Echoes and carries the Ancient Name Uthabiti. She is a young warrior who has repeatedly struggled with the fear that she is not strong enough to meet the expectations placed on her."},
+{title:"The Pilgrimage",body:"Kachina takes part in the Pilgrimage and faces the trials of the Night Kingdom. Her journey demonstrates that courage is not the absence of fear, but the willingness to continue even when failure seems likely. Her survival and growth become important to the people who support her."},
+{title:"The meaning of an Ancient Name",body:"The Ancient Names preserve the achievements and memories of Natlan's heroes. Kachina's connection to Uthabiti places her within that tradition, but her story makes clear that a name does not remove the need to make her own choices and earn her place."}
+],
+"Kinich":[
+{title:"A hunter of the Scions of the Canopy",body:"Kinich is a skilled hunter from the Scions of the Canopy. He is known for his reserved manner and practical approach to danger. His companion Ajaw, who claims to be an ancient dragonlord, is a constant presence and source of conflict."},
+{title:"Ajaw and the Ancient Name",body:"Kinich's relationship with Ajaw is bound to an ancient contract and to the history of Natlan's dragon civilization. Ajaw's claims and demands are often treated with skepticism, but the power he possesses is real and affects Kinich's choices."},
+{title:"The Pilgrimage and Natlan's future",body:"Kinich's role in the Pilgrimage and the fight against the Abyss places him among Natlan's heroes. His stories explore the cost of his contract, his relationship with Ajaw, and the ways he protects his community while keeping others at a distance."}
+],
+"Mavuika":[
+{title:"The Pyro Archon",body:"Mavuika is the current Pyro Archon of Natlan and a central figure in the nation's system of heroes and Ancient Names. Unlike Archons who have ruled for millennia, she is a human who returned from the past through Natlan's special cycle of resurrection and the power of the Sacred Flame."},
+{title:"A hero from five hundred years ago",body:"Mavuika was a human hero who fought during the Cataclysm. She entered the Night Kingdom's cycle and returned in the present era to lead Natlan against the Abyss. Her long absence and return connect the modern nation to the people who fought in the previous great crisis."},
+{title:"The Ode of Resurrection",body:"Natlan's system of Ancient Names and the Ode of Resurrection allows worthy heroes to return and continue the fight against the Abyss. Mavuika's plan depends on this tradition and on the collective strength of the tribes. Her leadership is defined by her willingness to risk herself for the nation."},
+{title:"The war against the Abyss",body:"The Natlan Archon Quest reveals the scale of the Abyssal invasion and the cost paid by the tribes. Mavuika works with the Traveler and the heroes to defend the Sacred Flame and preserve Natlan's future. Her Story Quest later explores the consequences of her return and her relationships with those who knew her in the past."}
+],
+"Mualani":[
+{title:"Guide of the People of the Springs",body:"Mualani is a guide and shopkeeper from the People of the Springs. She knows Natlan's waterways, routes, and local traditions, and she welcomes visitors with an easy confidence. Her cheerful personality reflects the community's relationship with the sea and the hot springs."},
+{title:"The Pilgrimage and the Abyss",body:"Mualani becomes involved in the Pilgrimage and the struggle to defend Natlan from the Abyss. Her courage and knowledge help her guide others through dangerous terrain and unfamiliar parts of the Night Kingdom."},
+{title:"Community and friendship",body:"Mualani's character stories emphasize her loyalty to her friends and her willingness to help the people around her. She approaches danger with optimism, but that optimism is supported by practical skill and a strong sense of responsibility."}
+],
+"Ororon":[
+{title:"A member of the Masters of the Night-Wind",body:"Ororon belongs to the Masters of the Night-Wind and has an unusual relationship with the Abyss and the spiritual traditions of Natlan. His manner can seem detached, but he is attentive to the needs of the people and creatures around him."},
+{title:"The Wayob and the Abyss",body:"Ororon's story reveals that he was affected by forces connected to the Abyss and was treated as an outsider by parts of his community. His connection to the Wayob and the Night Kingdom becomes important during the crisis that threatens Natlan."},
+{title:"Citlali and the people who raised him",body:"Citlali played an important role in Ororon's life, and their relationship is shaped by care, misunderstanding, and different ways of expressing affection. His story explores what it means to belong to a community after being treated as different."}
+],
+"Varesa":[
+{title:"A warrior of the Collective of Plenty",body:"Varesa is a powerful fighter associated with the Collective of Plenty. Her relaxed personality and love of food contrast with her extraordinary strength and reputation. She is an active part of her community and values the people who support her."},
+{title:"Strength, training and everyday life",body:"Varesa's profile and story material show that her strength is built through discipline and effort, even though she often prefers to enjoy a good meal and avoid unnecessary fuss. Her relationships with fellow Natlan characters reveal a warm and dependable side."},
+{title:"A hero beyond appearances",body:"Varesa's story emphasizes that a person's temperament does not determine their courage or capability. Her contributions to Natlan are grounded in her commitment to her community and her willingness to act when it matters."}
+],
+"Xilonen":[
+{title:"Master engraver of the Children of Echoes",body:"Xilonen is a master engraver from the Children of Echoes, skilled in the craft of Ancient Names and the traditions that preserve Natlan's heroes. Her workshop and technical knowledge make her an important figure in the nation's cultural and spiritual life."},
+{title:"Ancient Names and the heroes",body:"The Ancient Names are connected to Natlan's history and the memories of those who defended the nation. Xilonen's work helps maintain and interpret this tradition. Her role links practical craftsmanship with the deeper systems that support the Pilgrimage and the Night Kingdom."},
+{title:"A practical craftswoman",body:"Xilonen's character stories reveal a confident and capable artisan who values precision and independence. She approaches problems with technical skill and a grounded outlook, while remaining connected to the people and customs of her tribe."}
+],
 "Albedo":[
 {title:"Identity and origins",body:"Albedo is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. He was created through the art of Khemia by the alchemist Rhinedottir, also known as Gold, and is regarded as a synthetic human. He arrived in Mondstadt under the care of the adventurer Alice and was entrusted to the care of her friend, the alchemist known as the Great Scribe."},
 {title:"Khemia, Gold and the Cataclysm",body:"Albedo's origins connect him to the forbidden art of creating life and to the catastrophe in Khaenri'ah five hundred years ago. Rhinedottir created him and later left him with a letter and a task: to travel with his master's master, find the truth of the world, and discover the meaning of his own existence. His relationship to Durin and other creations of Gold remains important to the history of Dragonspine and Mondstadt."},
