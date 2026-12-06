@@ -242,6 +242,30 @@ EXTRA_STORY_ROWS.forEach(([region,chapter,title,desc,start,gate]) => {
   addGuide(region,"Character Story · "+chapter,"Story Quest",title,desc,"Character story recommended in its narrative window; optional unless an in-game prerequisite explicitly says otherwise.",start,gate,"https://teyvatica.com/story/sq");
 });
 
+
+const LATE_WORLD_QUESTS = [
+["Inazuma","Enkanomiya","From Dusk to Dawn in Byakuyakoku","The main Enkanomiya exploration chain that opens the ancient underground realm and its Dainichi Mikoshi.","Speak with Tsuyuko at Sangonomiya Shrine after completing The Moon-Bathed Deep.","Complete The Moon-Bathed Deep and follow the Enkanomiya entry sequence.","https://genshin-impact.fandom.com/wiki/From_Dusk_to_Dawn_in_Byakuyakoku"],
+["Inazuma","Enkanomiya","Hyperion's Dirge","A series of offerings and trials that reveals the story of Aberaku and the construction of the Dainichi Mikoshi.","Find Aberaku's remains at the marked offering sites in Enkanomiya and complete the three inquiries.","Unlock Enkanomiya and collect the required offerings for each site.","https://genshin-impact.fandom.com/wiki/Hyperion%27s_Dirge"],
+["Nod-Krai","Lempo Isle","Colors of Emptiness","A three-part quest in the Nothing Passage that follows two glowing orbs and a soldier's notes.","Follow the red and blue orbs at the northern and southern ends of Nothing Passage on Lempo Isle.","Reach Lempo Isle and investigate the two ends of the marked passage.","https://teyvatica.com/story/wq"],
+["Nod-Krai","Hiisi Island","Echoes of an Unfinished Past","The closing quest of Polkka Beneath the Moon's Oracle, opening the sealed Court of the First Edict.","Follow Verna to the Court of the First Edict near the Light-Bathed Platform.","Complete the preceding Polkka Beneath the Moon's Oracle quest stages and open the ancient court.","https://teyvatica.com/story/wq"]
+];
+LATE_WORLD_QUESTS.forEach(([region,area,title,desc,start,gate,source])=>{
+ if(QUESTS.some(q=>q.title===title&&q.region===region)) return;
+ addGuide(region,"World Story · "+area,"World Quest",title,desc,"Major regional side story; complete it in the region's narrative window.",start,gate,source);
+});
+const LATE_STORY_QUESTS = [
+["Liyue","Historia Antiqua · Act II","Zhongli — No Mere Stone","A commission to find missing miners leads Zhongli and the Traveler to an old friend.","Unlock Zhongli's second Story Quest act in the Story Quest menu and follow the marker to the missing-miner investigation.","Complete Historia Antiqua Act I and meet the menu requirements."],
+["Sumeru","Sapientia Oromasdis · Act II","Nahida — Homecoming","A talking Fungus leads Nahida and the Traveler toward a promise she cannot remember making.","Unlock Nahida's second Story Quest act in the Story Quest menu and follow the marker to Nahida.","Complete Nahida's first Story Quest act and meet the menu requirements."],
+["Liyue","Lantern Rite Story","A Lanternlit Ode to the Silver Moon","A permanent Lantern Rite story involving Zhongli and the White Horse Adeptus.","Open the permanent Story Quest entry and follow its marker to the Liyue Lantern Rite story.","Check the Story Quest menu for its permanent unlock and prerequisites."],
+["Natlan","Sunspray Summer Resort","Sunspray Summer Resort","A permanent summer story about a holiday resort in Natlan and a changing photo album.","Open the permanent Story Quest entry and follow its marker to the resort in Natlan.","Check the Story Quest menu for its permanent unlock and prerequisites."],
+["Fontaine","Sunny Summer Fontinalia","Sunny Summer Fontinalia","A permanent Fontaine festival story involving two film crews and an aquarium aboard the Wingalet.","Open the permanent Story Quest entry and follow its marker to the Wingalet and Fontaine's festival locations.","Check the Story Quest menu for its permanent unlock and prerequisites."],
+["Natlan","Crystallina Chapter","Skirk — Crystallina Chapter","A stolen piece of the Traveler's soul leads Skirk to take them into the Abyss.","Open Crystallina Chapter in the Story Quest menu and follow the marker to Skirk.","Check the Story Quest menu for Adventure Rank and prerequisite requirements."]
+];
+LATE_STORY_QUESTS.forEach(([region,chapter,title,desc,start,gate])=>{
+ if(QUESTS.some(q=>q.title===title&&q.region===region)) return;
+ addGuide(region,"Character Story · "+chapter,"Story Quest",title,desc,"Permanent character or festival story; recommended in its narrative window.",start,gate,"https://teyvatica.com/story/sq");
+});
+
 const APP_BUILD_VERSION = "__BUILD_VERSION__";
 fetch("version.json?check=" + Date.now(), { cache: "no-store" })
   .then(response => response.ok ? response.json() : null)
