@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Browse Genshin Impact character build guides with weapon, artifact, talent, team, and farming references.">
+  <title>Character Build Guides · Polaris Guide to Teyvat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=__BUILD_VERSION__">
+  <style>
+    .build-shell{max-width:1160px;margin:auto;padding:0 28px 90px;position:relative}
+    .build-header{padding:55px 0 30px;border-bottom:1px solid var(--line)}
+    .build-header h1{font:800 clamp(38px,7vw,66px)/1.05 Manrope,sans-serif;letter-spacing:-2.8px;margin:14px 0}
+    .build-header h1 em{font-style:normal;color:var(--gold)}
+    .build-lead{max-width:760px;color:var(--muted);font-size:14px;line-height:1.85}
+    .build-tools{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 15px}
+    .build-search{display:flex;align-items:center;gap:10px;flex:1 1 260px;min-width:0;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+    .build-search input{width:100%;padding:13px 0;border:0;outline:0;background:transparent;color:var(--text);font:inherit}
+    .build-tools select{min-width:180px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit}
+    .build-count{color:var(--muted);font-size:11px;margin:0 0 16px}
+    .build-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:13px}
+    .build-card{display:flex;flex-direction:column;min-width:0;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:13px;background:var(--panel);color:var(--text);text-decoration:none;transition:transform .18s,border-color .18s}
+    .build-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+    .build-portrait{height:155px;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,var(--panel2),var(--bg))}
+    .build-portrait img{width:100%;height:100%;object-fit:contain;object-position:center bottom}
+    .build-card-copy{display:grid;gap:4px;padding:12px}
+    .build-name{font:700 13px Manrope,sans-serif}.build-region{font-size:10px;color:var(--muted)}
+    .build-open{margin-top:5px;font-size:10px;color:var(--gold)}
+    .build-empty{padding:30px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+    .build-source{margin-top:30px;padding:17px 19px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--muted);font-size:12px;line-height:1.8}
+    .build-source a{color:var(--gold)}
+    .build-topline{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .build-back{color:var(--muted);font-size:12px;text-decoration:none}.build-back:hover{color:var(--text)}
+    .theme-toggle{cursor:pointer}
+    @media(max-width:560px){.build-shell{padding-left:18px;padding-right:18px}.build-portrait{height:135px}.build-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Polaris Guide home"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a>
+    <nav><a href="index.html">Journey</a><a href="lore.html">Lore archive</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button></nav>
+  </header>
+  <main class="build-shell">
+    <header class="build-header">
+      <div class="build-topline"><a class="build-back" href="index.html">← Back to the journey</a><span class="eyebrow">TRAVELER'S FIELD MANUAL · CHARACTER BUILDS</span></div>
+      <h1>Build your team.<br><em>One character at a time.</em></h1>
+      <p class="build-lead">Browse the character roster and open a dedicated build reference for weapons, artifact sets, main stats, substats, talent priorities, team compositions, and farming materials. Build recommendations are provided by Genshin Track and open on its website.</p>
+    </header>
+    <section aria-label="Character build directory">
+      <div class="build-tools">
+        <label class="build-search"><span aria-hidden="true">⌕</span><input id="build-search" type="search" placeholder="Search a character..." autocomplete="off"></label>
+        <select id="build-region" aria-label="Filter characters by region"><option value="all">All regions</option></select>
+      </div>
+      <p id="build-count" class="build-count" aria-live="polite">Loading character roster…</p>
+      <div id="build-grid" class="build-grid"></div>
+      <p id="build-empty" class="build-empty" hidden>No characters match your search. Try a different name or region.</p>
+    </section>
+    <aside class="build-source">
+      <strong>Guide source and attribution</strong><br>
+      Build recommendations link to <a href="https://genshintrack.com/dashboard/guides" target="_blank" rel="noopener">Genshin Track's Character Build Guides</a>, maintained by Doro44 and his team. Its guides are manually maintained and cover weapons, artifacts, talent priorities, stat targets, teams, and farming. Genshin Track currently marks its guide directory as free with an account. Polaris does not copy or claim ownership of its recommendations.
+    </aside>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
+  <script src="atlas.js?v=__BUILD_VERSION__"></script>
+  <script>
+  (() => {
+    "use strict";
+    const atlas=window.POLARIS_ATLAS;
+    const grid=document.getElementById("build-grid");
+    const search=document.getElementById("build-search");
+    const region=document.getElementById("build-region");
+    const count=document.getElementById("build-count");
+    const empty=document.getElementById("build-empty");
+    if(!atlas||!Array.isArray(atlas.characters)){count.textContent="The character roster could not be loaded.";return;}
+    const characters=atlas.characters.filter(c=>c.name!=="Aether"&&c.name!=="Lumine");
+    const slugify=name=>name.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+    const guideSlug=c=>({
+      "Arataki Itto":"arataki-itto","Hu Tao":"hu-tao","Kaedehara Kazuha":"kaedehara-kazuha",
+      "Kamisato Ayaka":"kamisato-ayaka","Kamisato Ayato":"kamisato-ayato","Kujou Sara":"kujou-sara",
+      "Kuki Shinobu":"kuki-shinobu","Raiden Shogun":"raiden-shogun","Sangonomiya Kokomi":"sangonomiya-kokomi",
+      "Shikanoin Heizou":"shikanoin-heizou","Yae Miko":"yae-miko","Yumemizuki Mizuki":"yumemizuki-mizuki",
+      "Yun Jin":"yun-jin","Traveler":"anemo-traveler"
+    }[c.name]||slugify(c.name));
+    const token=c=>c.token||c.name.replace(/[^A-Za-z]/g,"");
+    const regions=[...new Set(characters.map(c=>c.region))].sort();
+    regions.forEach(r=>{const o=document.createElement("option");o.value=r;o.textContent=r;region.append(o);});
+    function render(){
+      const q=search.value.trim().toLowerCase(),r=region.value;
+      const rows=characters.filter(c=>(r==="all"||c.region===r)&&(c.name.toLowerCase().includes(q)||c.region.toLowerCase().includes(q)));
+      count.textContent=rows.length+" of "+characters.length+" characters";
+      grid.innerHTML=rows.map(c=>{
+        const fallback="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
+        const img="https://enka.network/ui/UI_AvatarIcon_"+encodeURIComponent(token(c))+".png";
+        const href="https://genshintrack.com/dashboard/guides/"+guideSlug(c);
+        return '<a class="build-card" href="'+href+'" target="_blank" rel="noopener" aria-label="Open '+c.name+' build guide on Genshin Track"><span class="build-portrait"><img loading="lazy" src="'+img+'" alt="'+c.name+' portrait" onerror="this.parentElement.style.display=\'none\'"></span><span class="build-card-copy"><span class="build-name">'+c.name.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</span><span class="build-region">'+c.region+'</span><span class="build-open">Open build guide ↗</span></span></a>';
+      }).join("");
+      empty.hidden=rows.length!==0;
+    }
+    search.addEventListener("input",render);region.addEventListener("change",render);render();
+    const STORAGE_THEME="polaris-teyvat-theme";
+    function applyTheme(theme){
+      const chosen=theme==="light"?"light":"dark";document.documentElement.dataset.theme=chosen;
+      const b=document.getElementById("theme-toggle"),light=chosen==="light";
+      b.setAttribute("aria-pressed",String(light));b.setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");
+      b.querySelector(".theme-icon").textContent=light?"☾":"☼";b.querySelector(".theme-label").textContent=light?"Dark mode":"Light mode";
+      const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=light?"#dce3ec":"#0b1220";
+    }
+    applyTheme(localStorage.getItem(STORAGE_THEME)||"dark");
+    document.getElementById("theme-toggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem(STORAGE_THEME,next);applyTheme(next);});
+  })();
+  </script>
+</body>
+</html>
