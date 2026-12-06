@@ -240,3 +240,43 @@ button,select,input{font:inherit}
 @media(max-width:600px){
   .journey-section:before,.journey-section:after{inset:-12px -16px 25px}
 }
+
+
+/* EXPANDABLE QUEST WALKTHROUGHS */
+.quest-card{cursor:pointer}
+.quest-expand-trigger{
+ display:block;width:fit-content;max-width:100%;padding:0;border:0;
+ background:transparent;color:var(--text);text-align:left;cursor:pointer;
+}
+.quest-expand-trigger:hover{color:var(--blue)}
+.quest-open-button{
+ margin-top:12px;padding:7px 12px;border:1px solid var(--line);
+ border-radius:999px;background:var(--glass-fill);color:var(--text);
+ font-size:10px;font-weight:800;cursor:pointer;
+}
+.quest-open-button:hover{border-color:var(--blue);background:var(--glass-hover)}
+.quest-walkthrough{
+ grid-column:1/-1;margin-top:4px;padding:18px 20px;
+ border:1px solid var(--line);border-radius:17px;
+ background:var(--field);box-shadow:var(--inset);
+}
+.quest-walkthrough[hidden]{display:none}
+.walkthrough-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.walkthrough-heading h5{margin:0;font:800 13px Manrope,sans-serif;color:var(--text)}
+.walkthrough-count{font-size:10px;color:var(--muted);white-space:nowrap}
+.walkthrough-steps{margin:0;padding-left:24px;display:grid;gap:10px}
+.walkthrough-steps li{padding-left:5px;color:var(--muted);font-size:12px;line-height:1.65}
+.walkthrough-step{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+.walkthrough-step input{flex:0 0 auto;margin-top:3px;accent-color:var(--green);width:15px;height:15px}
+.walkthrough-step input:checked+span{text-decoration:line-through;opacity:.62}
+.walkthrough-unverified{font-size:12px;line-height:1.65;color:var(--text)}
+.walkthrough-note{margin:14px 0 0;color:var(--muted);font-size:10px;line-height:1.6}
+.quest-card.expanded{border-color:var(--blue);background:var(--glass-hover)}
+.quest-card.expanded .quest-open-button{border-color:var(--blue)}
+@media(max-width:700px){
+ .quest-walkthrough{padding:15px 13px}
+ .walkthrough-steps{padding-left:20px;gap:11px}
+ .walkthrough-steps li{font-size:11px}
+ .walkthrough-heading{align-items:flex-start}
+ .quest-open-button{min-height:34px}
+}
