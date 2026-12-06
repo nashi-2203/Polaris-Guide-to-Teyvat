@@ -13,12 +13,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261206-regions1">
+
+  <style>
+    .feature-hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:34px 0 54px;position:relative}
+    .feature-tile{display:flex;align-items:center;gap:17px;min-width:0;padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,var(--panel),var(--panel2));color:var(--text);text-decoration:none;transition:transform .2s,border-color .2s}
+    .feature-tile:hover{transform:translateY(-3px);border-color:var(--gold)}
+    .feature-tile-icon{width:48px;height:48px;flex:0 0 48px;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:25px}
+    .feature-tile-copy{display:grid;gap:4px;min-width:0}.feature-tile-copy .eyebrow{font-size:9px}.feature-tile-copy strong{font:800 17px Manrope,sans-serif}.feature-tile-copy>span:last-child{font-size:12px;line-height:1.6;color:var(--muted)}
+    .feature-tile-arrow{margin-left:auto;color:var(--gold);font-size:20px}.feature-tile-secondary .feature-tile-icon{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 55%,transparent)}
+    @media(max-width:680px){.feature-hub{grid-template-columns:1fr;margin:26px 0 42px}.feature-tile{padding:18px}}
+  </style>
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
   <header class="topbar">
     <a class="brand" href="#" aria-label="Polaris Guide home"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a>
-    <nav><a href="#journey">Journey</a><a href="#how-to">How to use</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button></nav>
+    <nav><a href="#journey">Journey</a><a href="builds.html">Build guides</a><a href="#how-to">How to use</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button></nav>
   </header>
   <main>
     <section class="hero">
@@ -36,6 +46,20 @@
       <div><strong>04</strong><span>Personal progress</span></div>
     </section>
 
+
+
+    <section class="feature-hub" aria-label="More Polaris features">
+      <a class="feature-tile" id="build-guide-tile" href="builds.html">
+        <span class="feature-tile-icon" aria-hidden="true">⚔</span>
+        <span class="feature-tile-copy"><span class="eyebrow">CHARACTER DATABASE</span><strong>Character Build Guide</strong><span>Find weapons, artifacts, talent priorities, teams, and farming advice for your characters.</span></span>
+        <span class="feature-tile-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="feature-tile feature-tile-secondary" href="lore.html">
+        <span class="feature-tile-icon" aria-hidden="true">✦</span>
+        <span class="feature-tile-copy"><span class="eyebrow">WORLD ARCHIVE</span><strong>Teyvat Lore Archive</strong><span>Explore the histories, civilizations, characters, and mysteries of Teyvat.</span></span>
+        <span class="feature-tile-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
 
     <section id="region-hub" class="region-hub">
       <div class="hub-heading"><div><div class="eyebrow">CHOOSE YOUR DESTINATION</div><h2>The journey begins here.</h2><p>Select a nation to open its story route. The regions follow the Traveler's recommended journey. Inside a region, click any quest card or its View steps control to open the walkthrough.</p><p class="coverage-note">All currently listed quest cards now open a walkthrough panel. Some newer and complex quest chains still need objective-by-objective verification and may be refined as research continues.</p></div></div>
