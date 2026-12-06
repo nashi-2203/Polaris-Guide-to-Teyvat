@@ -463,6 +463,8 @@ html[data-theme="light"] body:before{
   background-repeat:no-repeat;
   background-attachment:fixed;
   opacity:.94;
+  filter:blur(6px);
+  transform:scale(1.025);
 }
 html[data-theme="light"] .starfield{
   opacity:.12;
