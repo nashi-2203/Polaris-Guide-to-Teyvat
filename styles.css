@@ -1055,3 +1055,50 @@ button,a{ -webkit-tap-highlight-color:transparent }
   .topbar .theme-toggle{top:9px;right:max(12px,env(safe-area-inset-right));width:40px;height:40px;min-height:40px}
   .topbar nav a{padding:8px 10px;font-size:11px}
 }
+
+
+/* MOBILE NAV VISUAL POLISH — retain desktop's clean navigation language */
+@media(max-width:760px){
+  .topbar{
+    background:rgba(8,20,38,.82);
+    border:0;
+    border-bottom:1px solid rgba(180,205,235,.16);
+    border-radius:0;
+    box-shadow:0 8px 26px rgba(0,0,0,.12);
+    padding:11px max(18px,env(safe-area-inset-left)) 8px;
+    gap:7px 12px;
+  }
+  .topbar .brand{font-size:13px;letter-spacing:1.8px}
+  .topbar .brand-mark{width:34px;height:34px;flex-basis:34px}
+  .topbar nav{
+    gap:clamp(17px,5vw,26px);
+    padding:3px 50px 5px 1px;
+    border-top:1px solid rgba(180,205,235,.10);
+  }
+  .topbar nav a{
+    padding:5px 0;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    color:var(--muted);
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.1px;
+  }
+  .topbar nav a:hover,.topbar nav a:focus-visible{color:var(--text)}
+  .topbar .theme-toggle{
+    top:10px;
+    right:max(18px,env(safe-area-inset-right));
+    width:38px;height:38px;min-height:38px;
+    border:1px solid rgba(220,235,255,.20);
+    background:rgba(255,255,255,.07);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+  }
+  .topbar .theme-toggle .theme-icon{font-size:17px}
+}
+@media(max-width:420px){
+  .topbar{padding-inline:max(15px,env(safe-area-inset-left))}
+  .topbar nav{gap:20px;padding-right:48px}
+  .topbar nav a{font-size:11px}
+  .topbar .theme-toggle{right:max(15px,env(safe-area-inset-right))}
+}
