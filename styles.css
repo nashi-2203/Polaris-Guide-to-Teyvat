@@ -280,3 +280,18 @@ button,select,input{font:inherit}
  .walkthrough-heading{align-items:flex-start}
  .quest-open-button{min-height:34px}
 }
+
+/* TEYVAT TILE SPOILER GATE */
+.spoiler-dialog{width:min(560px,calc(100% - 30px));padding:0;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--text);box-shadow:0 28px 90px rgba(0,0,0,.55)}
+.spoiler-dialog::backdrop{background:rgba(1,7,16,.78);backdrop-filter:blur(8px)}
+.spoiler-dialog-content{padding:clamp(24px,5vw,38px)}
+.spoiler-dialog h2{font:800 clamp(25px,5vw,34px)/1.15 Manrope,sans-serif;letter-spacing:-1px;margin:12px 0}
+.spoiler-dialog p{font-size:13px;line-height:1.8;color:var(--muted)}
+.spoiler-dialog .spoiler-emphasis{color:var(--gold);font-weight:700}
+.spoiler-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.spoiler-actions .primary-link{margin:0;border:0;cursor:pointer;font:700 13px "DM Sans",sans-serif}
+.secondary-action{padding:12px 18px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--text);font:700 13px "DM Sans",sans-serif;cursor:pointer}
+.secondary-action:hover{border-color:var(--blue);background:var(--glass-hover)}
+.teyvat-tile .tile-open{margin-top:auto}
+.teyvat-tile.region-button{min-height:245px}
+@media(max-width:520px){.spoiler-actions{display:grid;grid-template-columns:1fr}.spoiler-actions button{width:100%;justify-content:center}}
