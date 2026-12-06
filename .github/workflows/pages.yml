@@ -27,6 +27,7 @@ jobs:
           sed -i "s/__BUILD_VERSION__/$GITHUB_SHA/g" app.js
           sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" index.html
           sed -i "s|app.js?v=[^\"]*|app.js?v=$GITHUB_SHA|g" index.html
+          sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" lore.html
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > version.json
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
