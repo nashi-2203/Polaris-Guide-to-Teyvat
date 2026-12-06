@@ -424,6 +424,51 @@
 {title:"The current story",body:"Her appearances take place amid the growing conflict and the revelations surrounding Snezhnaya. The information released in game provides the basis for her current profile, while her wider personal history remains limited."},
 {title:"What is not yet known",body:"This entry deliberately avoids inventing a complete biography where the game has not supplied one. Any future character stories or quests can be added as official details become available."}
 ],
+"Aloy":[
+{title:"A visitor from another world",body:"Aloy is a crossover character from the Horizon series. She is a skilled hunter and machine fighter who arrives in Teyvat from another world. Her profile and character stories describe her survival skills and her experience as an outsider."},
+{title:"A hunter's instincts",body:"Aloy's background is rooted in the world of Horizon, where she grew up outside ordinary society and learned to survive in a dangerous wilderness. Her Teyvat profile presents her as curious about the new world and willing to help people she meets."},
+{title:"Crossover status",body:"Aloy's inclusion is a special collaboration rather than a native Teyvat origin story. Her external history belongs to the Horizon narrative, so this archive does not treat it as part of Teyvat's ancient or national history."}
+],
+"Baizhu":[
+{title:"Physician of Bubu Pharmacy",body:"Baizhu is the owner of Bubu Pharmacy in Liyue Harbor and a physician known for his skill in treating difficult illnesses. He is accompanied by Changsheng, a talking white snake who rests around his neck. His own health is fragile, and he is constantly seeking ways to extend life."},
+{title:"Changsheng and the contract",body:"Baizhu's Story Quest reveals that Changsheng's power is tied to a contract passed down through generations of healers. The contract allows its bearer to use a form of healing at a personal cost. Baizhu accepted that burden in order to continue the work of helping others."},
+{title:"The pursuit of immortality",body:"Baizhu's interest in immortality is not simply a desire to escape death. His stories explore the cost of life extension, the limits of medicine, and the responsibility of a physician who knows that every cure can carry consequences."}
+],
+"Candace":[
+{title:"Guardian of Aaru Village",body:"Candace is the guardian of Aaru Village and a descendant of King Deshret's line. She protects the village's people and enforces its customs, offering shelter to those who need it while refusing to tolerate threats against the community."},
+{title:"The desert and the Scarlet King",body:"Candace's heritage connects her to the followers of King Deshret and the history of the Great Red Sand. Her character stories explore the way the desert's past continues to shape its people and the responsibilities carried by those who inherit its traditions."},
+{title:"A protector's code",body:"Candace believes that the strong must protect the weak and that a village should remain a refuge. Her actions during the Akademiya crisis show that she is willing to question outside authority when it threatens the safety and dignity of Aaru Village."}
+],
+"Dori":[
+{title:"Lord Sangemah Bay",body:"Dori is a merchant in Sumeru who deals in rare goods, unusual inventions, and hard-to-find information. She is known for her business instincts and her ability to obtain almost anything for the right price. Her methods can be questionable, but she is not indifferent to the people she cares about."},
+{title:"A childhood shaped by loss",body:"Dori's character stories reveal that her desire for Mora grew from a painful childhood experience involving her sister's illness. She came to believe that money could solve problems that compassion alone could not. Her business empire is partly a response to that loss."},
+{title:"The merchant's choices",body:"Dori's dealings bring her into contact with the Akademiya, the desert, and people from across Sumeru. Her stories show that she can be shrewd and self-interested while still being capable of generosity when the situation touches her personal values."}
+],
+"Eula":[
+{title:"The Lawrence Clan",body:"Eula is a descendant of the Lawrence Clan, an aristocratic family whose rule over Mondstadt was marked by oppression and slavery. The clan's reputation continues to shape how people treat her, even though she rejects its old ideology."},
+{title:"Captain of the Reconnaissance Company",body:"Eula serves as Captain of the Knights of Favonius Reconnaissance Company. She is a skilled fighter and field leader who protects Mondstadt despite the distrust directed at her family name. Her formal talk of vengeance is a way of managing social hostility."},
+{title:"Choosing her own identity",body:"Eula's Story Quest explores the Lawrence family's attempt to restore its former status and her refusal to become part of that plan. She defines herself through her actions and loyalty to Mondstadt rather than through the history she inherited."}
+],
+"Fischl":[
+{title:"The Prinzessin der Verurteilung",body:"Fischl is an investigator of the Adventurers' Guild who presents herself as the Prinzessin der Verurteilung, a princess from another world. Her dramatic speech and elaborate persona are inspired by the fantasy novel Flowers for Princess Fischl, which she loved as a child."},
+{title:"Amy and the fantasy world",body:"Fischl's birth name is Amy. As a child, she found comfort in stories and in the imagined identity of the Prinzessin after feeling misunderstood by her parents and peers. Her persona became a way to express a part of herself that she struggled to show directly."},
+{title:"Oz and her companions",body:"Oz is a raven familiar who accompanies Fischl and serves as her interpreter when her speech becomes especially theatrical. Their bond is central to her identity. Her friendships with the Traveler, Mona, and the Adventurers' Guild help her reconcile her fantasy world with ordinary relationships."}
+],
+"Mona":[
+{title:"The astrologist",body:"Mona is a highly skilled astrologist who studies the stars and their relationship to fate. She follows strict principles and refuses to use astrology for dishonest profit. Her expertise is considerable, but her commitment to her craft often leaves her short of Mora."},
+{title:"The master and the Hexenzirkel",body:"Mona trained under a mysterious master who is connected to the Hexenzirkel. Her stories reveal that the astrologist's craft has deeper roots and that her master expects her to continue a serious intellectual tradition. Mona's relationship with the witches is part of the larger history of Teyvat."},
+{title:"Reading fate",body:"Mona believes that the stars reveal truths about people, but she does not treat that knowledge as permission to control their lives. Her appearances show both the power and limits of astrology, especially when it intersects with the secrets of the world and the fate of the Traveler."}
+],
+"Rosaria":[
+{title:"A nun outside convention",body:"Rosaria is a nun of the Church of Favonius who rarely attends formal services and prefers to work alone. Her cold manner and blunt speech make her an unusual member of the Church, but she takes the protection of Mondstadt seriously."},
+{title:"A childhood among bandits",body:"Rosaria was orphaned and raised by a group of bandits who treated her as a tool. She was eventually defeated by a member of the Church and brought to Mondstadt. Her difficult upbringing shaped her distrust of authority and her ability to recognize danger."},
+{title:"A covert protector",body:"Rosaria works outside the public image of the Knights and the Church, investigating threats before they reach the city. Her stories show that she has chosen to protect Mondstadt even though she does not share the warmth or optimism of many of its people."}
+],
+"Sucrose":[
+{title:"Albedo's assistant",body:"Sucrose is an alchemist in the Knights of Favonius Investigation Team and works as Albedo's assistant. She specializes in bio-alchemy and is fascinated by the possibilities of life and the natural world. Her curiosity can lead her to unusual experiments, but she is careful and methodical."},
+{title:"A childhood friendship",body:"Sucrose's character stories reveal that she once had two close childhood friends with whom she imagined exploring a special paradise. Their separation left a lasting mark on her, and her research into bio-alchemy is partly connected to her desire to understand life and create something meaningful."},
+{title:"Research and confidence",body:"Sucrose is shy in social situations and often doubts herself, but she is a capable researcher. Her friendship with Albedo and her work with the Knights give her opportunities to grow more confident while pursuing questions that matter deeply to her."}
+],
 "Albedo":[
 {title:"Identity and origins",body:"Albedo is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. He was created through the art of Khemia by the alchemist Rhinedottir, also known as Gold, and is regarded as a synthetic human. He arrived in Mondstadt under the care of the adventurer Alice and was entrusted to the care of her friend, the alchemist known as the Great Scribe."},
 {title:"Khemia, Gold and the Cataclysm",body:"Albedo's origins connect him to the forbidden art of creating life and to the catastrophe in Khaenri'ah five hundred years ago. Rhinedottir created him and later left him with a letter and a task: to travel with his master's master, find the truth of the world, and discover the meaning of his own existence. His relationship to Durin and other creations of Gold remains important to the history of Dragonspine and Mondstadt."},
