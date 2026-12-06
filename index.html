@@ -23,6 +23,12 @@
     .feature-tile-arrow{margin-left:auto;color:var(--gold);font-size:20px}.feature-tile-secondary .feature-tile-icon{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 55%,transparent)}
     @media(max-width:680px){.feature-hub{grid-template-columns:1fr;margin:26px 0 42px}.feature-tile{padding:18px}}
   </style>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/polaris-app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/polaris-app-icon.svg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Polaris Guide">
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
@@ -95,5 +101,6 @@
     <dialog id="teyvat-spoiler-dialog" class="spoiler-dialog" aria-labelledby="spoiler-title" aria-describedby="spoiler-warning"><div class="spoiler-dialog-content"><span class="region-kicker">TRAVELER, BE ADVISED</span><h2 id="spoiler-title">The world has many secrets.</h2><p id="spoiler-warning">The Teyvat Lore Archive contains major story spoilers, including revelations from Archon Quests, Interludes, World Quests, character stories, and the latest released regions. If you have not completed the story, reading ahead may reveal important twists, character fates, and the truth behind the world.</p><p class="spoiler-emphasis">Continue only if you are comfortable with full-story spoilers.</p><div class="spoiler-actions"><button id="teyvat-proceed" class="primary-link" type="button">Proceed to lore <span aria-hidden="true">→</span></button><button id="teyvat-go-back" class="secondary-action" type="button">Go back</button></div></div></dialog>
   <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
   <script src="app.js?v=20261206-regions1"></script>
+  <script src="./pwa.js?v=20261206-pwa1"></script>
 </body>
 </html>
