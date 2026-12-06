@@ -37,6 +37,12 @@
     .theme-toggle{cursor:pointer}
     @media(max-width:560px){.build-shell{padding-left:18px;padding-right:18px}.build-portrait{height:135px}.build-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/polaris-app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/polaris-app-icon.svg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Polaris Guide">
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
@@ -113,5 +119,6 @@
     document.getElementById("theme-toggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem(STORAGE_THEME,next);applyTheme(next);});
   })();
   </script>
+  <script src="./pwa.js?v=20261206-pwa1"></script>
 </body>
 </html>
