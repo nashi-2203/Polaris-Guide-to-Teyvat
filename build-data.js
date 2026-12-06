@@ -1,6 +1,6 @@
 window.POLARIS_BUILDS = {
 furina:{
-name:"Furina",rarity:5,element:"Hydro",weapon:"Sword",role:"Off-field Hydro sub-DPS / support",
+name:"Furina",recommendedLevel:90,rarity:5,element:"Hydro",weapon:"Sword",role:"Off-field Hydro sub-DPS / support",
 overview:"Furina deals sustained off-field Hydro damage and increases the team's damage through her Fanfare mechanic. Her Skill summons attacking Salon Members or a healing Singer depending on her alignment. The attacking summons drain some party HP while characters are above half health, so a team-wide healer helps build Fanfare reliably.",
 playstyle:"Use her Skill to summon the Salon Members, cast her Burst to start building the team damage bonus, then swap to the on-field damage dealer. Switch to the healing alignment when the team needs recovery. Monitor party HP and Energy Recharge.",
 weapons:[
@@ -31,7 +31,7 @@ source:{name:"Genshin Track — Furina Build Guide",url:"https://genshintrack.co
 note:"Build choices, rankings, stat ranges, and team suggestions are community recommendations, not official HoYoverse instructions. They may change as the game is updated."
 },
 noelle:{
-name:"Noelle",rarity:4,element:"Geo",weapon:"Claymore",role:"On-field Geo DPS / shielder / healer",
+name:"Noelle",recommendedLevel:90,rarity:4,element:"Geo",weapon:"Claymore",role:"On-field Geo DPS / shielder / healer",
 overview:"Noelle is a DEF-scaling Geo character who combines on-field damage with shielding and party healing. Her Burst converts her attacks to Geo, expands their reach, and converts DEF into additional ATK. While her Skill shield is active, her attacks can heal the whole party.",
 playstyle:"Use her Skill for protection, then activate her Burst and stay on field to deal Geo damage while restoring party HP through her attacks. Her Burst uptime depends on team Energy generation, so include Geo teammates or other reliable particle support where possible.",
 weapons:[
@@ -59,7 +59,7 @@ source:{name:"Genshin Track — Noelle Build Guide",url:"https://genshintrack.co
 note:"The guide distinguishes C6 DPS Noelle from a more general shielder/healer build. These are community recommendations, not official HoYoverse instructions."
 },
 arlecchino:{
-name:"Arlecchino",rarity:5,element:"Pyro",weapon:"Polearm",role:"On-field Pyro DPS",
+name:"Arlecchino",recommendedLevel:90,rarity:5,element:"Pyro",weapon:"Polearm",role:"On-field Pyro DPS",
 overview:"Arlecchino is an on-field Pyro damage dealer whose enhanced Normal Attacks consume Bond of Life. Her Skill marks enemies, and collecting those marks with a Charged Attack grants Bond of Life. During combat, her Burst is her only way to heal herself, so defensive support is especially valuable.",
 playstyle:"Apply Blood-Debt Directives with Skill, allow them to strengthen, then use a Charged Attack to collect them and gain Bond of Life. Use enhanced Normal Attacks to deal Pyro damage. Keep her Burst available as an emergency heal and reset tool; teammates cannot heal her during combat.",
 weapons:[
@@ -89,7 +89,7 @@ note:"Arlecchino cannot receive healing from teammates during combat; plan defen
 }
 ,
 columbina:{
-name:"Columbina",rarity:5,element:"Hydro",weapon:"Catalyst",role:"Off-field Hydro support / sub-DPS · Lunar Reaction enabler",
+name:"Columbina",recommendedLevel:90,rarity:5,element:"Hydro",weapon:"Catalyst",role:"Off-field Hydro support / sub-DPS · Lunar Reaction enabler",
 overview:"Columbina is an HP-scaling Hydro support who enables Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize. Her Skill provides recurring off-field Hydro damage, while her Burst creates a Lunar Domain that strengthens Lunar Reactions. Her passive also raises the party's Moonsign level.",
 playstyle:"Use her Skill to establish Gravity Ripple, then activate her Burst to create the Lunar Domain. Swap to teammates who trigger the party's Lunar Reactions while Columbina continues supporting from off-field. Balance HP, CRIT, and Energy Recharge based on her weapon and team.",
 weapons:[
@@ -117,7 +117,7 @@ source:{name:"Genshin Track — Columbina Build Guide",url:"https://genshintrack
 note:"Columbina's recommendations depend on the Lunar Reaction being used and whether she is built as a support or on-field damage dealer. These are community recommendations, not official HoYoverse instructions."
 },
 "raiden-shogun":{
-name:"Raiden Shogun",rarity:5,element:"Electro",weapon:"Polearm",role:"On-field Electro Burst DPS / Energy support",
+name:"Raiden Shogun",recommendedLevel:80,rarity:5,element:"Electro",weapon:"Polearm",role:"On-field Electro Burst DPS / Energy support",
 overview:"Raiden Shogun combines on-field Burst damage with off-field Electro application and team Energy restoration. Her Skill periodically attacks alongside the active character and increases party Burst damage. Her Burst converts her attacks into a temporary Electro sword stance and restores Energy to teammates.",
 playstyle:"Use her Skill early to apply the Eye of Stormy Judgment and improve Burst damage. Activate teammates' Bursts to build Resolve, then use Raiden's Burst for her main damage window and team Energy restoration. Build Energy Recharge while maintaining a useful CRIT and ATK balance.",
 weapons:[
