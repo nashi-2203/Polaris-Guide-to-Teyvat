@@ -312,6 +312,57 @@ const completed = new Set(JSON.parse(localStorage.getItem(STORAGE_PROGRESS) || "
 const STORAGE_STEP_PROGRESS = "polaris-teyvat-step-progress";
 const stepProgress = new Set(JSON.parse(localStorage.getItem(STORAGE_STEP_PROGRESS) || "[]"));
 const QUEST_STEP_GUIDES = {
+ "prologue-1":[
+  "Follow Paimon along the shoreline and complete the movement tutorial.",
+  "Activate the Teleport Waypoint, then follow Paimon to the cliff and climb to the top.",
+  "Follow the path toward Mondstadt and meet Paimon at the overlook.",
+  "Swim to the island in Starfell Lake and interact with the Statue of The Seven to receive Anemo.",
+  "Complete the Elemental Skill and Elemental Burst tutorials by defeating the Pyro Slimes.",
+  "Continue through Whispering Woods toward Mondstadt.",
+  "Investigate the glowing Crimson Crystal after the scene with Paimon.",
+  "Continue toward Mondstadt and meet Amber.",
+  "Use Amber's charged shots to defeat the airborne slimes, then follow her to the nearby Teleport Waypoint.",
+  "Clear the Hilichurl camp with Amber and speak with her.",
+  "Enter Mondstadt and meet Amber at the fountain plaza.",
+  "Complete the gliding tutorial and fend off Stormterror during the attack.",
+  "Go to the Knights of Favonius Headquarters and speak with Jean and Lisa.",
+  "Meet Amber at the Temple of the Falcon, speak with her, then enter and complete the domain.",
+  "Meet Kaeya at the Temple of the Wolf, speak with him, then enter and complete the domain.",
+  "Meet Lisa at the Temple of the Lion, speak with her, then enter and complete the domain to finish the Prologue's first act."
+ ],
+ "prologue-2":[
+  "Reach Adventure Rank 10, then go to the fountain plaza near Mondstadt's cathedral to begin the next chapter.",
+  "Attend the Knights of Favonius meeting, then leave the headquarters and speak with Paimon.",
+  "Use Elemental Sight to follow the trail and investigate the disturbance.",
+  "Find and speak with Venti.",
+  "Meet Venti at the Anemo Statue of The Seven and defeat the Eye of the Storm.",
+  "Go to the Cathedral and continue the conversation about the Holy Lyre.",
+  "Wait until night (18:00–06:00) and enter the Cathedral's basement.",
+  "Avoid the guards and escape the Cathedral.",
+  "Use the glider to escape toward the marked destination before time runs out.",
+  "After the tavern scene, return to the tavern between 00:00 and 06:00.",
+  "Go to the Fatui hideout south of Mondstadt and retrieve the Holy Lyre der Himmel.",
+  "Return to the tavern and continue the conversation with Venti.",
+  "Select Fallen Tears in the quest menu and clear the challenge at Thousand Winds Temple.",
+  "Select Hidden Tears and complete the marked ruin challenge.",
+  "Select Stolen Tears and complete the challenge at the Eclipse Tribe camp in Dadaupa Gorge.",
+  "Go to Dawn Winery, then continue to Starsnatch Cliff and follow the final quest markers."
+ ],
+ "prologue-3":[
+  "Reach Adventure Rank 18, then go to Dawn Winery and speak with the group.",
+  "Follow the marker and defeat the Abyss Mage's attackers.",
+  "Travel to the entrance of Stormterror's Lair and defeat the enemies blocking the approach.",
+  "Enter the lair and follow the route through the ruins toward the tower.",
+  "Use the wind currents and climb the ruined structure to reach the top of the tower.",
+  "Investigate the seal and speak with Venti to learn how the light actuators work.",
+  "Activate the three remaining light actuators around Stormterror's Lair. Collect the nearby light orbs and bring them to each actuator; the three sites can be completed in any order.",
+  "Return to the top of the tower after all three seals are broken.",
+  "Enter the domain and confront Stormterror (Dvalin). Complete the aerial phase, then defeat him in the domain.",
+  "Return to Mondstadt and speak with Amber, then check in with Cyrus, Nimrod, and Grace.",
+  "Go to Good Hunter, speak with Kaeya, and sit with Amber when prompted.",
+  "Go to the Cathedral and speak with Barbara, Jean, and Venti.",
+  "Leave the Cathedral and meet Venti at the Statue of The Seven in Windrise to conclude the act."
+ ],
  "tatara-tales":[
   "At Kujou Encampment, speak with Toranosuke and Miyuki about the situation at Tatarasuna.",
   "Find Xavier at the marked location near the Mikage Furnace.",
