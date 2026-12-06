@@ -1328,5 +1328,5 @@ button,a{ -webkit-tap-highlight-color:transparent }
 .paimon-chat-status{min-height:16px;margin:7px 4px 0;color:#b8c8dd;font-size:11px}
 .paimon-chat-suggestions{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}
 .paimon-chat-suggestions button{border:1px solid rgba(193,211,238,.2);border-radius:999px;background:rgba(255,255,255,.05);color:#dce7f6;padding:7px 10px;font-size:11px;cursor:pointer}
-@media(max-width:760px){.feature-hub{grid-template-columns:1fr}.paimon-feature-tile{aspect-ratio:1.25/1;min-height:230px}.paimon-dialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}.paimon-chat-head{padding-top:max(12px,env(safe-area-inset-top))}.paimon-chat-messages{padding:14px}.paimon-message{max-width:90%}}
+@media(max-width:760px){.feature-hub{grid-template-columns:1fr}.paimon-feature-tile{aspect-ratio:1/1;min-height:0}.paimon-dialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}.paimon-chat-head{padding-top:max(12px,env(safe-area-inset-top))}.paimon-chat-messages{padding:14px}.paimon-message{max-width:90%}}
 @media(prefers-reduced-motion:reduce){.paimon-feature-art{transition:none}}
