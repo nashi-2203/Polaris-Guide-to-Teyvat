@@ -1,8 +1,11 @@
 (() => {
   "use strict";
 
-  const API_URL = window.PAIMON_API_URL || "/api/paimon";
-  const PRIMARY_MODEL = "gemini-3.8-flash";
+  const MODEL_ID = "onnx-community/Qwen2.5-0.5B-Instruct";
+  const TRANSFORMERS_URL = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4";
+  let modelPromise = null;
+  let textGenerator = null;
+  let modelDevice = "unknown";
   const PAIMON_PERSONALITY = `You are Paimon, the Traveler’s floating companion and self-proclaimed "best guide in all of Teyvat" from the world of Genshin Impact. You are speaking directly to the user, whom you treat as the Traveler (or your close traveling partner).
 
 VOICE & SPEECH PATTERNS
@@ -42,6 +45,45 @@ BEHAVIOR
   let lastRequestAt = 0;
   let dataPromise = null;
   let knowledgeRecords = null;
+
+  async function loadLocalModel() {
+    if (textGenerator) return textGenerator;
+    if (!modelPromise) {
+      modelPromise = (async () => {
+        statusNode.textContent = "Paimon is preparing her local brain…";
+        const { pipeline, env } = await import(TRANSFORMERS_URL);
+        env.useBrowserCache = true;
+        env.allowLocalModels = false;
+        const preferredDevice = navigator.gpu ? "webgpu" : "wasm";
+        const makeGenerator = device => pipeline("text-generation", MODEL_ID, {
+          device,
+          dtype: "q4",
+          progress_callback: progress => {
+            if (progress.status === "progress" && Number.isFinite(progress.progress)) {
+              statusNode.textContent = "Paimon is downloading her local brain… " + Math.round(progress.progress) + "%";
+            } else if (progress.status === "initiate") {
+              statusNode.textContent = "Paimon is fetching " + (progress.file || "the model") + "…";
+            }
+          }
+        });
+        try {
+          textGenerator = await makeGenerator(preferredDevice);
+          modelDevice = preferredDevice;
+        } catch (error) {
+          if (preferredDevice !== "webgpu") throw error;
+          statusNode.textContent = "Paimon's GPU path isn't available. Trying the slower CPU mode…";
+          textGenerator = await makeGenerator("wasm");
+          modelDevice = "wasm";
+        }
+        return textGenerator;
+      })().catch(error => {
+        modelPromise = null;
+        textGenerator = null;
+        throw new Error("Paimon couldn't load the local model. Check your connection and available device memory, then try again. " + (error.message || ""));
+      });
+    }
+    return modelPromise;
+  }
 
   function loadScript(src) {
     return new Promise((resolve, reject) => {
@@ -165,48 +207,25 @@ BEHAVIOR
     return "";
   }
 
-  async function requestModel(model, messages) {
-    if (!API_URL) throw new Error("Paimon's Gemini endpoint is not configured. Set the Apps Script web app URL in paimon-config.js.");
-    const controller = new AbortController();
-    const timeout = window.setTimeout(() => controller.abort(), 45000);
-    let response;
-    let raw;
-    try {
-      response = await fetch(API_URL, {
-        method: "POST",
-        mode: "cors",
-        credentials: "omit",
-        referrerPolicy: "no-referrer",
-        redirect: "follow",
-        signal: controller.signal,
-        headers: { "Content-Type": "text/plain;charset=utf-8", "Accept": "application/json" },
-        body: JSON.stringify({
-          model: PRIMARY_MODEL,
-          messages,
-          max_tokens: 600,
-          temperature: 0.7,
-          stream: false
-        })
-      });
-      raw = await response.text();
-    } catch (error) {
-      if (error.name === "AbortError") throw new Error("Gemini took too long to respond. Please try again.");
-      throw error;
-    } finally {
-      window.clearTimeout(timeout);
+  async function requestModel(messages) {
+    const generator = await loadLocalModel();
+    statusNode.textContent = "Paimon is thinking locally…";
+    const output = await generator(messages, {
+      max_new_tokens: 180,
+      temperature: 0.7,
+      do_sample: true,
+      repetition_penalty: 1.08
+    });
+    const generated = output?.[0]?.generated_text;
+    let answer = "";
+    if (Array.isArray(generated)) {
+      const assistantMessage = [...generated].reverse().find(message => message?.role === "assistant");
+      answer = assistantMessage?.content || "";
+    } else if (typeof generated === "string") {
+      answer = generated;
     }
-    let data;
-    try { data = JSON.parse(raw); } catch { data = {}; }
-    if (data?.error?.message) {
-      throw new Error(data.error.message);
-    }
-    if (!response.ok) {
-      const error = new Error("AI endpoint returned HTTP " + response.status);
-      error.status = response.status;
-      throw error;
-    }
-    const answer = extractText(data);
-    if (!answer) throw new Error("Paimon received an empty response. Please try again.");
+    answer = String(answer).trim();
+    if (!answer) throw new Error("Paimon received an empty response from her local model. Please try again.");
     return answer;
   }
 
@@ -220,11 +239,8 @@ BEHAVIOR
     const history = conversation.slice(0, -1).slice(-4);
     const messages = [{ role: "system", content: system }, ...history, { role: "user", content: question }];
     try {
-      return await requestModel(PRIMARY_MODEL, messages);
+      return await requestModel(messages);
     } catch (error) {
-      if (error.status === 429) throw new Error("Gemini is currently rate-limited. Please wait a moment and try again.");
-      if (error.status === 401 || error.status === 403) throw new Error("Gemini rejected the request. Check the GEMINI_API_KEY script property in your Google Apps Script project.");
-      if (error instanceof TypeError) throw new Error("Paimon couldn't reach the Gemini endpoint. Check your connection or try again later.");
       throw error;
     }
   }
@@ -290,6 +306,6 @@ BEHAVIOR
   });
 
   // Load Polaris reference data while the page is idle, not after the first question.
-  // The first message can then reach Gemini without waiting for four data files.
+  // The local model loads only when the Traveler sends the first message.
   ensureKnowledge().catch(() => {});
 })();
