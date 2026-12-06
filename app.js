@@ -266,6 +266,32 @@ LATE_STORY_QUESTS.forEach(([region,chapter,title,desc,start,gate])=>{
  addGuide(region,"Character Story · "+chapter,"Story Quest",title,desc,"Permanent character or festival story; recommended in its narrative window.",start,gate,"https://teyvatica.com/story/sq");
 });
 
+
+const HANGOUT_ROWS = [
+["Mondstadt","Barbara","Wellspring of Healing","Barbara's invitation story follows a day spent helping the Deaconess and the people she cares for."],
+["Liyue","Beidou","When the Crux Shines Bright","Beidou invites the Traveler aboard the Crux and introduces them to her crew."],
+["Mondstadt","Bennett","Fantastic Voyage","Bennett's unlucky adventures take the Traveler through a series of branching expeditions."],
+["Liyue","Chongyun","Signs of Evil","The exorcist Chongyun investigates rumors of evil spirits around Liyue."],
+["Mondstadt","Diona","The Cat and the Cocktail","Diona asks the Traveler to help her make drinks that will ruin Mondstadt's taverns."],
+["Sumeru","Faruzan","A Confounding Conundrum","Faruzan asks for help with a research problem and a difficult student."],
+["Inazuma","Gorou","The Canine General's Special Operations","Gorou asks the Traveler to help with a secret operation and his public image."],
+["Mondstadt","Kaeya","Shenanigans and Sweet Wine","Kaeya's invitation turns into a day of errands, old acquaintances, and stories around Mondstadt."],
+["Sumeru","Kaveh","The Pendulum of Weal and Woe","Kaveh's financial troubles lead the Traveler through several possible solutions."],
+["Inazuma","Kuki Shinobu","The Gang's Daily Deeds","Shinobu asks the Traveler to help manage the Arataki Gang's latest problems."],
+["Sumeru","Layla","Ever Silent Stars","Layla's research and sleepwalking lead to several possible explanations for her mysterious helper."],
+["Fontaine","Lynette","Checks & Cats","Lynette invites the Traveler to help with a set of tests and a mystery involving her work."],
+["Liyue","Ningguang","The Jade Chamber's Returning Guest","Ningguang invites the Traveler to help with the Jade Chamber and its many visitors."],
+["Mondstadt","Noelle","Chivalric Training","Noelle asks the Traveler to help her train and prepare for the Knights of Favonius."],
+["Mondstadt","Noelle","Knightly Exam Prep","Noelle travels to Liyue to prepare for the next stage of her knightly ambitions."],
+["Inazuma","Sayu","Yoohoo Art: Seichou no Jutsu","Sayu asks for help with a mission and her constant struggle to get enough sleep."],
+["Inazuma","Shikanoin Heizou","Trap 'Em by Storm","Heizou asks the Traveler to help investigate a mystery involving missing people and missing items."],
+["Inazuma","Thoma","A Housekeeper's Daily Chores","Thoma invites the Traveler to help with the Yashiro Commission's domestic affairs."],
+["Liyue","Yun Jin","A Song That Knows Grace","Yun Jin asks the Traveler to help with a performance and a story about opera."]
+];
+HANGOUT_ROWS.forEach(([region,character,title,desc])=>{
+ addGuide(region,"Hangout Event · "+character,"Hangout Event",character+" — "+title,desc,"Branching character story with multiple endings; replay branches from the Hangout route map.", "Open Paimon's Menu → Quests → Story Quests → Hangout Events, select "+character+", then choose Act I"+(title==="Knightly Exam Prep"?" (Act II)":"")+" and follow the route map.","Adventure Rank 26 or above, 2 Story Keys per act, and the character-specific Archon/Story Quest prerequisites shown in the Hangout menu.","https://genshin-impact.fandom.com/wiki/Hangout_Event");
+});
+
 const APP_BUILD_VERSION = "__BUILD_VERSION__";
 fetch("version.json?check=" + Date.now(), { cache: "no-store" })
   .then(response => response.ok ? response.json() : null)
