@@ -22,6 +22,12 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Stamp build version and cache-bust assets
+        run: |
+          sed -i "s/__BUILD_VERSION__/$GITHUB_SHA/g" app.js
+          sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" index.html
+          sed -i "s|app.js?v=[^\"]*|app.js?v=$GITHUB_SHA|g" index.html
+          printf '{"commit":"%s"}\n' "$GITHUB_SHA" > version.json
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
