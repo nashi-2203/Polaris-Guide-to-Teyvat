@@ -23,7 +23,7 @@ const image=(url,alt,cls="build-image")=>url?'<img class="'+cls+'" src="'+esc(ur
 if(!character){root.innerHTML='<div class="build-empty"><h2>Character not found</h2><p>This entry is not in the current Polaris character index.</p><p><a href="builds.html">Return to the character directory</a></p></div>';}
 else{
 const meta=[character.region,character.element,character.weaponType,character.rarity?(character.rarity+"★"):null].filter(Boolean);
-let html='<header class="build-hero"><span class="eyebrow">'+esc(meta.join(" · "))+'</span><h1>'+esc(character.name)+'</h1><p class="build-sub">'+esc(data?.role||character.lore?.status||"Character profile")+'</p><div class="build-meta">'+meta.map(x=>'<span class="build-chip">'+esc(x)+'</span>').join("")+'</div></header>';
+let html='<header class="build-hero"><span class="eyebrow">'+esc(meta.join(" · "))+'</span><h1>'+esc(character.name)+'</h1><p class="build-sub">'+esc(data?.role||character.role||character.lore?.status||"Character profile")+'</p><div class="build-meta">'+meta.map(x=>'<span class="build-chip">'+esc(x)+'</span>').join("")+'</div></header>';
 const lore=character.lore;
 html+=section("Character profile",'<div class="build-profile"><div><p>'+(lore?esc(lore.summary):"A complete character biography has not yet been verified for this entry. This page will be expanded as released in-game material is reviewed.")+'</p><p class="build-sub">'+esc(lore?.status||("Region: "+character.region))+'</p></div>'+image(character.portrait,character.name+" portrait","build-profile-art")+'</div>');
 const talentCards=(character.talents||[]).map(t=>'<article class="build-talent-card">'+image(t.icon,character.name+" "+t.type+" icon")+'<strong>'+esc(t.type)+'</strong></article>').join("");
