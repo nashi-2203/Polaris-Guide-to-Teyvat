@@ -76,7 +76,7 @@
     const count=document.getElementById("build-count");
     const empty=document.getElementById("build-empty");
     if(!atlas||!Array.isArray(atlas.characters)){count.textContent="The character roster could not be loaded.";return;}
-    const characters=atlas.characters.filter(c=>c.name!=="Aether"&&c.name!=="Lumine");
+    const characters=atlas.characters;
     const slugify=name=>name.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     const token=c=>c.token||c.name.replace(/[^A-Za-z]/g,"");
     const regions=[...new Set(characters.map(c=>c.region))].sort();
