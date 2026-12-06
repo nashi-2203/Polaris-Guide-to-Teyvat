@@ -120,130 +120,88 @@ const $ = selector => document.querySelector(selector);
 const STORAGE_PROGRESS = "polaris-teyvat-completed";
 const STORAGE_THEME = "polaris-teyvat-theme";
 const completed = new Set(JSON.parse(localStorage.getItem(STORAGE_PROGRESS) || "[]"));
-const regions = [...new Set(QUESTS.map(q => q.region))];
-regions.forEach(region => {
-  const option = document.createElement("option");
-  option.value = region;
-  option.textContent = region;
-  $("#region-filter").append(option);
-});
-
-function applyTheme(theme) {
-  const chosen = theme === "light" ? "light" : "dark";
-  document.documentElement.dataset.theme = chosen;
-  const button = $("#theme-toggle");
-  const lightMode = chosen === "light";
-  button.setAttribute("aria-pressed", String(lightMode));
-  button.setAttribute("aria-label", lightMode ? "Switch to dark mode" : "Switch to light mode");
-  button.querySelector(".theme-icon").textContent = lightMode ? "☾" : "☼";
-  button.querySelector(".theme-label").textContent = lightMode ? "Dark mode" : "Light mode";
-  const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = lightMode ? "#f3f6fb" : "#081426";
+const REGION_ORDER = ["Mondstadt","Liyue","Inazuma","Sumeru","Fontaine","Natlan","Nod-Krai","Snezhnaya"];
+const REGION_INFO = {
+"Mondstadt":{subtitle:"The City of Freedom",description:"A land of open winds, rolling green fields, and songs carried across Cider Lake. Begin the Traveler's story where the journey first took root.",image:"https://1.bp.blogspot.com/-qi_FUXPHiUo/YFRHUR8ulRI/AAAAAAAAAQ4/PY0nMbE7qkQpYrTteNUpznPNNuEZHV5KACLcBGAsYHQ/w1200-h630-p-k-no-nu/2019102811522476460.jpg"},
+"Liyue":{subtitle:"The Harbor of Contracts",description:"A nation of towering stone peaks, ancient traditions, and a bustling harbor where mortals and adepti share a long history.",image:"https://w0.peakpx.com/wallpaper/234/548/HD-wallpaper-video-game-genshin-impact-liyue-genshin-impact.jpg"},
+"Inazuma":{subtitle:"The Nation of Eternity",description:"An archipelago shaped by storms, sacred sakura, and the pursuit of eternity beneath the watch of the Shogun.",image:"https://static1-br.millenium.gg/articles/5/15/18/5/%40/162351-imagem-2023-06-28-170422299-full-1.png"},
+"Sumeru":{subtitle:"The Nation of Wisdom",description:"From the rainforest's great tree to the endless desert, knowledge and forgotten history lie beneath every path.",image:"https://media.techtribune.net/uploads/2022/08/genshin-impact-sumeru-1.jpg"},
+"Fontaine":{subtitle:"The Nation of Justice",description:"A nation of flowing water, grand theatres, elegant cities, and mysteries hidden beneath the surface.",image:"https://static.actugaming.net/media/2023/08/genshin-impact-fontaine-20.jpg"},
+"Natlan":{subtitle:"The Nation of War",description:"A land of blazing valleys, ancient oaths, and courageous tribes who stand together against the Abyss.",image:"https://prod.assets.earlygamecdn.com/images/Genshin-Impact_Natlan.jpg?transform=Article+Webp"},
+"Nod-Krai":{subtitle:"The Land Beneath the Moon",description:"A northern frontier of moonlit shores, competing factions, and secrets that draw the Traveler toward the far north.",image:"https://live.staticflickr.com/65535/54747409135_af4b88803d_h.jpg"},
+"Snezhnaya":{subtitle:"The Nation of Eternal Winter",description:"A frozen land of steel, snowstorms, and the Fatui's influence. The journey's northern chapter awaits.",image:"https://gamedaily.com/.image/MTU6MDAwMDAwMDAwMDQyMTI0/genshin-impact-snezhnaya-capital.png?ar=16-9&profile=w828"}
+};
+let selectedRegion = null;
+function applyTheme(theme){
+ const chosen=theme==="light"?"light":"dark";document.documentElement.dataset.theme=chosen;
+ const button=$("#theme-toggle"),light=chosen==="light";
+ button.setAttribute("aria-pressed",String(light));button.setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");
+ button.querySelector(".theme-icon").textContent=light?"☾":"☼";button.querySelector(".theme-label").textContent=light?"Dark mode":"Light mode";
+ const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=light?"#dce3ec":"#0b1220";
 }
-applyTheme(localStorage.getItem(STORAGE_THEME) || "dark");
-$("#theme-toggle").addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  localStorage.setItem(STORAGE_THEME, next);
-  applyTheme(next);
-});
-
-function updateProgress() {
-  const count = QUESTS.filter(q => completed.has(q.id)).length;
-  const percent = QUESTS.length ? Math.round(count / QUESTS.length * 100) : 0;
-  $("#progress-label").textContent = percent + "%";
-  $("#progress-fill").style.width = percent + "%";
-  $("#progress-count").textContent = count + " of " + QUESTS.length + " listed steps completed";
-  const next = QUESTS.find(q => !completed.has(q.id));
-  $("#next-gate").querySelector("h3").textContent = next ? next.title : "All listed steps completed";
-  $("#next-gate").querySelector("p").textContent = next ? "Before moving on: " + next.gate : "The current guide checklist is complete. Check for new game updates to continue.";
+applyTheme(localStorage.getItem(STORAGE_THEME)||"dark");
+$("#theme-toggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem(STORAGE_THEME,next);applyTheme(next);});
+function updateProgress(){
+ const count=QUESTS.filter(q=>completed.has(q.id)).length,percent=QUESTS.length?Math.round(count/QUESTS.length*100):0;
+ $("#progress-label").textContent=percent+"%";$("#progress-fill").style.width=percent+"%";
+ $("#progress-count").textContent=count+" of "+QUESTS.length+" listed steps completed";
+ const next=QUESTS.find(q=>!completed.has(q.id));
+ $("#next-gate").querySelector("h3").textContent=next?next.title:"All listed steps completed";
+ $("#next-gate").querySelector("p").textContent=next?"Next unfinished step in the full journey: "+next.gate:"The current guide checklist is complete. Check for new game updates to continue.";
 }
-
-function render() {
-  const term = $("#search").value.trim().toLowerCase();
-  const region = $("#region-filter").value;
-  const type = $("#type-filter").value;
-  const filtered = QUESTS.filter(q =>
-    (region === "all" || q.region === region) &&
-    (type === "all" || q.type === type) &&
-    [q.title, q.desc, q.region, q.chapter, q.note, q.gate].join(" ").toLowerCase().includes(term)
-  );
-  const root = $("#timeline");
-  root.replaceChildren();
-  let lastRegion = "";
-  filtered.forEach((q, index) => {
-    if (q.region !== lastRegion) {
-      const heading = document.createElement("div");
-      heading.className = "region-heading";
-      const title = document.createElement("h3");
-      title.textContent = q.region;
-      const sub = document.createElement("span");
-      sub.textContent = q.chapter;
-      heading.append(title, sub);
-      root.append(heading);
-      lastRegion = q.region;
-    }
-    const card = document.createElement("article");
-    card.className = "quest-card" + (completed.has(q.id) ? " done" : "");
-    const number = document.createElement("div");
-    number.className = "quest-number";
-    number.textContent = String(QUESTS.indexOf(q) + 1).padStart(2, "0");
-    const main = document.createElement("div");
-    main.className = "quest-main";
-    const meta = document.createElement("div");
-    meta.className = "quest-meta";
-    const tag = document.createElement("span");
-    tag.className = "tag " + (q.type === "Archon Quest" ? "archon" : q.type === "Interlude" ? "interlude" : q.type === "Hidden Quest" ? "hidden" : "");
-    tag.textContent = q.type;
-    const chapter = document.createElement("span");
-    chapter.className = "tag";
-    chapter.textContent = q.chapter;
-    meta.append(tag, chapter);
-    const title = document.createElement("h4");
-    title.className = "quest-title";
-    title.textContent = q.title;
-    const desc = document.createElement("p");
-    desc.className = "quest-desc";
-    desc.textContent = q.desc;
-    const detail = document.createElement("div");
-    detail.className = "quest-detail";
-    const whyLabel = document.createElement("strong");
-    whyLabel.textContent = "Why here: ";
-    const why = document.createElement("span");
-    why.textContent = q.note;
-    const gateLabel = document.createElement("strong");
-    gateLabel.textContent = "Unlock / prerequisite: ";
-    const gate = document.createElement("span");
-    gate.textContent = q.gate;
-    detail.append(whyLabel, why, document.createElement("br"), gateLabel, gate);
-    const source = document.createElement("a");
-    source.className = "quest-source";
-    source.href = q.source;
-    source.target = "_blank";
-    source.rel = "noopener";
-    source.textContent = "Reference ↗";
-    main.append(meta, title, desc, detail, source);
-    const label = document.createElement("label");
-    label.className = "quest-check";
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.checked = completed.has(q.id);
-    const checkText = document.createElement("span");
-    checkText.textContent = "Completed";
-    checkbox.addEventListener("change", () => {
-      if (checkbox.checked) completed.add(q.id);
-      else completed.delete(q.id);
-      localStorage.setItem(STORAGE_PROGRESS, JSON.stringify([...completed]));
-      card.classList.toggle("done", checkbox.checked);
-      updateProgress();
-    });
-    label.append(checkbox, checkText);
-    card.append(number, main, label);
-    root.append(card);
-  });
-  $("#empty-state").hidden = filtered.length > 0;
-  updateProgress();
+function renderRegionTiles(){
+ const root=$("#region-grid");root.replaceChildren();
+ const teyvat=document.createElement("article");teyvat.className="region-tile teyvat-tile";
+ teyvat.innerHTML='<div class="region-tile-content"><span class="region-kicker">THE WORLD</span><h3>Teyvat</h3><p>A world where the seven elements flow and converge. Its ancient history, Archons, and mysteries connect every nation.</p><span class="tile-status">World overview · Coming later</span></div>';root.append(teyvat);
+ REGION_ORDER.forEach((region,index)=>{
+  const info=REGION_INFO[region],items=QUESTS.filter(q=>q.region===region),done=items.filter(q=>completed.has(q.id)).length;
+  const tile=document.createElement("button");tile.type="button";tile.className="region-tile region-button";
+  tile.style.setProperty("--tile-image",'url("'+info.image+'")');tile.setAttribute("aria-label","Open "+region+" story guide");
+  tile.innerHTML='<div class="region-tile-content"><span class="region-kicker">REGION '+String(index+1).padStart(2,"0")+'</span><h3></h3><span class="region-subtitle"></span><p></p><span class="tile-progress"></span><span class="tile-open">Explore region <span aria-hidden="true">↗</span></span></div>';
+  tile.querySelector("h3").textContent=region;tile.querySelector(".region-subtitle").textContent=info.subtitle;tile.querySelector("p").textContent=info.description;
+  tile.querySelector(".tile-progress").textContent=done+" / "+items.length+" listed steps completed";
+  tile.addEventListener("click",()=>openRegion(region));root.append(tile);
+ });
 }
-["search", "region-filter", "type-filter"].forEach(id => {
-  $("#" + id).addEventListener(id === "search" ? "input" : "change", render);
-});
-render();
+function openRegion(region){
+ selectedRegion=region;const info=REGION_INFO[region];$("#region-hub").hidden=true;$("#journey").hidden=false;
+ $("#journey-title").textContent=region;$("#journey-description").textContent=info.subtitle+" — follow the recommended story route for this region.";
+ $("#journey").style.setProperty("--region-image",'url("'+info.image+'")');$("#region-filter").value=region;$("#search").value="";$("#type-filter").value="all";
+ render();window.scrollTo({top:$("#journey").getBoundingClientRect().top+window.scrollY-90,behavior:"smooth"});
+}
+function showRegionHub(){selectedRegion=null;$("#journey").hidden=true;$("#region-hub").hidden=false;renderRegionTiles();window.scrollTo({top:0,behavior:"smooth"});}
+function render(){
+ if(!selectedRegion)return;
+ const term=$("#search").value.trim().toLowerCase(),type=$("#type-filter").value;
+ const all=QUESTS.filter(q=>q.region===selectedRegion);
+ const filtered=all.filter(q=>(type==="all"||q.type===type)&&[q.title,q.desc,q.region,q.chapter,q.note,q.gate].join(" ").toLowerCase().includes(term));
+ const root=$("#timeline");root.replaceChildren();let lastChapter="";
+ filtered.forEach(q=>{
+  if(q.chapter!==lastChapter){const heading=document.createElement("div");heading.className="region-heading";const title=document.createElement("h3");title.textContent=q.chapter;const sub=document.createElement("span");sub.textContent=q.type;heading.append(title,sub);root.append(heading);lastChapter=q.chapter;}
+  const card=document.createElement("article");card.className="quest-card"+(completed.has(q.id)?" done":"");
+  const number=document.createElement("div");number.className="quest-number";number.textContent=String(all.indexOf(q)+1).padStart(2,"0");
+  const main=document.createElement("div");main.className="quest-main";const meta=document.createElement("div");meta.className="quest-meta";
+  const tag=document.createElement("span");tag.className="tag "+(q.type==="Archon Quest"?"archon":q.type==="Interlude"?"interlude":q.type==="Hidden Quest"?"hidden":"");tag.textContent=q.type;
+  const chapter=document.createElement("span");chapter.className="tag";chapter.textContent=q.chapter;meta.append(tag,chapter);
+  const title=document.createElement("h4");title.className="quest-title";title.textContent=q.title;
+  const desc=document.createElement("p");desc.className="quest-desc";desc.textContent=q.desc;
+  const detail=document.createElement("div");detail.className="quest-detail";const whyLabel=document.createElement("strong");whyLabel.textContent="Why here: ";
+  const why=document.createElement("span");why.textContent=q.note;const gateLabel=document.createElement("strong");gateLabel.textContent="Unlock / prerequisite: ";
+  const gate=document.createElement("span");gate.textContent=q.gate;detail.append(whyLabel,why,document.createElement("br"),gateLabel,gate);
+  const source=document.createElement("a");source.className="quest-source";source.href=q.source;source.target="_blank";source.rel="noopener";source.textContent="Reference ↗";
+  main.append(meta,title,desc,detail,source);
+  const label=document.createElement("label");label.className="quest-check";const checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.checked=completed.has(q.id);
+  const checkText=document.createElement("span");checkText.textContent="Completed";
+  checkbox.addEventListener("change",()=>{if(checkbox.checked)completed.add(q.id);else completed.delete(q.id);localStorage.setItem(STORAGE_PROGRESS,JSON.stringify([...completed]));card.classList.toggle("done",checkbox.checked);updateProgress();renderRegionTiles();});
+  label.append(checkbox,checkText);card.append(number,main,label);root.append(card);
+ });
+ $("#empty-state").hidden=filtered.length>0;
+ const index=REGION_ORDER.indexOf(selectedRegion),next=$("#next-region");
+ if(index<REGION_ORDER.length-1){next.disabled=false;next.textContent="Proceed to "+REGION_ORDER[index+1]+" →";}
+ else{next.disabled=true;next.textContent="You have reached the end of the regional journey";}
+ updateProgress();
+}
+$("#back-to-regions").addEventListener("click",showRegionHub);
+$("#next-region").addEventListener("click",()=>{const index=REGION_ORDER.indexOf(selectedRegion);if(index>=0&&index<REGION_ORDER.length-1)openRegion(REGION_ORDER[index+1]);});
+$("#search").addEventListener("input",render);$("#type-filter").addEventListener("change",render);
+renderRegionTiles();updateProgress();
