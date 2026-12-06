@@ -319,6 +319,61 @@
 {title:"Ancient Names and the heroes",body:"The Ancient Names are connected to Natlan's history and the memories of those who defended the nation. Xilonen's work helps maintain and interpret this tradition. Her role links practical craftsmanship with the deeper systems that support the Pilgrimage and the Night Kingdom."},
 {title:"A practical craftswoman",body:"Xilonen's character stories reveal a confident and capable artisan who values precision and independence. She approaches problems with technical skill and a grounded outlook, while remaining connected to the people and customs of her tribe."}
 ],
+"Aino":[
+{title:"The mechanic of Nod-Krai",body:"Aino is a young mechanic and inventor whose work supports the people of Nod-Krai. Her curiosity leads her to experiment with unusual devices and Kuuvahki technology. She is practical and energetic, and her inventions often become important to the people around her."},
+{title:"Ineffa and artificial life",body:"Aino created Ineffa, an advanced automaton whose development raises questions about memory, identity, and the difference between a machine and a person. Their relationship is not simply that of owner and device; Aino's care and Ineffa's growing independence become central to their stories."},
+{title:"The northern crisis",body:"Aino's work brings her into the wider events affecting Nod-Krai, including the Holy Soil phenomenon and the region's ancient powers. Her character story establishes her role as an inventor and her connections to the frontier communities."}
+],
+"Columbina":[
+{title:"The Damselette",body:"Columbina is the Third of the Eleven Fatui Harbingers, known by the title Damselette. Her quiet manner and unusual presence distinguish her from the other Harbingers. Her identity is closely connected to the lunar powers and the history of Nod-Krai."},
+{title:"The Moon Maiden",body:"Released story material reveals that Columbina's origins are tied to the Frostmoon traditions and to a being whose nature is not ordinary human. Her relationship to the lunar powers and to the people of Nod-Krai forms a major part of the northern storyline."},
+{title:"A place in the Fatui",body:"Columbina's position among the Harbingers gives her influence within the Fatui, but her motives and personal loyalties are not always clear. The story gradually reveals more about her origins and her connection to the Tsaritsa's plans; unresolved elements remain deliberately open."}
+],
+"Flins":[
+{title:"A Lightkeeper of Nod-Krai",body:"Flins is associated with the Lightkeepers, an organization that protects the communities of Nod-Krai from dangers linked to the region's strange powers. His work places him among the people who understand the risks of the frontier and the history hidden beneath its settlements."},
+{title:"The old northern traditions",body:"Flins's profile and quest appearances connect him to the Lightkeepers' duties and to the region's lunar mysteries. His character is shaped by the tension between practical responsibility and the supernatural forces that threaten Nod-Krai."},
+{title:"What the game has established",body:"The released story confirms Flins's role and his place in the current Nod-Krai events. Details beyond his profile, voice-overs, and on-screen appearances are not treated as fact until the game reveals them."}
+],
+"Illuga":[
+{title:"The Lightkeepers",body:"Illuga is a member of the Lightkeepers, the organization responsible for protecting parts of Nod-Krai from dangerous forces and maintaining routes through the frontier. His duties connect him to the region's settlements and to the people who rely on the Lightkeepers."},
+{title:"Service and the northern crisis",body:"Illuga's released profile and quests establish his responsibilities during the crisis affecting Nod-Krai. He is part of the wider effort to understand and contain the Holy Soil phenomenon and the threats associated with the region's old powers."},
+{title:"Confirmed information",body:"The game has established Illuga's affiliation and role in the current story. His personal history should be expanded only from the character stories and quest scenes that explicitly disclose it."}
+],
+"Ineffa":[
+{title:"An automaton created by Aino",body:"Ineffa is an advanced automaton built by Aino. Her design and abilities reflect the unusual technology of Nod-Krai and the region's relationship with Kuuvahki. At first she is understood as a machine, but her developing memories and independent choices complicate that description."},
+{title:"Identity and self-determination",body:"Ineffa's story explores what it means to be a person and whether a created being can develop a self beyond the intentions of its maker. Her relationship with Aino is affectionate but not simple; both must learn to recognize each other's independence."},
+{title:"A wider role in Teyvat",body:"Ineffa's later appearances connect her to the events affecting Natlan and the Night Kingdom. She becomes more than a technical companion, taking part in decisions and journeys that demonstrate her agency."}
+],
+"Jahoda":[
+{title:"A scout of the northern frontier",body:"Jahoda is a scout and adventurer associated with Nod-Krai's frontier communities. Her work requires practical knowledge of the region's routes, people, and dangers. Her released profile and quest appearances establish her as one of the characters involved in the northern story."},
+{title:"The current crisis",body:"Jahoda's role intersects with the events surrounding the Holy Soil phenomenon and the wider struggle in Nod-Krai. The information currently available in game confirms her affiliations and actions, while leaving some parts of her personal history undisclosed."},
+{title:"What remains unknown",body:"This dossier records the released profile and quest facts only. It does not infer an origin, hidden allegiance, or future role beyond what the game has explicitly shown."}
+],
+"Lauma":[
+{title:"The Frostmoon Scions",body:"Lauma is closely associated with the Frostmoon Scions, a people whose traditions preserve the memory of the ancient northern civilization of Hyperborea and the worship of the moon. Her role connects the modern frontier to the older lunar history of Teyvat."},
+{title:"Lunar traditions and Kuuvahki",body:"The Scions' beliefs and practices revolve around the moon and Kuuvahki, a power distinct from the familiar seven elements. Lauma's released stories place her within these traditions and reveal how the Scions understand the changes now affecting Nod-Krai."},
+{title:"The present and the past",body:"Lauma's character arc explores the tension between preserving ancient customs and responding to the needs of the living. Her personal history should be read through the in-game profile and quest scenes rather than assumptions based on the Scions' mythology."}
+],
+"Linnea":[
+{title:"A Snowland Fae",body:"Linnea is identified in her released profile as a Snowland Fae, a being associated with the northern traditions of Nod-Krai. Her connection to augury and the region's unusual creatures gives her a distinct place among the frontier's people."},
+{title:"Augury and the northern story",body:"Linnea's abilities and relationships are tied to the augury traditions that help the people of Nod-Krai interpret the dangers and mysteries around them. Her story places her within the larger conflict involving the Holy Soil phenomenon and the old lunar powers."},
+{title:"The limits of the record",body:"The current released material establishes Linnea's nature, role, and affiliations. Any deeper account of the Snowland Fae or her personal history must remain limited to details the game has actually disclosed."}
+],
+"Mitya":[
+{title:"The Royal Energy Commission",body:"Mitya is a specialist working for Snezhnaya's Royal Energy Commission. He is an optimistic scientist whose research challenges accepted assumptions about the world's laws and the Heavenly Principles. His technical knowledge makes him important to the investigation of the northern crisis."},
+{title:"The Holy Soil phenomenon",body:"In Version 7.2, Mitya investigates the strange changes affecting the soil near Teplo Oasis and the energy fluctuations connected to the Nails of Retribution. His research helps the people of Snezhnaya understand the crisis and the dangers posed by contaminated Kresnik Kristall."},
+{title:"Valeriy and the Armory Palace",body:"Valeriy is assigned to oversee Mitya's safety. Their relationship combines professional responsibility with a personal bond shaped by their different backgrounds. The story follows their separate investigations as they begin to intersect."}
+],
+"Nefer":[
+{title:"A figure of Nod-Krai",body:"Nefer is a prominent character connected to the local power structures and secrets of Nod-Krai. Her released profile and quest appearances establish her affiliations and her involvement in the region's current events."},
+{title:"The frontier's hidden history",body:"Nefer's story intersects with the older traditions and competing interests that shape Nod-Krai. The released material provides specific facts about her role, but some parts of her past and her motives remain undisclosed."},
+{title:"Confirmed record only",body:"This dossier is limited to Nefer's published in-game profile, voice-overs, and quest appearances. It will be expanded when further official story material makes additional details clear."}
+],
+"Valeriy":[
+{title:"Major of the Armory Palace",body:"Valeriy is a disciplined Major of the Armory Palace in Snezhnaya and a member of the Special Assignments Battalion. He is tasked with overseeing Mitya's safety and ensuring that the scientist's work can continue despite the dangers surrounding the northern crisis."},
+{title:"A miner's son",body:"Valeriy was born to a mining family and later attended the Royal Military Academy. His background and military service shaped his practical outlook and his understanding of the people who work in Snezhnaya's industrial regions."},
+{title:"The bond with Mitya",body:"Valeriy's duty to protect Mitya becomes personal through their shared experiences and the investigations of Version 7.2. Their different temperaments create a useful balance: Mitya pursues ideas and discoveries, while Valeriy focuses on security and practical consequences."}
+],
 "Albedo":[
 {title:"Identity and origins",body:"Albedo is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. He was created through the art of Khemia by the alchemist Rhinedottir, also known as Gold, and is regarded as a synthetic human. He arrived in Mondstadt under the care of the adventurer Alice and was entrusted to the care of her friend, the alchemist known as the Great Scribe."},
 {title:"Khemia, Gold and the Cataclysm",body:"Albedo's origins connect him to the forbidden art of creating life and to the catastrophe in Khaenri'ah five hundred years ago. Rhinedottir created him and later left him with a letter and a task: to travel with his master's master, find the truth of the world, and discover the meaning of his own existence. His relationship to Durin and other creations of Gold remains important to the history of Dragonspine and Mondstadt."},
