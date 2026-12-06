@@ -119,16 +119,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Alyosha",
     "region": "Snezhnaya",
     "token": "Alyosha",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "rarity": 4,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Alyosha.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A Snezhnayan hunter whose released character material connects him with the northern wilderness and the people who live beyond the major cities. His profile and Version 7.0 appearances establish his work and personal ties; details not stated in released story material remain open."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "amber": {
@@ -1237,16 +1237,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Illuga",
     "region": "Nod-Krai",
     "token": "Illuga",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "rarity": 4,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Illuga.png",
     "talents": [],
     "lore": {
       "status": "Playable · Nod-Krai",
       "summary": "A member of the Lightkeepers whose duties place him on the front line of Nod-Krai's struggle against threats tied to the region's ancient powers. His profile and released quests establish his affiliations and role in the crisis; details not yet disclosed in game remain unknown."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "ineffa": {
@@ -1775,16 +1775,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Linnea",
     "region": "Nod-Krai",
     "token": "Linnea",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Geo",
+    "weaponType": "Bow",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Linnea.png",
     "talents": [],
     "lore": {
       "status": "Playable · Nod-Krai",
       "summary": "A Snowland Fae associated with the augury traditions and the people of Nod-Krai. Her released character material identifies her nature and role in the region's lunar mysteries. Her connections and personal history should be read alongside the quests and profile stories that introduce her."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Bow.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "lisa": {
@@ -1820,16 +1820,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Lohen",
     "region": "Mondstadt",
     "token": "Lohen",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Lohen.png",
     "talents": [],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "A veteran of Mondstadt's Fifth Company whose service includes an expedition to Nod-Krai. His released profile and story appearances establish his military experience, his place among the Knights, and his ties to the wider northern campaign."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Polearm.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "lynette": {
@@ -1952,16 +1952,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Mitya",
     "region": "Snezhnaya",
     "token": "Mitya",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Electro",
+    "weaponType": "Catalyst",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Mitya.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A specialist of Snezhnaya's Royal Energy Commission and an optimistic scientist willing to challenge the Heavenly Principles. Version 7.2 places him at the center of investigations into the Holy Soil phenomenon and the strange energy affecting the northern territories."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "mona": {
@@ -2171,16 +2171,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Nicole",
     "region": "Mondstadt",
     "token": "Nicole",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Pyro",
+    "weaponType": "Catalyst",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Nicole.png",
     "talents": [],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "Nicole Reeyn, known as N of the Hexenzirkel, is a Memory-Witch whose nature and long history connect her to the witches' gatherings and the ancient mysteries of Teyvat. Her released profile material identifies her as one of the surviving beings from an earlier age and a guide who communicates through unusual means."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "nilou": {
@@ -2245,16 +2245,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Odette",
     "region": "Snezhnaya",
     "token": "Odette",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Odette.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A Snezhnayan prima ballerina whose released profile connects her artistic career to the political and personal histories of the Fatui. Her character material includes links to figures from the nation's past; the archive distinguishes confirmed revelations from unresolved details."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "ororon": {
@@ -2290,16 +2290,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Prune",
     "region": "Mondstadt",
     "token": "Prune",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "rarity": 4,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Prune.png",
     "talents": [],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "A Mondstadt Witch Hunter who was raised in Nod-Krai and whose released story connects her to Descartes and the wider witch-hunting history. Her profile and quest appearances establish her role and affiliations; any further claims require direct in-game confirmation."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "qiqi": {
@@ -2451,16 +2451,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Sandrone",
     "region": "Snezhnaya",
     "token": "Sandrone",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Cryo",
+    "weaponType": "Claymore",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Sandrone.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "The Marionette, one of the Eleven Fatui Harbingers. Her work and identity are closely tied to automata and mechanical research. Her released story appearances establish her place within the Fatui and the larger Snezhnayan conflict; details not yet disclosed in character stories remain open."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Claymore.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "sayu": {
@@ -2786,32 +2786,32 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Valeriy",
     "region": "Snezhnaya",
     "token": "Valeriy",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Electro",
+    "weaponType": "Sword",
+    "rarity": 4,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Valeriy.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A Major of the Armory Palace and a disciplined officer assigned to oversee Mitya's safety. Version 7.2 establishes his military service, his background as the son of a miner, and the close professional bond that links him to Mitya."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "varka": {
     "name": "Varka",
     "region": "Mondstadt",
     "token": "Varka",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Anemo",
+    "weaponType": "Claymore",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Varka.png",
     "talents": [],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "The Grand Master of the Knights of Favonius and Knight of Boreas. Varka leads the expedition away from Mondstadt, and his reputation as the nation's strongest knight is balanced by his informal manner and deep trust in his fellow knights."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Claymore.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "venti": {
@@ -2847,32 +2847,32 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Vesna",
     "region": "Snezhnaya",
     "token": "Vesna",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Vesna.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A commander of the Druzhna whose released profile connects her to Vila and to Snezhnaya's military and civic structures. Her role in the northern story is established by Version 7.1 material; further personal history is included only when explicitly disclosed."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "vodyanitsa": {
     "name": "Vodyanitsa",
     "region": "Snezhnaya",
     "token": "Vodyanitsa",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Vodyanitsa.png",
     "talents": [],
     "lore": {
       "status": "Playable · Snezhnaya",
       "summary": "A Snezhnayan character introduced in Version 7.1 whose released profile and story appearances establish her place in the nation's current events. This entry records confirmed character and quest information without inferring details that the game has not revealed."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Catalyst.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "wanderer": {
@@ -3343,16 +3343,16 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Zibai",
     "region": "Liyue",
     "token": "Zibai",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
+    "element": "Geo",
+    "weaponType": "Sword",
+    "rarity": 5,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Zibai.png",
     "talents": [],
     "lore": {
       "status": "Playable · Liyue",
       "summary": "A figure connected to Liyue's adeptal traditions and the region's older history, introduced as a playable character in Version 7.2. Her released profile and quest material define her known identity and role; this archive does not add unsourced claims about her past."
     },
-    "weaponTypeIcon": null,
+    "weaponTypeIcon": "https://cdn.genshintrack.com/icons/weapons/Sword.webp",
     "artifactPlaceholder": "https://enka.network/ui/UI_RelicIcon_15001_4.png"
   },
   "traveler-aether": {
