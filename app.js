@@ -1199,7 +1199,7 @@ function updateProgress(){
 function renderRegionTiles(){
  const root=$("#region-grid");root.replaceChildren();
  const teyvat=document.createElement("button");teyvat.type="button";teyvat.className="region-tile region-button teyvat-tile";teyvat.setAttribute("aria-label","Open Teyvat lore archive — spoiler warning first");
- teyvat.innerHTML='<div class="region-tile-content"><span class="region-kicker">THE WORLD · FULL LORE ARCHIVE</span><h3>Teyvat</h3><p>Explore the world's origins, ancient civilizations, the Seven, the Abyss, the nations, and the mysteries connecting every age.</p><span class="tile-open">Open lore archive <span aria-hidden="true">↗</span></span></div>';
+ teyvat.innerHTML='<div class="region-tile-content"><span class="region-kicker">THE WORLD · FULL LORE ARCHIVE</span><h3>Teyvat</h3><p>Explore the world origins, ancient civilizations, the Seven, the Abyss, the nations, and the mysteries connecting every age.</p><span class="tile-open">Open lore archive <span aria-hidden="true">↗</span></span></div>';
  teyvat.addEventListener("click",()=>$("#teyvat-spoiler-dialog").showModal());root.append(teyvat);
  REGION_ORDER.forEach((region,index)=>{
   const info=REGION_INFO[region],items=QUESTS.filter(q=>q.region===region),done=items.filter(q=>completed.has(q.id)).length;
