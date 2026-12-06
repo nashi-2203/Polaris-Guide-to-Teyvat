@@ -41,6 +41,7 @@ BEHAVIOR
   let busy = false;
   let lastRequestAt = 0;
   let dataPromise = null;
+  let knowledgeRecords = null;
 
   function loadScript(src) {
     return new Promise((resolve, reject) => {
@@ -77,6 +78,7 @@ BEHAVIOR
   }
 
   function makeRecords() {
+    if (knowledgeRecords) return knowledgeRecords;
     const records = [];
     (window.POLARIS_QUESTS || []).forEach(q => {
       records.push({ title: q.title, type: q.type, region: q.region, chapter: q.chapter, text: [q.title,q.desc,q.note,q.gate,q.start,q.objective].filter(Boolean).join(" "), url: "Journey guide" });
@@ -99,7 +101,8 @@ BEHAVIOR
       const teams = (b.teams || []).map(x => [x.name,x.description,x.members].join(" "));
       records.push({ title: b.name, type: "Character build", text: [b.name,b.role,b.overview,b.playstyle,...weapons,...artifacts,...teams].filter(Boolean).join(" "), url: "Character Build Guide" });
     });
-    return records;
+    knowledgeRecords = records;
+    return knowledgeRecords;
   }
 
   function retrieve(question) {
@@ -115,7 +118,7 @@ BEHAVIOR
       if (record.title && question.toLowerCase().includes(record.title.toLowerCase())) score += 10;
       return { record, score };
     }).filter(item => item.score > 0).sort((a,b) => b.score-a.score);
-    return ranked.slice(0, 6).map(item => item.record);
+    return ranked.slice(0, 4).map(item => item.record);
   }
 
   function addMessage(role, text) {
@@ -174,8 +177,8 @@ BEHAVIOR
       body: JSON.stringify({
         model: PRIMARY_MODEL,
         messages,
-        max_tokens: 850,
-        temperature: 0.78,
+        max_tokens: 600,
+        temperature: 0.7,
         stream: false
       })
     });
@@ -197,13 +200,12 @@ BEHAVIOR
 
   async function getAnswer(question) {
     await ensureKnowledge();
-    const retrievalQuery = conversation.filter(message => message.role === "user").slice(-3).map(message => message.content).join(" ") + " " + question;
-    const matches = retrieve(retrievalQuery);
+    const matches = retrieve(question);
     const knowledge = matches.length
-      ? matches.map((item,index) => "["+(index+1)+"] "+item.type+" — "+item.title+"\n"+item.text.slice(0,2200)+"\nPolaris location: "+item.url).join("\n\n")
+      ? matches.map((item,index) => "["+(index+1)+"] "+item.type+" — "+item.title+"\n"+item.text.slice(0,1200)+"\nPolaris location: "+item.url).join("\n\n")
       : "No directly matching entry was found in the loaded Polaris knowledge base. Do not pretend the site confirms the answer. Explain that Polaris does not currently contain a verified answer, then answer from general knowledge only if you are confident and clearly label it as general knowledge.";
     const system = PAIMON_PERSONALITY + "\n\nPOLARIS KNOWLEDGE RULES\nPolaris Guide to Teyvat is your primary reference for Genshin Impact questions. Use the supplied local entries first. The entries below are retrieved from the website's own data; they are not live internet search results. Never invent facts or imply that an incomplete entry is complete. If a useful page is named, tell the Traveler which Polaris section to open. If the question is unrelated to Teyvat, answer it normally in Paimon's voice.\n\nCURRENT PAGE\n"+currentPageContext()+"\n\nRETRIEVED POLARIS INFORMATION\n"+knowledge;
-    const history = conversation.slice(0, -1).slice(-10);
+    const history = conversation.slice(0, -1).slice(-6);
     const messages = [{ role: "system", content: system }, ...history, { role: "user", content: question }];
     try {
       return await requestModel(PRIMARY_MODEL, messages);
@@ -219,10 +221,7 @@ BEHAVIOR
     const question = input.value.trim();
     if (!question || busy) return;
     const now = Date.now();
-    if (now - lastRequestAt < 30000) {
-      statusNode.textContent = "Please wait a moment before sending another message.";
-      return;
-    }
+    if (now - lastRequestAt < 1200) return;
     lastRequestAt = now;
     busy = true;
     sendButton.disabled = true;
