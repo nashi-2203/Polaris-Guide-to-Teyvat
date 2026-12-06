@@ -482,3 +482,90 @@ html[data-theme="light"] .topbar{
   backdrop-filter:blur(18px) saturate(145%);
   -webkit-backdrop-filter:blur(18px) saturate(145%);
 }
+
+
+/* POLARIS LAYOUT PASS — consistent alignment, spacing and responsive behavior */
+:root{--content-width:1160px;--page-gutter:clamp(16px,3vw,30px)}
+html{scroll-padding-top:110px}
+body{overflow-x:clip}
+main{width:min(var(--content-width),100%);margin-inline:auto;padding-inline:var(--page-gutter)}
+.topbar{width:calc(100% - 2 * var(--page-gutter));max-width:var(--content-width);min-height:68px;padding:10px clamp(16px,2.4vw,26px);gap:20px}
+.topbar nav{display:flex;justify-content:flex-end;flex-wrap:wrap;row-gap:8px}
+.hero{max-width:790px;padding-block:clamp(64px,8vw,104px) clamp(56px,7vw,82px)}
+.hero h1{max-width:780px;font-size:clamp(40px,6.6vw,74px);line-height:1.08}
+.hero-copy{max-width:650px}
+.status-strip{margin-bottom:clamp(58px,7vw,82px)}
+.feature-hub{margin:0 0 clamp(54px,7vw,82px);gap:18px}
+.feature-tile{min-height:132px;padding:clamp(17px,2.4vw,25px)}
+.region-hub{padding-top:24px}
+.hub-heading{max-width:800px;margin-bottom:30px}
+.hub-heading p{max-width:720px;line-height:1.8}
+.region-grid{gap:clamp(13px,1.8vw,20px)}
+.region-tile,.region-tile-content{min-height:260px}
+.journey-section{padding-top:clamp(22px,3vw,38px)}
+.section-heading{align-items:flex-end;gap:clamp(18px,3vw,36px)}
+.journey-heading-copy{flex:1}
+.progress-card{width:clamp(220px,25%,290px)}
+.toolbar{align-items:stretch;margin:26px 0 18px}
+.searchbox{min-width:0}
+.timeline{gap:14px}
+.quest-card{grid-template-columns:42px minmax(0,1fr) auto;gap:16px;padding:clamp(16px,2vw,21px)}
+.quest-main{min-width:0}
+.quest-title{font-size:clamp(14px,1.25vw,16px);line-height:1.45}
+.quest-desc{line-height:1.7}
+.how-section{padding-block:clamp(54px,7vw,78px)}
+footer{width:min(var(--content-width),100%);padding:24px var(--page-gutter);gap:18px}
+body .build-shell,body .lore-shell{width:min(var(--content-width),100%);max-width:var(--content-width);margin-inline:auto;padding-inline:var(--page-gutter)}
+body .entry-wrap{width:min(var(--content-width),calc(100% - 2 * var(--page-gutter)));margin-inline:auto}
+body .build-header,body .lore-header{padding-top:clamp(38px,5vw,58px)}
+body .lore-layout{grid-template-columns:minmax(190px,230px) minmax(0,1fr);gap:clamp(20px,3vw,36px)}
+body .lore-content{min-width:0}
+body .entry-hero{grid-template-columns:minmax(220px, min(34%,380px)) minmax(0,1fr);gap:clamp(20px,3vw,34px)}
+@media(max-width:900px){
+  .region-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topbar{gap:14px}
+  body .lore-layout{grid-template-columns:190px minmax(0,1fr);gap:20px}
+}
+@media(max-width:760px){
+  .topbar{position:sticky;top:6px;display:flex;flex-direction:column;align-items:stretch;gap:9px;width:calc(100% - 20px);margin:6px 10px 0;padding:10px 14px;border-radius:20px}
+  .brand{align-self:flex-start}
+  .topbar nav{justify-content:flex-start;gap:8px 16px}
+  .topbar nav a{font-size:11px}
+  main{padding-inline:18px}
+  .hero{padding-block:58px 52px}
+  .hero h1{letter-spacing:-2.3px}
+  .status-strip{margin-bottom:54px}
+  .feature-hub{margin-bottom:54px}
+  .section-heading{align-items:stretch}
+  .progress-card{width:100%}
+  .toolbar{display:grid;grid-template-columns:1fr 1fr}
+  .searchbox{grid-column:1/-1}
+  .toolbar select{width:100%;min-width:0}
+  .quest-card{grid-template-columns:34px minmax(0,1fr);gap:11px;padding:15px}
+  .quest-check{grid-column:2;justify-self:start;margin-top:2px}
+  body .lore-layout{grid-template-columns:1fr}
+  body .lore-toc{position:relative;top:auto}
+  body .entry-hero{grid-template-columns:1fr}
+  body .entry-art{max-height:340px}
+}
+@media(max-width:600px){
+  .region-grid{grid-template-columns:1fr}
+  .region-tile,.region-tile-content{min-height:220px}
+  .feature-hub{grid-template-columns:1fr}
+  .feature-tile{min-height:112px}
+  .status-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 10px}
+  .status-strip div{padding:0;border:0}
+  .how-grid{grid-template-columns:1fr}
+  body .build-shell,body .lore-shell{padding-inline:17px}
+  body .build-header h1,body .lore-header h1{letter-spacing:-2px}
+  body .lore-toc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body .entry-wrap{width:calc(100% - 24px)}
+}
+@media(max-width:390px){
+  .topbar nav{gap:7px 11px}
+  .topbar nav a{font-size:10px}
+  .theme-toggle{padding:7px 9px}
+  .hero h1{font-size:39px}
+  .toolbar{grid-template-columns:1fr}
+  .searchbox{grid-column:auto}
+}
