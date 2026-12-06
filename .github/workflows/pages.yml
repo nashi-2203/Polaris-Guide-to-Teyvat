@@ -31,6 +31,7 @@ jobs:
           sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" lore.html
           sed -i "s|styles.css?v=[^\"]*|styles.css?v=$GITHUB_SHA|g" entry.html
           sed -i "s|atlas.js?v=[^\"]*|atlas.js?v=$GITHUB_SHA|g" entry.html
+          sed -i "s|character-lore.js?v=[^\"]*|character-lore.js?v=$GITHUB_SHA|g" entry.html
           sed -i "s|entry.js?v=[^\"]*|entry.js?v=$GITHUB_SHA|g" entry.html
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > version.json
       - name: Upload site
