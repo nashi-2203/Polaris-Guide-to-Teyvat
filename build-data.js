@@ -87,4 +87,61 @@ farming:{talents:["Teachings / Guide / Philosophies of Order — talent books (W
 source:{name:"Genshin Track — Arlecchino Build Guide",url:"https://genshintrack.com/dashboard/guides/arlecchino",updated:"19 August 2026",accessed:"6 December 2026"},
 note:"Arlecchino cannot receive healing from teammates during combat; plan defensive support and use her Burst when self-healing is needed. These are community recommendations, not official HoYoverse instructions."
 }
+,
+columbina:{
+name:"Columbina",rarity:5,element:"Hydro",weapon:"Catalyst",role:"Off-field Hydro support / sub-DPS · Lunar Reaction enabler",
+overview:"Columbina is an HP-scaling Hydro support who enables Lunar-Charged, Lunar-Bloom, and Lunar-Crystallize. Her Skill provides recurring off-field Hydro damage, while her Burst creates a Lunar Domain that strengthens Lunar Reactions. Her passive also raises the party's Moonsign level.",
+playstyle:"Use her Skill to establish Gravity Ripple, then activate her Burst to create the Lunar Domain. Swap to teammates who trigger the party's Lunar Reactions while Columbina continues supporting from off-field. Balance HP, CRIT, and Energy Recharge based on her weapon and team.",
+weapons:[
+{name:"Nocturne's Curtain Call",image:"https://cdn.genshintrack.com/weapons/nocturne-s-curtain-call.webp",rank:"Signature / best-in-slot",type:"5★ · CRIT DMG",note:"Increases Max HP and gains further HP and Lunar Reaction CRIT DMG bonuses as the wielder triggers Lunar Reactions. It can also restore Energy."},
+{name:"Prototype Amber",rank:"Free-to-play craftable",type:"4★ · HP",note:"Adds HP and restores Energy and party HP after Columbina uses her Burst, offering both personal scaling and team sustain."},
+{name:"Favonius Codex",rank:"Energy support alternative",type:"4★ · Energy Recharge",note:"Generates extra particles on CRIT hits and can help Columbina and her teammates maintain Burst uptime."}],
+artifacts:[
+{name:"Silken Moon's Serenade",image:"https://cdn.genshintrack.com/artifacts/silken-moons-serenade.webp",rank:"Recommended support · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: grants party Elemental Mastery and Lunar Reaction DMG bonuses through Gleaming Moon effects.",note:"The preferred support set when Columbina is focused on strengthening the team's Lunar Reactions."},
+{name:"Aubade of Morningstar and Moon",rank:"Off-field damage alternative · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: increases off-field Lunar Reaction damage, with a larger bonus at Ascendant Gleam.",note:"A damage-oriented option for suitable Lunar Reaction teams, especially when another teammate already carries Silken Moon's Serenade."}],
+stats:{sands:"HP% or Energy Recharge",goblet:"HP%",circlet:"CRIT DMG or CRIT Rate",substats:"CRIT Rate, CRIT DMG, HP%, and enough Energy Recharge to use her Burst consistently.",targets:"Aim first for at least 30,000 HP, with roughly 35,000–40,000 HP as a stronger goal. A common CRIT Rate range is around 70–85%, with 160–210% CRIT DMG. Energy Recharge varies significantly by weapon and team; the source guide gives roughly 160–220% as a starting range."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Her Skill and Burst are close in value. Prioritize Burst when focusing on her Lunar Reaction buff, Skill when focusing on personal off-field damage, or level both when using her for both roles.",targets:"Normal Attack 1 · Skill 10 · Burst 10 for a high-investment support build."},
+constellations:[
+["C1","Adds Lunar Reaction damage and lets her Skill trigger an immediate Lunar Reaction attack; Ascendant Gleam adds extra reaction-specific utility."],
+["C2","Increases Lunar Reaction damage, accelerates Gravity generation, and grants Columbina additional Max HP when her Skill attack triggers."],
+["C3","Increases her Elemental Skill level."],
+["C4","Her Skill attack restores Energy and gains additional Lunar Reaction damage based on her Max HP."],
+["C5","Increases her Elemental Burst level."],
+["C6","Lunar Reactions triggered inside her Burst grant the party additional CRIT DMG for the involved elements."]],
+teams:[
+{name:"Zibai Lunar-Crystallize",members:["Zibai — Main DPS","Linnea — Sub-DPS","Columbina — Support","Illuga — Support"],note:"A premium Lunar-Crystallize composition. Depending on the roster, the source guide lists alternatives such as C2 Xilonen, Gorou, Zhongli, or Chiori."},
+{name:"Flins Lunar-Charged",members:["Flins — Main DPS","Ineffa — Sub-DPS","Columbina — Support","Sucrose — Support"],note:"A Lunar-Charged team that combines Electro application with Columbina's reaction support."},
+{name:"Lunar-Bloom",members:["Columbina — Main DPS / enabler","Lauma — Support","Nahida — Support","Nilou — Support"],note:"A team direction for a more damage-focused Columbina build. The best lineup depends on the intended Lunar-Bloom setup."}],
+farming:{talents:["Teachings / Guide / Philosophies of Moonlight — talent books (Monday, Thursday, Sunday)","Mask of the Virtuous Doctor — weekly boss material","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"],ascension:["Varunada Lazurite — Hydro gemstones","Radiant Antler — normal boss material","Winter Icelea — Nod-Krai local specialty","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"]},
+source:{name:"Genshin Track — Columbina Build Guide",url:"https://genshintrack.com/dashboard/guides/columbina",updated:"3 September 2026",accessed:"6 December 2026"},
+note:"Columbina's recommendations depend on the Lunar Reaction being used and whether she is built as a support or on-field damage dealer. These are community recommendations, not official HoYoverse instructions."
+},
+"raiden-shogun":{
+name:"Raiden Shogun",rarity:5,element:"Electro",weapon:"Polearm",role:"On-field Electro Burst DPS / Energy support",
+overview:"Raiden Shogun combines on-field Burst damage with off-field Electro application and team Energy restoration. Her Skill periodically attacks alongside the active character and increases party Burst damage. Her Burst converts her attacks into a temporary Electro sword stance and restores Energy to teammates.",
+playstyle:"Use her Skill early to apply the Eye of Stormy Judgment and improve Burst damage. Activate teammates' Bursts to build Resolve, then use Raiden's Burst for her main damage window and team Energy restoration. Build Energy Recharge while maintaining a useful CRIT and ATK balance.",
+weapons:[
+{name:"Engulfing Lightning",image:"https://cdn.genshintrack.com/weapons/engulfing-lightning.png",rank:"Signature / best-in-slot",type:"5★ · Energy Recharge",note:"Converts Energy Recharge above the base amount into ATK and grants additional Energy Recharge after using her Burst."},
+{name:"Staff of the Scarlet Sands",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Provides CRIT Rate and converts Elemental Mastery into ATK. It is particularly relevant in reaction-focused variants."},
+{name:"Staff of Homa",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Offers CRIT DMG and an ATK bonus based on Max HP, with a larger bonus at low HP."},
+{name:"The Catch",rank:"Free-to-play fishing weapon",type:"4★ · Energy Recharge",note:"A strong accessible option that increases Elemental Burst damage and Burst CRIT Rate."}],
+artifacts:[
+{name:"Emblem of Severed Fate",image:"https://cdn.genshintrack.com/artifacts/emblem-of-severed-fate.png",rank:"Recommended · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: increases Elemental Burst damage based on Energy Recharge.",note:"A natural fit for Raiden because she builds Energy Recharge and deals a large portion of her damage through her Burst."}],
+stats:{sands:"ATK% or Energy Recharge",goblet:"Electro DMG Bonus or ATK%",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%, and Energy Recharge; Elemental Mastery is useful in Aggravate or Quicken variants.",targets:"A general CRIT Rate goal is around 70–80%, with roughly 140–200%+ CRIT DMG. Aim for about 1,800–2,200 ATK. A common Energy Recharge range is 230–250%, or around 250–270% with Engulfing Lightning and an Energy Recharge Sands. Reaction builds may also want around 150–250 Elemental Mastery."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the main priority because it drives her damage and sword stance. Skill is second for off-field damage and the party Burst damage bonus. Her Normal Attack talent does not increase the attacks during her Burst stance.",targets:"Normal Attack 1 · Skill 9 · Burst 10 for a high-investment standard build."},
+constellations:[
+["C1","Increases Resolve gained from teammates' Bursts, with additional gains from Electro characters."],
+["C2","Her Burst attacks ignore a portion of enemy DEF, significantly improving personal damage."],
+["C3","Increases her Elemental Burst level."],
+["C4","After her Burst stance ends, the rest of the party gains an ATK bonus."],
+["C5","Increases her Elemental Skill level."],
+["C6","Her Burst hits reduce the remaining Burst cooldown of nearby party members, up to a fixed total reduction."]],
+teams:[
+{name:"Raiden Hyperbloom",members:["Alhaitham — Main DPS","Xingqiu — Sub-DPS","Raiden Shogun — Electro trigger","Baizhu — Support"],note:"A Dendro-focused team using Raiden for off-field Electro application. Nahida or Yelan can be flexed into suitable variants."},
+{name:"Raiden Overload",members:["Raiden Shogun — Main DPS","Durin — Sub-DPS","Chevreuse — Support","Nicole — Support"],note:"An Overload composition built around Electro and Pyro application with Chevreuse support."},
+{name:"Raiden Lunar-Charged",members:["Raiden Shogun — Main DPS","Ineffa — Sub-DPS","Ororon — Sub-DPS","Columbina — Support"],note:"A Lunar-Charged team that uses Columbina to enable the reaction system."}],
+farming:{talents:["Teachings / Guide / Philosophies of Light — talent books (Wednesday, Saturday, Sunday)","Molten Moment — weekly boss material","Old Handguard, Kageuchi Handguard, Famed Handguard — enemy drops"],ascension:["Vajrada Amethyst — Electro gemstones","Storm Beads — normal boss material","Amakumo Fruit — Inazuma local specialty","Old Handguard, Kageuchi Handguard, Famed Handguard — enemy drops"]},
+source:{name:"Genshin Track — Raiden Shogun Build Guide",url:"https://genshintrack.com/dashboard/guides/raiden-shogun",updated:"1 September 2026",accessed:"6 December 2026"},
+note:"Raiden has different stat and team priorities as a standard Burst DPS versus an off-field Hyperbloom trigger. The stat guidance above is for her standard damage build unless noted. These are community recommendations, not official HoYoverse instructions."
+}
 };
