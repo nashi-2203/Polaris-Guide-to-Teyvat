@@ -1,45 +1,45 @@
-# Paimon — official Qwen API proxy
+# Paimon — Google Gemini API proxy
 
-The public GitHub Pages site must never contain the Qwen API key. This Cloudflare Worker keeps the key server-side and forwards chat requests to Alibaba Cloud Model Studio (Singapore).
+Paimon uses Google's Gemini Developer API through a Cloudflare Worker. The website never receives or stores the Gemini API key.
 
-## 1. Create the Qwen API access
+## 1. Revoke any key shared in chat or screenshots
 
-1. Create/sign in to an Alibaba Cloud account and activate **Model Studio in Singapore**.
-2. Create an API key in the Singapore workspace.
-3. Enable **Free Quota Only** before making requests. The free quota is time-limited (currently 90 days for eligible new-user quotas); this setting prevents requests from switching to paid billing when free quota is exhausted.
-4. Copy the Singapore workspace-specific OpenAI-compatible base URL from Model Studio. It has this shape: `https://YOUR_WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1`.
-5. Use model `qwen3.5-flash`.
+If an API key has been pasted into a chat, screenshot, source file, or public repository, delete/revoke it in Google AI Studio and create a replacement. Do not send the replacement key to anyone or commit it to GitHub.
 
-Official docs:
-- API compatibility and Singapore endpoint: https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope
-- Free quota and Free Quota Only: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
-- Model prices and quota eligibility: https://www.alibabacloud.com/help/en/model-studio/model-pricing
+## 2. Confirm free-tier access
 
-## 2. Deploy this Worker
+1. Open https://aistudio.google.com/apikey
+2. Create a new Gemini API key after revoking any exposed key.
+3. Check https://ai.google.dev/gemini-api/docs/pricing for the current free-tier model availability and limits.
+4. Keep the project on the free tier; do not enable paid billing unless you intentionally want paid usage.
 
-1. Create a Cloudflare account and open **Workers & Pages**.
-2. Create a Worker named `paimon-qwen-api`.
-3. Paste the contents of `worker.js` into the Worker editor and deploy.
-4. In Worker **Settings → Variables and Secrets**, add:
-   - Secret: `QWEN_API_KEY` = your Singapore API key
-   - Variable: `QWEN_API_BASE_URL` = your Singapore workspace base URL, ending in `/compatible-mode/v1`
-5. Redeploy if prompted and copy the Worker URL, e.g. `https://paimon-qwen-api.YOUR-SUBDOMAIN.workers.dev`.
+This Worker uses `gemini-3.8-flash`. Model availability and free-tier quotas can vary by project and region. If AI Studio does not allow this model on the project, change the `MODEL` constant in `worker.js` to a model listed as available in that project's AI Studio.
 
-Do not put the API key in GitHub, `paimon.js`, or any browser-visible configuration.
+## 3. Deploy the Worker
 
-## 3. Connect the website
+1. Open https://dash.cloudflare.com/ and go to **Workers & Pages**.
+2. Create a Worker named `paimon-gemini-api`.
+3. Paste the contents of `worker.js` into the editor and deploy.
+4. Open **Settings → Variables and Secrets**.
+5. Add a secret named `GEMINI_API_KEY` and paste the replacement key there.
+6. Save/deploy and copy the Worker URL, e.g. `https://paimon-gemini-api.YOUR-SUBDOMAIN.workers.dev`.
 
-In `paimon-config.js`, set `window.PAIMON_API_URL` to the Worker URL:
+Do not put the API key in GitHub, `paimon-config.js`, browser JavaScript, or chat messages.
+
+## 4. Connect the website
+
+Edit `paimon-config.js` and set the Worker URL (no path suffix):
 
 ```js
 window.PAIMON_API_URL = "https://YOUR-WORKER-URL.workers.dev";
 ```
 
-The Worker accepts POST requests at its root URL (no extra path is required). Keep the allowed website origin list in `worker.js` restricted to the Polaris GitHub Pages origin.
+Commit the change to GitHub. The existing Paimon frontend sends temporary chat messages to this endpoint. The Worker converts them to Gemini's `generateContent` request and returns the answer in the chat client's expected format.
 
-## Privacy and limits
+## Privacy and abuse controls
 
-- This Worker does not save chat messages or conversation history.
-- Messages are forwarded to Alibaba Cloud Model Studio for inference; provider processing/retention is governed by its terms.
-- The browser clears its temporary conversation when the chat closes.
-- The included in-memory IP limiter is best-effort and resets when Worker isolates restart. Configure Cloudflare rate limiting for stronger abuse protection before opening the service broadly.
+- The Worker does not write chat messages to storage or a database.
+- Messages are forwarded to Google Gemini for inference. Review Google's current API terms and data-use policy for free-tier requests.
+- The browser clears temporary chat messages when the Paimon window closes.
+- The Worker has an in-memory per-IP rate limit. It is best-effort and can reset when Cloudflare changes Worker isolates. Before public launch, add Cloudflare rate limiting/WAF rules to protect the free quota.
+- CORS only restricts browser origins; it is not authentication. Anyone can imitate browser requests. Never assume the Worker URL is secret.
