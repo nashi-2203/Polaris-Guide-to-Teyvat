@@ -418,4 +418,124 @@ farming:{talents:["Teachings / Guide / Philosophies of Ingenuity — talent book
 source:{name:"Genshin Track — Nahida Build Guide",url:"https://genshintrack.com/dashboard/guides/nahida",updated:"9 August 2026",accessed:"6 December 2026"},
 note:"Nahida's artifact priority changes if another teammate already carries Deepwood Memories. Build Elemental Mastery before CRIT until the team's reaction requirements are met. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+"xingqiu":{
+name:"Xingqiu",recommendedLevel:80,rarity:4,element:"Hydro",weapon:"Sword",role:"Off-field Hydro sub-DPS / damage reduction support",
+overview:"Xingqiu is an off-field Hydro damage dealer whose Burst launches coordinated Rain Sword attacks when the active character uses Normal Attacks. His Skill and Burst also create Rain Swords that reduce incoming damage and improve interruption resistance; the swords can heal the active character when they expire or break.",
+playstyle:"Use Skill to deal Hydro damage and generate particles, then cast Burst before swapping to a Normal Attack driver. Maintain sufficient Energy Recharge for reliable Burst uptime. At higher constellations, especially C6, his Energy needs ease and personal damage becomes easier to build.",
+weapons:[
+{name:"Favonius Sword",rank:"Best team-energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits and helps both Xingqiu and teammates meet their Energy requirements."},
+{name:"Sacrificial Sword",rank:"Strong accessible option",type:"4★ · Energy Recharge",note:"Can reset Skill cooldown after a Skill hit, providing extra damage and particles."},
+{name:"Primordial Jade Cutter",rank:"5★ personal damage option",type:"5★ · CRIT Rate",note:"Provides CRIT Rate and converts a portion of Max HP into ATK; most attractive at high investment and C6."},
+{name:"Mistsplitter Reforged",rank:"5★ damage option",type:"5★ · CRIT DMG",note:"Provides CRIT DMG and Elemental DMG bonuses when its stack conditions are met."},
+{name:"Festering Desire",rank:"Event alternative",type:"4★ · Energy Recharge",note:"Increases Skill damage and Skill CRIT Rate. It is event-limited."},
+{name:"Skyward Blade",rank:"5★ Energy option",type:"5★ · Energy Recharge",note:"Combines Energy Recharge with a useful high Base ATK and Burst-triggered attack bonuses."},
+{name:"Fleuve Cendre Ferryman",rank:"Fishing option",type:"4★ · Energy Recharge",note:"Increases Skill CRIT Rate and grants Energy Recharge after using Skill; available through Fontaine fishing."}],
+artifacts:[
+{name:"Emblem of Severed Fate",rank:"Recommended · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: increases Elemental Burst damage based on Energy Recharge.",note:"The standard set for a Burst-focused off-field Xingqiu."}],
+stats:{sands:"ATK% or Energy Recharge",goblet:"Hydro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"Energy Recharge to meet the team requirement, then CRIT Rate, CRIT DMG, and ATK%.",targets:"A simple target is about 220–240% Energy Recharge at C0 and 170–200% at C6. Actual needs vary by weapon and Hydro teammates: ER swords lower the requirement, and double Hydro helps. Aim for around 70–80% CRIT Rate and 140–180% CRIT DMG; roughly 1,500–1,900 ATK is a reasonable range."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is his main off-field damage source and should be prioritized. Skill is second and contributes a meaningful hit plus Energy generation. Normal Attack is negligible on a standard support build.",targets:"Normal Attack 1 · Skill 9 · Burst 10."},
+constellations:[
+["C1","Adds one additional Rain Sword."],
+["C2","Extends Burst duration and reduces enemies' Hydro RES."],
+["C3","Increases his Elemental Burst level."],
+["C4","Increases Skill damage while his Burst is active."],
+["C5","Increases his Elemental Skill level."],
+["C6","Every third Rain Sword wave deals more damage and restores Energy to Xingqiu."]],
+teams:[
+{name:"Mavuika accessible",members:["Mavuika — Main DPS","Xingqiu — Sub-DPS","Kachina — Support","Bennett — Support"],note:"The source guide also lists Rosaria/Iansan and Ororon/Chevreuse variants."},
+{name:"Arlecchino accessible",members:["Arlecchino — Main DPS","Xingqiu — Sub-DPS","Sucrose — Support","Bennett — Support"],note:"Xingqiu provides Hydro application for Vaporize and defensive utility."},
+{name:"Hu Tao Vaporize",members:["Hu Tao — Main DPS","Xingqiu — Sub-DPS","Yelan — Sub-DPS","Zhongli — Support"],note:"Double Hydro supports consistent Vaporize application while Zhongli protects Hu Tao."}],
+farming:{talents:["Teachings / Guide / Philosophies of Gold — talent books (Wednesday, Saturday, Sunday)","Tail of Boreas — weekly boss material","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"],ascension:["Varunada Lazurite — Hydro gemstones","Cleansing Heart — normal boss material","Silk Flower — Liyue local specialty","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"]},
+source:{name:"Genshin Track — Xingqiu Build Guide",url:"https://genshintrack.com/dashboard/guides/xingqiu",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"Energy requirements change sharply with constellation, weapon, and whether Xingqiu is the only Hydro character. Recommendations are community guidance, not official HoYoverse instructions."
+},
+xiangling:{
+name:"Xiangling",recommendedLevel:80,rarity:4,element:"Pyro",weapon:"Polearm",role:"Off-field Pyro sub-DPS / reaction enabler",
+overview:"Xiangling is an off-field Pyro damage dealer. Guoba provides periodic Pyro hits, while Pyronado follows the active character and repeatedly applies Pyro, making her useful in Vaporize, Melt, and other reaction teams. Her main limitation is a high Energy requirement, so she commonly relies on Bennett or other particle support.",
+playstyle:"Use Skill to summon Guoba, then cast Burst and swap to the on-field driver. Catch Pyro particles when possible and plan the rotation around Pyronado's cooldown. Build enough Energy Recharge before optimizing CRIT and reaction stats.",
+weapons:[
+{name:"Staff of the Scarlet Sands",rank:"Best-in-slot",type:"5★ · CRIT Rate",note:"Converts Elemental Mastery into ATK and gains additional ATK from Skill hits; especially effective in reaction teams."},
+{name:"Engulfing Lightning",rank:"5★ alternative",type:"5★ · Energy Recharge",note:"Converts Energy Recharge into ATK and grants additional Energy Recharge after Burst. Particularly useful when she needs more ER."},
+{name:"Staff of Homa",rank:"5★ damage alternative",type:"5★ · CRIT DMG",note:"Provides CRIT DMG and converts HP into ATK, with a stronger bonus at low HP."},
+{name:"The Catch",rank:"Free-to-play fishing option",type:"4★ · Energy Recharge",note:"Increases Burst damage and Burst CRIT Rate; a strong accessible weapon for Pyronado."},
+{name:"Ballad of the Fjords",rank:"Battle Pass reaction option",type:"4★ · CRIT Rate",note:"Grants Elemental Mastery when the party contains at least three different elements, useful for Vaporize and Melt."},
+{name:"Deathmatch",rank:"Battle Pass damage option",type:"4★ · CRIT Rate",note:"Provides a conditional ATK bonus that is stronger against fewer enemies."},
+{name:"Favonius Lance",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits and can help the team, especially when Xiangling's own Energy needs are high."}],
+artifacts:[
+{name:"Emblem of Severed Fate",rank:"Recommended · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: increases Elemental Burst damage based on Energy Recharge.",note:"The standard set because Pyronado is her main damage source and the set rewards her high Energy Recharge."}],
+stats:{sands:"Energy Recharge; ATK% or Elemental Mastery with sufficient ER",goblet:"Pyro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"Energy Recharge first, then CRIT Rate, CRIT DMG, ATK%; Elemental Mastery for Vaporize or Melt.",targets:"Use about 200–220% Energy Recharge as a starting point and adjust by team, weapon, and rotation; some teams may need up to 240–260%. Aim for roughly 60–70% CRIT Rate and 140–160% CRIT DMG. Around 150–300 Elemental Mastery is useful when consistently triggering Vaporize or Melt."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Pyronado is her primary source of damage and deserves the most investment. Skill provides secondary off-field damage; Normal Attack is low priority.",targets:"Normal Attack 1 · Skill 8 · Burst 9 (Crown Burst if she is a frequent core pick)."},
+constellations:[
+["C1","Enemies hit by Guoba have their Pyro RES reduced temporarily."],
+["C2","The final hit of her Normal Attack combo marks enemies for a delayed AoE Pyro explosion."],
+["C3","Increases her Elemental Burst level."],
+["C4","Extends Pyronado duration, a major damage increase."],
+["C5","Increases her Elemental Skill level."],
+["C6","While Pyronado is active, the party gains a Pyro DMG Bonus."]],
+teams:[
+{name:"Tartaglia International",members:["Tartaglia — Main DPS","Xiangling — Sub-DPS","Kaedehara Kazuha — Support","Bennett — Support"],note:"A classic Vaporize composition with strong Hydro/Pyro application and team buffs."},
+{name:"Chasca Melt",members:["Chasca — Main DPS","Xiangling — Sub-DPS","Diona — Support","Bennett — Support"],note:"The source guide also lists Durin/Citlali/Nicole and Mavuika/Citlali variants."},
+{name:"Lohen accessible",members:["Lohen — Main DPS","Xiangling — Sub-DPS","Sucrose — Support","Bennett — Support"],note:"Xiangling contributes off-field Pyro application and damage while Lohen drives the team."}],
+farming:{talents:["Teachings / Guide / Philosophies of Diligence — talent books (Tuesday, Friday, Sunday)","Dvalin's Claw — weekly boss material","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Everflame Seed — normal boss material","Jueyun Chili — Liyue local specialty","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"]},
+source:{name:"Genshin Track — Xiangling Build Guide",url:"https://genshintrack.com/dashboard/guides/xiangling",updated:"11 November 2026",accessed:"6 December 2026"},
+note:"Xiangling's Energy Recharge requirement depends heavily on whether Bennett is on the team and how many particles the rotation generates. Recommendations are community guidance, not official HoYoverse instructions."
+},
+zhongli:{
+name:"Zhongli",recommendedLevel:90,rarity:5,element:"Geo",weapon:"Polearm",role:"HP-scaling Geo shielder / resistance shred support",
+overview:"Zhongli is an HP-scaling Geo support whose Hold Skill creates a powerful shield and lowers nearby enemies' Physical and Elemental RES. His Burst deals AoE Geo damage and petrifies enemies. His shield is the central reason to use him in most support teams.",
+playstyle:"Hold Skill to create the shield before switching to the damage dealer. Reapply it as needed and position his pillar carefully, since its range is limited. Use Burst for damage or crowd control when its animation is worth the field time.",
+weapons:[
+{name:"Staff of Homa",rank:"Best balance of shield and damage",type:"5★ · CRIT DMG",note:"Provides HP and converts Max HP into ATK, improving both his shield scaling and personal damage."},
+{name:"Black Tassel",rank:"Best pure-shielder option",type:"3★ · HP",note:"Its HP secondary stat maximizes shield strength when personal damage is not a priority."},
+{name:"Favonius Lance",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits; build sufficient CRIT Rate to activate the passive reliably."}],
+artifacts:[
+{name:"Vourukasha's Glow + Tenacity of the Millelith",rank:"Recommended shield setup · 2-piece + 2-piece",bonus:"Each 2-piece set grants HP +20%, for a combined HP +40%.",note:"A reliable shield-focused setup that does not depend on keeping the pillar's limited-range hits on enemies."},
+{name:"Tenacity of the Millelith",rank:"Team-buff alternative · 4-piece",bonus:"2-piece: HP +20%. 4-piece: Skill hits increase nearby party members' ATK and Shield Strength.",note:"Adds a team ATK buff, but the pillar may not maintain the effect against mobile enemies."},
+{name:"Instructor",rank:"Lunar-Crystallize support · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: triggering a reaction grants the party Elemental Mastery.",note:"Use in Lunar-Crystallize teams when the party benefits from the Elemental Mastery buff."}],
+stats:{sands:"HP%",goblet:"HP%",circlet:"HP% (CRIT Rate with Favonius Lance)",substats:"HP%, flat HP, Energy Recharge, and CRIT Rate if using Favonius.",targets:"A pure shield build commonly aims for around 40,000–50,000 HP. A hybrid damage build can use roughly 30,000–35,000 HP, with 60–70% CRIT Rate and 120–140% CRIT DMG. If using Burst every rotation, around 140–160% Energy Recharge may be needed."},
+talents:{priority:["Elemental Skill","Elemental Burst","Normal Attack"],levels:"Skill directly increases shield strength and is the priority. Burst is worth leveling if you regularly use it for damage or petrification; Normal Attack is low priority for a support.",targets:"Normal Attack 1 · Skill 10 · Burst 8."},
+constellations:[
+["C1","Allows two stone pillars to be active at once."],
+["C2","Using Burst grants nearby characters Zhongli's shield."],
+["C3","Increases his Elemental Skill level."],
+["C4","Increases Burst area and extends petrification duration."],
+["C5","Increases his Elemental Burst level."],
+["C6","A portion of damage absorbed by his shield is converted into healing for the active character."]],
+teams:[
+{name:"Wanderer hypercarry",members:["Wanderer — Main DPS","Faruzan — Sub-DPS","Zhongli — Support","Bennett — Support"],note:"Zhongli provides interruption resistance and resistance reduction for Wanderer."},
+{name:"Hu Tao Vaporize",members:["Hu Tao — Main DPS","Xingqiu — Sub-DPS","Yelan — Sub-DPS","Zhongli — Support"],note:"A double-Hydro Vaporize team with a strong defensive shield."},
+{name:"Neuvillette hypercarry",members:["Neuvillette — Main DPS","Furina — Sub-DPS","Kaedehara Kazuha — Support","Zhongli — Support"],note:"Zhongli provides protection and resistance reduction; the source guide also lists a Citlali/Xilonen variation."}],
+farming:{talents:["Teachings / Guide / Philosophies of Gold — talent books (Wednesday, Saturday, Sunday)","Tusk of Monoceros Caeli — weekly boss material","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"],ascension:["Prithiva Topaz — Geo gemstones","Basalt Pillar — normal boss material","Cor Lapis — Liyue local specialty","Slime Condensate, Slime Secretions, Slime Concentrate — enemy drops"]},
+source:{name:"Genshin Track — Zhongli Build Guide",url:"https://genshintrack.com/dashboard/guides/zhongli",updated:"5 September 2026",accessed:"6 December 2026"},
+note:"The source guide presents Zhongli primarily as a shield support. Use 2-piece HP + 2-piece HP for maximum shield consistency; Tenacity is more team-oriented but depends on pillar hits. Recommendations are community guidance, not official HoYoverse instructions."
+},
+neuvillette:{
+name:"Neuvillette",recommendedLevel:90,rarity:5,element:"Hydro",weapon:"Catalyst",role:"On-field HP-scaling Hydro Charged Attack DPS / Hydro driver",
+overview:"Neuvillette is an HP-scaling on-field Hydro damage dealer. His charged beam consumes Sourcewater Droplets created by his Skill and Burst, charging faster and healing him as he absorbs them. His passive increases Charged Attack damage when he triggers different Hydro-related reactions, and he can also drive newer Lunar Reaction teams.",
+playstyle:"Use Skill and Burst to create Sourcewater Droplets, then absorb them to charge and fire his Hydro beam. Manage his HP while firing and build a team that enables multiple reaction types for his passive. His C1 improves interruption resistance and relaxes team restrictions.",
+weapons:[
+{name:"Tome of the Eternal Flow",rank:"Signature / best-in-slot",type:"5★ · CRIT DMG",note:"Increases HP and grants stacking Charged Attack damage when his HP changes; reaching maximum stacks restores Energy."},
+{name:"Sacrificial Jade",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"Increases HP and Elemental Mastery after he has remained off-field, but the buff ends after extended field time."},
+{name:"Surf's Up",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides HP and builds stacks that increase Normal Attack damage; its passive is less tailored to his charged beam."},
+{name:"Prototype Amber",rank:"Craftable option",type:"4★ · HP",note:"Provides HP and restores Energy and party HP after Burst, offering a useful free-to-play option."}],
+artifacts:[
+{name:"Marechaussee Hunter",rank:"Recommended · 4-piece",bonus:"2-piece: Normal and Charged Attack DMG +15%. 4-piece: HP changes grant stacking CRIT Rate.",note:"His HP fluctuation reliably activates the CRIT Rate bonus and the Charged Attack bonus suits his beam damage."}],
+stats:{sands:"HP%",goblet:"Hydro DMG Bonus (HP% can work with signature weapon)",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, HP%, and flat HP.",targets:"Aim for roughly 35,000–40,000 HP and 50–64% displayed CRIT Rate before Marechaussee Hunter's 36% bonus. CRIT DMG can be around 240–260% with his signature weapon, or 180–200%+ with other weapons. Energy Recharge is usually modest; around 100% can be enough with Prototype Amber or his signature, with 110–130% if Burst uptime is an issue."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"His charged beam damage scales from Normal Attack talent and should be crowned first. Burst and Skill provide additional damage but generally do not need crowns.",targets:"Normal Attack 10 · Skill 6 · Burst 8."},
+constellations:[
+["C1","Grants a passive stack on entering the field and interruption resistance while charging and firing his beam, easing team restrictions."],
+["C2","Each passive stack also increases his beam's CRIT DMG."],
+["C3","Increases his Normal Attack level."],
+["C4","Being healed on-field periodically creates an additional Sourcewater Droplet."],
+["C5","Increases his Elemental Burst level."],
+["C6","His beam absorbs nearby Sourcewater Droplets to extend its duration and fire additional Hydro attacks."]],
+teams:[
+{name:"Neuvillette / Lan Yan",members:["Neuvillette — Main DPS","Furina — Sub-DPS","Lan Yan — Support","Xilonen — Support"],note:"A shielded Hydro hypercarry setup; the source guide also lists Fischl/Lan Yan/Kachina."},
+{name:"Lunar reaction driver",members:["Neuvillette — Main DPS","Linnea — Sub-DPS","Ineffa — Sub-DPS","Odette — Sub-DPS"],note:"A reaction-driver lineup described by the source guide as a fun team built around multiple Lunar effects."},
+{name:"Free-to-play option",members:["Neuvillette — Main DPS","Fischl — Sub-DPS","Dendro Traveler — Support","Sucrose — Support"],note:"An accessible team using off-field Electro, Dendro application, and Anemo support."}],
+farming:{talents:["Teachings / Guide / Philosophies of Equity — talent books (Monday, Thursday, Sunday)","Everamber — weekly boss material","Transoceanic Pearl, Transoceanic Chunk, Xenochromatic Crystal — Fontemer Aberrant drops"],ascension:["Varunada Lazurite — Hydro gemstones","Fontemer Unihorn — normal boss material","Lumitoile — Fontaine local specialty","Transoceanic Pearl, Transoceanic Chunk, Xenochromatic Crystal — Fontemer Aberrant drops"]},
+source:{name:"Genshin Track — Neuvillette Build Guide",url:"https://genshintrack.com/dashboard/guides/neuvillette",updated:"3 September 2026",accessed:"6 December 2026"},
+note:"The guide's standard setup focuses on charged beam damage. His C1 significantly improves interruption resistance and changes which defensive teammates are needed. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
