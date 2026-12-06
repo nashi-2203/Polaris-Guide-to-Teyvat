@@ -389,7 +389,7 @@ function render(){
   const desc=document.createElement("p");desc.className="quest-desc";desc.textContent=q.desc;
   const detail=document.createElement("div");detail.className="quest-detail";const whyLabel=document.createElement("strong");whyLabel.textContent="Why here: ";
   const why=document.createElement("span");why.textContent=q.note;const startLabel=document.createElement("strong");startLabel.textContent="How to start: ";const start=document.createElement("span");start.textContent=q.start||q.gate;const gateLabel=document.createElement("strong");gateLabel.textContent="Unlock condition: ";
-  const gate=document.createElement("span");gate.textContent=q.gate;detail.append(whyLabel,why,document.createElement("br"),startLabel,start,document.createElement("br"),gateLabel,gate);
+  const gate=document.createElement("span");gate.textContent=q.gate;detail.append(whyLabel,why,document.createElement("br"));if(q.start===q.gate){gateLabel.textContent="How to start / unlock: ";detail.append(gateLabel,gate);}else{detail.append(startLabel,start,document.createElement("br"),gateLabel,gate);}
   const source=document.createElement("a");source.className="quest-source";source.href=q.source;source.target="_blank";source.rel="noopener";source.textContent="Reference ↗";
   main.append(meta,title,desc,detail,source);
   const label=document.createElement("label");label.className="quest-check";const checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.checked=completed.has(q.id);
