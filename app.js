@@ -378,6 +378,49 @@ const QUEST_STEP_GUIDES = {
   "Continue through the temples and underground areas toward the Eternal Oasis.",
   "Complete the final objective at the Eternal Oasis and return to the Tanit Camps when directed."
  ],
+
+ "through-the-mists":[
+  "Speak with Katheryne at the Inazuma Adventurers' Guild, then travel to Tsurumi Island with Kama.",
+  "Meet Ruu and follow the quest marker through the fog to the ceremonial site.",
+  "Locate the Thunderbird Perch and speak with the people gathered around it.",
+  "Strike the perch until it releases energy orbs, then search the nearby area and destroy the scattered orbs.",
+  "Repeat the perch-cleansing task at the other marked locations on the island.",
+  "Return to the ceremonial site and speak with Ruu.",
+  "After the quest's daily-reset interval, return to Katheryne and continue with the next chapter."
+ ],
+ "from-dusk-to-dawn-in-byakuyakoku":[
+  "Complete The Still Water's Flow and follow Tsuyuko's directions to the entrance.",
+  "Find the five Key Sigils around the marked areas and activate the matching seals.",
+  "Open the gate to Tokoyo and descend into Enkanomiya.",
+  "Follow the route through the abandoned structures and activate the waypoints as you explore.",
+  "Complete The Subterranean Trials of Drake and Serpent: investigate the three locations and retrieve the required golden bridle and bloodbranch coral.",
+  "Use the Whitenight and Evernight mechanisms when the quest requires a different time state.",
+  "Finish the Dainichi Mikoshi sequence and report back to the quest marker."
+ ],
+ "the-wild-fairy-of-erinnyes":[
+  "At Marcotte Station, interact with the Carved Stone Tablet beside the fountain to begin the quest.",
+  "Travel to Foggy Forest Path and solve the three Harmonious Reed Pipe puzzles around the central tree.",
+  "Follow the quest marker to the next altar and use the Xenochromatic Fontemer abilities to clear contaminated bacterial mats.",
+  "Collect the first Teardrop Key after completing the local puzzle and speak with Pahsiv.",
+  "Repeat the cleansing and bubble-puzzle tasks at the other marked locations to obtain the remaining Teardrop Keys.",
+  "Return to the fountain at Marcotte Station and place all three Teardrop Keys into their matching statues.",
+  "Enter the passage beneath the fountain and follow the route to the Roots of Erinnyes.",
+  "Use the Xenochromatic Ball Octopus ability to clear the smaller contaminants, then destroy the Root-Consuming Tumor.",
+  "Defeat the Rifthounds and speak with Pahsiv to finish the quest."
+ ],
+ "unfinished-comedy":[
+  "Enter the Fortress of Meropide in the Liffey Region and speak with the people marked by the quest pointer until you meet Darcy.",
+  "Go with Darcy to see Estienne, then speak with Lanoire.",
+  "Accompany Lanoire around the Fortress, including the cafeteria and Rag and Bone Shop.",
+  "Find Caterpillar in the Dormitory area and speak with him.",
+  "Earn the required Credit Coupons by completing the linked Scenes from Life in Meropide quests and the marked activities.",
+  "Return to the usual meeting place when instructed and continue the story with Lanoire and Caterpillar.",
+  "For An Eye for an Eye, leave the Fortress and defeat the enemies at the marked location.",
+  "Sneak through the Abandoned Production Zone. Use the searchlight and loudspeaker to distract guards rather than being spotted.",
+  "Operate the drive valve and gear mechanism to open the route to the Geode Mine Shaft.",
+  "Retrieve the energy storage device, power the research terminals, and disable the seals along the route.",
+  "Leave the Fortress, meet Lanoire and Caterpillar, and bring Lanoire back to her family."
+ ],
  "the-chasm-delvers":[
   "Speak with Muning near the entrance to The Chasm and accept the investigation.",
   "Meet the miners and complete the surface-side tasks to obtain access to the Underground Mines.",
