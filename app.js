@@ -907,6 +907,245 @@ const QUEST_STEP_GUIDES = {
   "Follow the group into the final area and complete the concluding encounter.",
   "Return to the marked characters and finish the final dialogue sequence."
  ]
+ ,
+ "time-and-wind":[
+  "Reach the unmarked island far east of Starsnatch Cliff; use a Cryo character or gliding route to cross the sea.",
+  "Read the Ragged Notebook beside the sundial and set the in-game time to 02:00–05:00.",
+  "Use Elemental Sight to find and disperse the four clusters of wind around the island.",
+  "Return to the sundial and disperse the central wind cluster, then defeat the Eye of the Storm.",
+  "Follow the wind current to the second sundial at Thousand Winds Temple.",
+  "Set the time to 02:00–05:00, inspect the wind clusters, and defeat the Eye of the Storm again.",
+  "Speak with the researcher and complete the final dialogue."
+ ],
+ "in-the-mountains":[
+  "Speak with Iris at the Adventurer Camp near Dragonspine and accept the investigation.",
+  "Travel to the marked location and break the strange ice using Scarlet Quartz: collect a quartz buff, then strike the ice.",
+  "Find and thaw the three ice shards at the marked locations, using Scarlet Quartz for each.",
+  "Follow the route to the summit and activate the mechanisms while avoiding the freezing effects.",
+  "Thaw the remaining shards on the summit with Scarlet Quartz and activate them.",
+  "Return to the summit and investigate the strange device to complete the quest."
+ ],
+ "bough-keeper-dainsleif":[
+  "Meet the marked contact at the Mondstadt tavern and speak with Dainsleif.",
+  "Answer Dainsleif's questions, then travel with him to the first Abyss Order clue.",
+  "Investigate the ruined site and defeat the enemies guarding the evidence.",
+  "Travel to the next marked location and inspect the remains of the attack.",
+  "Follow the clues to the final location and defeat the Abyss Order forces.",
+  "Return to Dainsleif and complete the conversation."
+ ],
+ "orobashi-s-legacy":[
+  "Speak with Kaji near Fort Fujitou on Yashiori Island.",
+  "Investigate the first ward and use Elemental Sight to locate the missing components.",
+  "Solve the nearby Serpent's Head puzzle and retrieve the ward components from the marked locations.",
+  "Return the components to the ward and rotate the surrounding stone pillars to aim the energy orb at the barrier.",
+  "Repeat the ward-repair process at the remaining marked locations around Yashiori Island.",
+  "Complete the final ward repair and speak with Kaji."
+ ],
+ "erebos-secret":[
+  "Unlock Enkanomiya and speak with Eboshi near The Serpent's Heart during Evernight.",
+  "Accept the three trials and travel to the marked locations in the hidden islands.",
+  "Complete the Yachimatahiko Trial by locating the four Flames of the High Gate and returning them to their pedestals.",
+  "Complete the Yachimatahime Trial by finding the four Flames of the High Gate around the pool and returning them.",
+  "Complete the Kunado's Trial by defeating the enemies and releasing the four Flames of the High Gate.",
+  "Return to Eboshi and report the results of the three trials."
+ ],
+ "three-realms-gateway-offering-aftermath":[
+  "Travel to the marked location in Enkanomiya and speak with the available quest contact.",
+  "Follow the marker through the affected area and inspect the aftermath of the event.",
+  "Activate the marked mechanisms and clear any remaining hostile creatures.",
+  "Collect the quest items indicated by the objective and return to the contact.",
+  "Complete the final dialogue to finish the permanent aftermath quest."
+ ],
+ "varuna-gatha":[
+  "Meet Arapandu near Apam Woods and help him deal with the immediate threat.",
+  "Travel to the Varunastra and follow the Aranara to the machine's control area.",
+  "Complete the three linked tasks for the Aranara at the marked locations.",
+  "Return to the Varunastra and enter the cave beneath the machine.",
+  "Defeat the enemies and activate the mechanism that changes the weather in Apam Woods.",
+  "Speak with the Aranara and complete the final objective at the machine."
+ ],
+ "old-notes-and-new-friends":[
+  "After completing Golden Slumber, return to Aaru Village and speak with the marked researcher.",
+  "Travel to the marked desert ruin and investigate the entrance.",
+  "Follow the researcher through the ruins and use the Scarlet Sand Slate to open sealed mechanisms.",
+  "Complete the ruin's puzzles and follow the route into the deeper chambers.",
+  "Return to the surface and speak with the researcher to complete the first follow-up.",
+  "Continue the follow-up investigation when the next part becomes available and report back at Aaru Village."
+ ],
+ "khvarena-of-good-and-evil":[
+  "Travel to the Temir Mountains and investigate the strange object near the road.",
+  "Meet the Skeptics and follow the route to the Vourukasha Oasis.",
+  "Meet Sorush and complete the introductory trial to receive the Twin-Horned Chaplet.",
+  "Use Sorush's abilities to collect the Great Songs of Khvarena at the marked locations.",
+  "Follow the Pari through the ruins, activate the mechanisms, and clear the Gray Crystals blocking the route.",
+  "Complete the purification tasks and defeat the enemies at the Tunigi Hollow.",
+  "Enter the final area, use Sorush to activate the required mechanisms, and complete the final confrontation."
+ ],
+ "ann-of-the-narzissenkreuz":[
+  "Find Ann near the underwater area northwest of the Court of Fontaine and speak with her.",
+  "Follow Ann and the Oceanid companions through the underwater ruins.",
+  "Use the Hydrograna and nearby mechanisms to open the sealed paths.",
+  "Enter the tower and follow the story through its rooms, defeating the enemies and activating the mechanisms.",
+  "Reach the final chamber and complete the confrontation with the guardian.",
+  "Continue the follow-up chapters as they unlock and return to the designated meeting point."
+ ],
+ "in-the-wake-of-narcissus":[
+  "Complete the preceding Narzissenkreuz quest chains and meet the marked characters at the designated location.",
+  "Travel to the tower and follow the route through the submerged and interior sections.",
+  "Use the Lumenstone-like mechanisms and water-level controls indicated by the quest to open each passage.",
+  "Complete the combat encounters and investigate the memories and records in the marked rooms.",
+  "Reach the central chamber and complete the final mechanism sequence.",
+  "Follow the concluding story sequence and speak with the remaining characters."
+ ],
+ "canticles-of-harmony":[
+  "Begin in Petrichor and follow the marked route to meet the local guide.",
+  "Investigate the village and travel into the ancient underwater ruins of Remuria.",
+  "Follow the music-based mechanisms and use the quest's special interaction to activate the marked devices.",
+  "Explore the submerged structures, defeat the enemies, and collect the required quest objects.",
+  "Continue through the Faded Castle and complete the music and mechanism puzzles.",
+  "Reach the final area, complete the confrontation, and follow the concluding sequence."
+ ],
+ "blessings-of-the-frost-moon":[
+  "Find the starting NPC or notice at the marked Nod-Krai settlement and accept the quest.",
+  "Follow the trail through the frost-covered area and speak with the people named by the objective.",
+  "Investigate the marked shrines and collect the required offerings.",
+  "Complete the local combat and puzzle objectives, then return to the quest giver.",
+  "Follow the final marker to complete the chain."
+ ],
+ "the-mirrors-the-maze-and-the-tsar":[
+  "Find the first clue at the marked Nod-Krai location and begin the investigation.",
+  "Follow the clues between the mirror structures and speak with the characters encountered.",
+  "Enter the maze and use the marked mechanisms to change the route through its chambers.",
+  "Collect the required objects and defeat the enemies guarding the next passage.",
+  "Reach the final chamber and complete the sequence connected to the Tsar.",
+  "Return to the starting contact and report the outcome."
+ ],
+ "origin-of-the-sequence":[
+  "Locate the quest's starting point in the Nod-Krai area and inspect the marked record or device.",
+  "Follow the sequence of clues to each marked location.",
+  "Activate the mechanisms in the order indicated by the environmental clues.",
+  "Complete the combat encounter and collect the final quest item.",
+  "Return to the quest contact and complete the final dialogue."
+ ],
+ "her-palace-collapses-into-the-blizzard":[
+  "Meet the marked contact in Snezhnaya and travel to the palace district.",
+  "Investigate the damaged palace and speak with the people trapped or affected by the incident.",
+  "Clear the blocked passages and defeat the enemies occupying the building.",
+  "Follow the route through the palace, activating the mechanisms that open the sealed rooms.",
+  "Reach the final chamber and complete the rescue and investigation objectives."
+ ],
+ "in-the-tranquility-of-cycles":[
+  "Find the quest giver at the marked Snezhnaya location and accept the investigation.",
+  "Visit the locations connected to the repeating-cycle reports and speak with the witnesses.",
+  "Compare the clues and inspect the objects indicated by the quest markers.",
+  "Complete the encounter that interrupts the cycle and activate the mechanism at the marked site.",
+  "Return to the quest giver and report the findings."
+ ],
+ "mean-streets-of-the-despicable":[
+  "Speak with the marked contact in the Snezhnaya settlement and accept the request.",
+  "Investigate the streets and interview the residents identified by the objective.",
+  "Follow the clues to the group responsible and defeat the enemies at the marked location.",
+  "Collect the evidence and return it to the contact.",
+  "Complete the final confrontation or dialogue sequence to finish the quest."
+ ],
+ "the-soft-song-she-sang":[
+  "Find the starting clue at the marked Snezhnaya location and investigate the sound or song.",
+  "Speak with the people connected to the singer and follow the trail to the next location.",
+  "Inspect the marked objects and collect the records needed to understand the story.",
+  "Follow the route through the area and complete the required puzzle or combat encounter.",
+  "Return to the starting location and complete the final sequence."
+ ],
+ "variations-on-belyi-and-chernyi":[
+  "Meet the quest giver at the marked Snezhnaya location and listen to the request.",
+  "Travel to the first marked site and investigate the clues connected to Belyi and Chernyi.",
+  "Follow the trail to the next location and speak with the witnesses.",
+  "Complete the marked exploration and combat objectives, collecting the required evidence.",
+  "Return to the quest giver and finish the concluding dialogue."
+ ],
+ "an-ancient-song-of-flowing-crystal-and-stone-chests":[
+  "Find the starting record or NPC at the marked Snezhnaya location.",
+  "Follow the objective to the crystal formation and inspect the surrounding stone chests.",
+  "Solve the crystal mechanism by activating the marked devices in the indicated order.",
+  "Open the stone chests and collect the quest items required by the objective.",
+  "Return to the starting location and report the result."
+ ],
+ "snezhnaya-meeting-points-and-chronicle-quests":[
+  "Open the Chronicle or Meeting Point interface and review the currently available regional story entries.",
+  "Travel to the listed meeting point and speak with the named character.",
+  "Complete the conversation and any short local objective shown in the quest tracker.",
+  "Return after the stated reset or unlock condition if the next chapter is time-gated.",
+  "Repeat for each available character entry; track each one separately because the sequence and reset conditions can differ."
+ ],
+ "the-meaning-of-lupical":[
+  "Begin Razor's Story Quest from the Story Quest menu and travel to Wolvendom.",
+  "Speak with the marked characters and investigate the wolf-related incident.",
+  "Follow Razor through the forest and help him deal with the nearby enemies.",
+  "Travel to the designated locations and collect the clues about the missing person.",
+  "Complete the confrontation in Wolvendom and speak with the group to conclude the story."
+ ],
+ "darknight-hero-s-alibi":[
+  "Begin Diluc's Story Quest from the Story Quest menu and meet him at the Dawn Winery.",
+  "Investigate the reports of the Darknight Hero and speak with the marked witnesses in Mondstadt.",
+  "Follow the clues to the designated locations and help Diluc prepare for the operation.",
+  "Infiltrate the marked Fatui locations and defeat the enemies guarding the evidence.",
+  "Return to the winery and complete the final encounter and conversation."
+ ],
+ "historia-antiqua":[
+  "Begin Zhongli's Story Quest from the Story Quest menu and meet him at the marked Liyue location.",
+  "Accompany Zhongli to the archaeological site and investigate the relics.",
+  "Speak with the researchers and follow the clues to the next ruin.",
+  "Enter the domain and complete its mechanisms and combat encounters.",
+  "Confront the people seeking the relic and follow Zhongli's final explanation."
+ ],
+ "monoceros-caeli-chapter":[
+  "Begin Tartaglia's Story Quest from the Story Quest menu and meet him in Liyue Harbor.",
+  "Follow the marked route with Teucer and help him explore the harbor.",
+  "Accompany Teucer to the toy factory and enter the domain.",
+  "Complete the factory's combat rooms and mechanisms while protecting Teucer.",
+  "Defeat the final enemy and return to Liyue Harbor for the concluding conversation."
+ ],
+ "imperatrix-umbrosa":[
+  "Begin Raiden Shogun's Story Quest from the Story Quest menu and meet her in Inazuma City.",
+  "Walk with Ei through the city and speak with the marked residents.",
+  "Travel to the designated locations and investigate the disturbance affecting Inazuma.",
+  "Complete the combat encounter and follow Ei into the Plane of Euthymia.",
+  "Defeat the required opponent and complete the final conversation."
+ ],
+ "sapientia-oromasdis":[
+  "Begin Nahida's Story Quest from the Story Quest menu and meet her in Sumeru City.",
+  "Follow Nahida through the city and speak with the marked residents.",
+  "Investigate the unusual events by visiting the locations indicated by the quest.",
+  "Complete the domain and combat encounters tied to the investigation.",
+  "Return to Nahida and follow the final story sequence."
+ ],
+ "animula-choragi":[
+  "Begin Furina's Story Quest from the Story Quest menu and meet her at the marked Fontaine location.",
+  "Speak with Furina and the theatre group, then help prepare the performance.",
+  "Travel to the marked locations to recruit or assist the performers.",
+  "Complete the rehearsal and investigate the problem affecting the production.",
+  "Attend the performance and complete the final sequence with Furina."
+ ],
+ "ignis-purgatorius":[
+  "Begin Arlecchino's Story Quest from the Story Quest menu and meet her at the marked Fontaine location.",
+  "Follow the investigation involving the House of the Hearth and speak with the children and staff.",
+  "Travel to the designated locations and collect information about the incident.",
+  "Complete the combat encounter and follow Arlecchino through the marked area.",
+  "Return to the House of the Hearth and complete the final conversation."
+ ],
+ "sol-invictus":[
+  "Begin Mavuika's Story Quest from the Story Quest menu and meet her at the marked Natlan location.",
+  "Follow Mavuika through the settlement and speak with the people involved in the current issue.",
+  "Travel to the marked locations and complete the requested exploration and combat tasks.",
+  "Investigate the threat affecting the tribe and follow the route to the final encounter.",
+  "Complete the final story sequence and speak with Mavuika afterward."
+ ],
+ "draco-rubedo-chapter":[
+  "Begin Albedo's Story Quest from the Story Quest menu and meet him at the marked Mondstadt location.",
+  "Travel with Albedo to Dragonspine and investigate the strange activity.",
+  "Follow the clues through the mountain and complete the combat encounters.",
+  "Enter the marked domain or laboratory area and investigate the experiments.",
+  "Return to Albedo and complete the final conversation."
+ ]
 };
 function getQuestSteps(q){
  return QUEST_STEP_GUIDES[q.id] || null;
