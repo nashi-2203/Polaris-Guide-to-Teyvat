@@ -18,7 +18,6 @@ const CORE_ASSETS = [
   "./assets/polaris-app-icon.svg",
   "./assets/daylight-sky.svg",
   "./paimon.js",
-  "./paimon-config.js"
 ];
 
 self.addEventListener("install", event => {
