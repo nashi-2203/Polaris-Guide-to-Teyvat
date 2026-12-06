@@ -480,6 +480,62 @@ const QUEST_STEP_GUIDES = {
   "Locate the missing exploration team members and activate the required teleport waypoints.",
   "Continue through the connected sub-quests, clear the obstacles, and report your findings to the expedition team."
  ]
+ ,
+ "chapter-1-1":[
+  "Travel to Liyue Harbor and speak with Guanhai, Linlang, and Bolai after the opening conversation with Paimon.",
+  "Go to Yujing Terrace, pray at the marked spot, and join the crowd to witness the Rite of Descension.",
+  "Escape the Millelith patrol and meet Childe, then speak with him again at the Northland Bank.",
+  "Travel to Jueyun Karst and meet the adepti; fend off the Millelith and speak with Moon Carver.",
+  "Go to Wangshu Inn, find Xiao on the terrace, and ask the inn's staff about him.",
+  "Prepare a Delicious Satisfying Salad in the kitchen and speak with Smiley Yanxiao.",
+  "Ask Verr Goldet for help, inspect the painting, and find a viewpoint where the Witness Sigil is visible as a complete image.",
+  "Chase the apparition, defeat the Ruin Hunter, then speak with Dusky Ming and report back to Smiley Yanxiao.",
+  "Return to Xiao and travel to the Mountain Shaper's area.",
+  "Speak with Li Ding, break the amber trapping the person on the mountain road, and speak with Li Ding and Li Dang.",
+  "Meet Mountain Shaper, then search for Cloud Retainer and locate the three food-offering traces.",
+  "Prepare and offer Delicious Jewelry Soup, Mora Meat, and Matsutake Meat Rolls at the marked offering spots.",
+  "Speak with Cloud Retainer, then return to Liyue Harbor and find Childe."
+ ],
+ "chapter-1-2":[
+  "Wait until the following day and speak with the bank staff, then find Childe.",
+  "Enter the Liuli Pavilion and speak with Zhongli outside.",
+  "Buy Noctilucous Jade, then travel to the giant cooking pot used by the Meaty Tribe.",
+  "Defeat the Hilichurls guarding the pot and use Pyro to light it; defeat the attackers and light it again when prompted.",
+  "Return to Liyue Harbor and speak with Shitou to present the Noctilucous Jade.",
+  "Purchase Silk Flowers, then ask Lan, Qiming, and Ying'er for advice.",
+  "Meet Ying'er, fetch water, and process the Silk Flowers as instructed.",
+  "Offer the prepared perfumes at the Statue of the Seven.",
+  "Visit Madame Ping, enter her teapot space, and retrieve the Cleansing Bell.",
+  "Return to Madame Ping and place the perfume and Cleansing Bell at the marked locations.",
+  "Purchase kites and find the three workers needed for the Rite of Parting preparations.",
+  "Speak with Childe, then go to Bubu Pharmacy and talk to Qiqi.",
+  "Find and inspect the Guizhong Ballista; collect the spare parts at the military supply post and repair it.",
+  "Defeat the Treasure Hoarders, return to Bubu Pharmacy, and speak with Qiqi.",
+  "Place the Everlasting Incense, then advance the clock to 18:00–23:00 when instructed.",
+  "Go to the Third-Round Knockout and sit beside Zhongli."
+ ],
+ "chapter-1-3":[
+  "Climb Mt. Tianheng and watch the cutscene.",
+  "Activate the clover wind mechanism with an Anemo attack, then ride the updraft to the floating island.",
+  "Travel to the fort with the ballista and defeat the three waves of enemies.",
+  "Go to the swamp, defeat the large Hydro Slime, and rescue the trapped man by defeating the Treasure Hoarders and taking their key.",
+  "Travel to Mingxing Jewelry, then follow the marker to enter the Jade Chamber.",
+  "Speak with Ningguang, follow the next destination, and examine the box containing talismans.",
+  "Go to Dihua Marsh, speak with Zhongli, and defeat the Whopperflowers.",
+  "Return to Liyue Harbor and enter the Golden House domain; defeat Childe through his successive phases.",
+  "Defend the Guizhong Ballista against the attacking waves, prioritizing enemies while monitoring the ballista's HP.",
+  "Speak with Zhongli in Liyue Harbor, then go to Yujing Terrace to conclude the act."
+ ],
+ "we-will-be-reunited":[
+  "Go to the Adventurers' Guild in Liyue Harbor and speak with Ganyu and Lan.",
+  "Enter the domain and follow the route through the ruins, defeating the enemies and confronting the Abyss Herald.",
+  "Follow the Herald's trail and continue the investigation at the marked locations.",
+  "Travel to the Cathedral in Mondstadt and speak with Barbara.",
+  "Meet Dainsleif and accompany him to Wolvendom; defeat the monsters at the marked sites.",
+  "Confront the Abyss Herald again, then travel to Stormterror's Lair and inspect the Ruin Guard.",
+  "Enter the ruins and cross the bubble traps; keep moving when the temporary platforms begin to collapse.",
+  "Reach the final chamber and fight the Abyss Herald to complete the quest."
+ ]
 };
 function getQuestSteps(q){
  return QUEST_STEP_GUIDES[q.id] || null;
