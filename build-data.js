@@ -824,4 +824,51 @@ farming:{talents:["Teachings / Guide / Philosophies of Kindling — talent books
 source:{name:"Genshin Track — Ororon Build Guide",url:"https://genshintrack.com/dashboard/guides/ororon",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
 note:"Ororon's Energy and Elemental Mastery requirements depend on team reactions and whether he is the only Electro unit. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+alhaitham:{
+name:"Alhaitham",recommendedLevel:90,rarity:5,element:"Dendro",weapon:"Sword",role:"On-field Dendro DPS / Spread and Quickbloom driver",
+overview:"Alhaitham is an on-field Dendro damage dealer who creates Chisel-Light Mirrors to convert his attacks to Dendro and trigger coordinated projection attacks. His damage scales with both ATK and Elemental Mastery, and he performs especially well in Spread and Quickbloom teams.",
+playstyle:"Maintain up to three Mirrors for projection attacks. Skill and Plunging/Charged Attacks create Mirrors; his Burst consumes existing Mirrors and creates new ones afterward. Plan the rotation around Mirror uptime, then switch to off-field supports. Level 90 is especially valuable in Quicken teams.",
+weapons:[
+{name:"Light of Foliar Incision",rank:"Best-in-slot",type:"5★ · CRIT DMG",note:"Its passive converts Elemental Mastery into additional Normal Attack and Skill damage after Normal Attacks deal Elemental damage."},
+{name:"Primordial Jade Cutter",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Provides high CRIT Rate and an ATK bonus based on Max HP."},
+{name:"Beyond the Chrysalis",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides CRIT DMG and cycles through Skill/Burst-related effects, including Stellar Swirl damage and Energy."},
+{name:"Mistsplitter Reforged",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides Elemental DMG Bonus through its stack mechanic."},
+{name:"Wolf-Fang",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"Increases Skill and Burst damage and builds CRIT Rate stacks for those abilities."},
+{name:"Iron Sting",rank:"Craftable option",type:"4★ · Elemental Mastery",note:"Provides Elemental Mastery and a damage bonus after dealing Elemental damage."},
+{name:"Silver Light",rank:"Event option",type:"4★ · ATK",note:"Skill use grants Elemental Mastery stacks; most comfortable with C1 for cooldown."}],
+artifacts:[
+{name:"Gilded Dreams",rank:"Recommended · 4-piece",bonus:"2-piece: Elemental Mastery +80. 4-piece: after an Elemental Reaction, grants ATK or Elemental Mastery based on party elements.",note:"A strong general Spread build; use the best substats and ensure another teammate can hold Deepwood Memories."}],
+stats:{sands:"Elemental Mastery (ATK% alternative)",goblet:"Dendro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, Elemental Mastery, ATK%, Energy Recharge.",targets:"Aim for 200–300 Elemental Mastery, with 400 possible if CRIT is preserved. Target 70–80% CRIT Rate and 140–200% CRIT DMG. Around 130–140% Energy Recharge is a useful baseline for many teams."},
+talents:{priority:["Elemental Skill","Normal Attack","Elemental Burst"],levels:"Skill is his main damage source through Mirror projections. Normal Attack and Burst are close secondary priorities; level both if using his full rotation.",targets:"Normal Attack 9 · Skill 10 · Burst 9."},
+constellations:[["C1","Mirror attacks reduce his Skill cooldown."],["C2","Creating Mirrors grants Elemental Mastery, stacking up to 200."],["C3","Increases his Elemental Skill level."],["C4","Burst grants Alhaitham Dendro DMG Bonus and nearby teammates Elemental Mastery based on Mirrors."],["C5","Increases his Elemental Burst level."],["C6","Burst always creates three Mirrors; creating additional Mirrors at the cap grants CRIT Rate and CRIT DMG."]],
+teams:[{name:"Quickbloom",members:["Alhaitham — Main DPS","Furina — Sub-DPS","Lauma — Support","Kuki Shinobu — Support"],note:"Lauma can be replaced by Nahida, Dendro Traveler, Yaoyao, or Kirara; Furina can be replaced by Xingqiu or Yelan."},{name:"Lunar reaction",members:["Alhaitham — Main DPS","Ineffa — Sub-DPS","Lauma — Support","Columbina — Support"],note:"A niche Lunar team; Lauma is difficult to replace without a noticeable loss."},{name:"Quicken",members:["Alhaitham — Main DPS","Nahida — Sub-DPS","Fischl — Sub-DPS","Kuki Shinobu — Support"],note:"Nahida can be replaced by Dendro Traveler, Yaoyao, or Baizhu; a RES shredder or buffer can also fill the slot."}],
+farming:{talents:["Teachings / Guide / Philosophies of Ingenuity — talent books (Tuesday, Friday, Sunday)","Mirror of Mushin — weekly boss material","Faded Red Satin, Trimmed Red Silk, Rich Red Brocade — Eremite drops"],ascension:["Nagadus Emerald — Dendro gemstones","Pseudo-Stamens — normal boss material","Sand Grease Pupa — Sumeru local specialty","Faded Red Satin, Trimmed Red Silk, Rich Red Brocade — Eremite drops"]},
+source:{name:"Genshin Track — Alhaitham Build Guide",url:"https://genshintrack.com/dashboard/guides/alhaitham",updated:"16 September 2026",accessed:"6 December 2026"},
+note:"Recommendations and stat targets are summarized from the credited community guide. Keep a Deepwood Memories holder in Dendro teams to reduce enemy Dendro RES."
+},
+aloy:{
+name:"Aloy",recommendedLevel:80,rarity:5,element:"Cryo",weapon:"Bow",role:"Quick-swap Cryo Burst DPS",
+overview:"Aloy is a quick-swap Cryo Burst damage dealer. Her Skill throws a Freeze Bomb that splits into smaller bombs; collecting enough Coil stacks infuses her Normal Attacks with Cryo. Her Burst is a single large AoE Cryo hit and is usually her main source of damage.",
+playstyle:"Use Skill for Cryo application and ATK support, then use Burst and swap out. Her Cryo-infused Normal Attack mode is possible but less consistent than a quick-swap Burst playstyle. Build CRIT and ATK, with Elemental Mastery when playing Melt.",
+weapons:[
+{name:"Thundering Pulse",rank:"Best for Freeze",type:"5★ · CRIT DMG",note:"Provides ATK and Normal Attack damage through Thunder Emblem stacks."},
+{name:"Polar Star",rank:"Best for Melt",type:"5★ · CRIT Rate",note:"Increases Skill and Burst damage and builds ATK stacks from different attack types."},
+{name:"Skyward Harp",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Provides CRIT Rate and CRIT DMG, with an additional physical hit passive."},
+{name:"Prototype Crescent",rank:"Craftable option",type:"4★ · ATK",note:"Weak-point Charged Attack hits temporarily increase ATK and Movement Speed."},
+{name:"The Stringless",rank:"Melt option",type:"4★ · Elemental Mastery",note:"Increases Skill and Burst damage and adds Elemental Mastery."},
+{name:"Rust",rank:"Freeze Normal Attack option",type:"4★ · ATK",note:"Increases Normal Attack damage but reduces Charged Attack damage."}],
+artifacts:[
+{name:"Blizzard Strayer",rank:"Freeze · 4-piece",bonus:"2-piece: Cryo DMG Bonus +15%. 4-piece: grants CRIT Rate against Cryo-affected enemies, with an additional bonus against Frozen enemies.",note:"The Freeze option; its CRIT Rate bonus allows more investment in CRIT DMG."},
+{name:"Emblem of Severed Fate",rank:"Melt Burst · 4-piece",bonus:"2-piece: Energy Recharge +20%. 4-piece: increases Burst DMG based on Energy Recharge.",note:"A strong Burst-focused option for Melt."},
+{name:"Finale of the Deep Galleries",rank:"Zero-Energy Burst option · 4-piece",bonus:"2-piece: Cryo DMG Bonus +15%. 4-piece: with zero Energy, increases Normal Attack and Burst damage; using either attack type temporarily disables the other bonus.",note:"A niche Burst setup that can work if Aloy remains at zero Energy until her Burst detonates."}],
+stats:{sands:"ATK% or Elemental Mastery (Melt)",goblet:"Cryo DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%, Energy Recharge; Elemental Mastery for Melt.",targets:"Without Blizzard Strayer, aim for 70–80% CRIT Rate. With Blizzard Strayer, around 50–60% can be sufficient in Freeze conditions. Target 140–200% CRIT DMG, around 1,800+ ATK, and 130–150% Energy Recharge. Melt benefits from roughly 150–250 Elemental Mastery."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Normal Attack and Burst are close priorities depending on whether she is played as an infused on-field attacker or quick-swap Burst DPS. Skill is secondary.",targets:"Normal Attack 9 · Skill 8 · Burst 9."},
+constellations:[["C1","No constellation is available; Aloy cannot be obtained through the standard wish system."],["C2","No constellation is available."],["C3","No constellation is available."],["C4","No constellation is available."],["C5","No constellation is available."],["C6","No constellation is available."]],
+teams:[{name:"Freeze",members:["Aloy — Main DPS","Furina — Sub-DPS","Escoffier — Support","Shenhe — Support"],note:"Freeze setup; adjust Hydro application and healing to the encounter."},{name:"Melt",members:["Aloy — Main DPS","Xiangling — Sub-DPS","Bennett — Support","Kaedehara Kazuha — Support"],note:"Pyro application enables Melt Burst hits; Sucrose can substitute for Kazuha."},{name:"Cryo quick-swap",members:["Aloy — Main DPS","Rosaria — Sub-DPS","Xiangling — Sub-DPS","Bennett — Support"],note:"A practical Melt-oriented lineup using accessible off-field damage."}],
+farming:{talents:["Teachings / Guide / Philosophies of Freedom — talent books (Monday, Thursday, Sunday)","Molt — weekly boss material","Spectral Husk, Spectral Heart, Spectral Nucleus — Specter drops"],ascension:["Shivada Jade — Cryo gemstones","Crystalline Bloom — normal boss material","Crystal Marrow — Inazuma local specialty","Spectral Husk, Spectral Heart, Spectral Nucleus — Specter drops"]},
+source:{name:"Genshin Track — Aloy Build Guide",url:"https://genshintrack.com/dashboard/guides/aloy",updated:"23 August 2026",accessed:"6 December 2026"},
+note:"Aloy has no Constellations; the six entries above explicitly record their unavailability rather than inventing upgrades. Recommendations are community guidance, not official HoYoverse instructions."
+},
+
 };
