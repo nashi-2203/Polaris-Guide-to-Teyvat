@@ -1223,3 +1223,72 @@ button,a{ -webkit-tap-highlight-color:transparent }
     flex-basis:36px;
   }
 }
+
+
+/* FINAL PORTRAIT HEADER FIX — keep brand, navigation and theme control on one line */
+@media(max-width:599px){
+  .topbar{
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    flex-wrap:nowrap!important;
+    gap:8px!important;
+    padding:8px 10px 8px 13px!important;
+    border-radius:999px!important;
+  }
+  .topbar .brand{
+    display:flex!important;
+    flex:0 0 auto!important;
+    grid-column:auto!important;
+    grid-row:auto!important;
+    min-width:0;
+    gap:7px;
+    font-size:11px;
+    letter-spacing:1.15px;
+    white-space:nowrap;
+  }
+  .topbar .brand-mark{
+    width:30px;height:30px;flex:0 0 30px;
+    font-size:17px;
+  }
+  .topbar .brand small{display:none}
+  .topbar nav{
+    display:flex!important;
+    flex:1 1 auto!important;
+    grid-column:auto!important;
+    grid-row:auto!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:clamp(7px,2.1vw,12px)!important;
+    width:auto!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    white-space:nowrap!important;
+    border:0!important;
+    scrollbar-width:none;
+  }
+  .topbar nav::-webkit-scrollbar{display:none}
+  .topbar nav a{
+    flex:0 0 auto!important;
+    padding:5px 0!important;
+    font-size:clamp(9px,2.55vw,11px)!important;
+    line-height:1.1;
+  }
+  .topbar nav .theme-toggle{
+    position:static!important;
+    flex:0 0 32px!important;
+    width:32px!important;
+    height:32px!important;
+    min-height:32px!important;
+    padding:0!important;
+    margin-left:1px;
+    border-radius:50%!important;
+    font-size:0!important;
+  }
+  .topbar nav .theme-toggle .theme-icon{font-size:16px}
+  .topbar nav .theme-toggle .theme-label{display:none!important}
+}
