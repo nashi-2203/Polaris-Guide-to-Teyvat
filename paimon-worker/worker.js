@@ -3,7 +3,7 @@ const ALLOWED_ORIGINS = new Set([
   "http://localhost:8000",
   "http://127.0.0.1:8000"
 ]);
-const MODEL = "qwen3.5-flash";
+const MODEL = "gemini-3.8-flash";
 const MAX_MESSAGES = 14;
 const MAX_MESSAGE_CHARS = 12000;
 const WINDOW_MS = 60_000;
@@ -43,7 +43,7 @@ export default {
     if (!ALLOWED_ORIGINS.has(origin)) return new Response("Origin not allowed", { status: 403 });
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(origin) });
     if (request.method !== "POST") return json({ error: "Method not allowed" }, 405, origin);
-    if (!env.QWEN_API_KEY || !env.QWEN_API_BASE_URL) return json({ error: "Qwen server configuration is incomplete." }, 503, origin);
+    if (!env.GEMINI_API_KEY) return json({ error: "Gemini server configuration is incomplete." }, 503, origin);
 
     const ip = request.headers.get("CF-Connecting-IP") || "unknown";
     if (rateLimited(ip)) return json({ error: "Paimon's receiving too many requests. Please wait a little and try again." }, 429, origin);
@@ -53,7 +53,9 @@ export default {
     if (!Array.isArray(body.messages) || body.messages.length < 1 || body.messages.length > MAX_MESSAGES) {
       return json({ error: "Invalid conversation length." }, 400, origin);
     }
-    const messages = [];
+
+    let systemInstruction = "";
+    const contents = [];
     let totalChars = 0;
     for (const message of body.messages) {
       if (!message || !["system", "user", "assistant"].includes(message.role) || typeof message.content !== "string") {
@@ -61,34 +63,55 @@ export default {
       }
       totalChars += message.content.length;
       if (message.content.length > MAX_MESSAGE_CHARS || totalChars > 30000) {
-        return json({ error: "This message is too long. Please shorten it." }, 413, origin);
+        return json({ error: "This conversation is too long. Please shorten it." }, 413, origin);
       }
-      messages.push({ role: message.role, content: message.content });
+      if (message.role === "system") {
+        systemInstruction += (systemInstruction ? "\n\n" : "") + message.content;
+      } else {
+        contents.push({
+          role: message.role === "assistant" ? "model" : "user",
+          parts: [{ text: message.content }]
+        });
+      }
     }
+    if (!contents.length) return json({ error: "No user message was supplied." }, 400, origin);
 
-    const base = env.QWEN_API_BASE_URL.endsWith("/") ? env.QWEN_API_BASE_URL.slice(0, -1) : env.QWEN_API_BASE_URL;
     let upstream;
     try {
-      upstream = await fetch(base + "/chat/completions", {
+      upstream = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent", {
         method: "POST",
         headers: {
-          "Authorization": "Bearer " + env.QWEN_API_KEY,
+          "x-goog-api-key": env.GEMINI_API_KEY,
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          model: MODEL,
-          messages,
-          max_tokens: 850,
-          temperature: 0.78,
-          stream: false
+          systemInstruction: { parts: [{ text: systemInstruction }] },
+          contents,
+          generationConfig: {
+            maxOutputTokens: 900,
+            temperature: 0.8
+          }
         })
       });
     } catch {
-      return json({ error: "Could not connect to the Qwen service." }, 502, origin);
+      return json({ error: "Could not connect to the Gemini service." }, 502, origin);
     }
+
     const raw = await upstream.text();
     let data;
-    try { data = JSON.parse(raw); } catch { data = { error: { message: "Qwen returned an unreadable response." } }; }
-    return json(data, upstream.status, origin);
+    try { data = JSON.parse(raw); } catch { data = { error: { message: "Gemini returned an unreadable response." } }; }
+    if (!upstream.ok) {
+      const message = data?.error?.message || "Gemini API request failed.";
+      return json({ error: { message } }, upstream.status, origin);
+    }
+    const answer = (data?.candidates?.[0]?.content?.parts || [])
+      .filter(part => typeof part.text === "string")
+      .map(part => part.text)
+      .join("\n")
+      .trim();
+    if (!answer) return json({ error: { message: "Gemini did not return a text response." } }, 502, origin);
+    return json({
+      choices: [{ message: { role: "assistant", content: answer } }]
+    }, 200, origin);
   }
 };
