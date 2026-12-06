@@ -1292,3 +1292,41 @@ button,a{ -webkit-tap-highlight-color:transparent }
   .topbar nav .theme-toggle .theme-icon{font-size:16px}
   .topbar nav .theme-toggle .theme-label{display:none!important}
 }
+
+
+/* PAIMON COMPANION */
+.feature-hub{grid-template-columns:repeat(3,minmax(0,1fr))}
+.paimon-feature-tile{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:250px;aspect-ratio:1/1;overflow:hidden;padding:0!important;background:linear-gradient(155deg,rgba(21,39,67,.94),rgba(8,17,34,.98))!important;border-color:rgba(225,198,143,.38)!important}
+.paimon-feature-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;opacity:.88;transition:transform .35s,opacity .35s}
+.paimon-feature-tile:hover .paimon-feature-art{transform:scale(1.045);opacity:1}
+.paimon-feature-shade{position:absolute;inset:25% 0 0;background:linear-gradient(180deg,transparent,rgba(5,13,28,.96))}
+.paimon-feature-copy{position:relative;z-index:1;padding:18px;color:#fff;display:grid;gap:5px}
+.paimon-feature-copy .eyebrow{color:#e9d3a4}
+.paimon-feature-copy strong{font:800 21px Manrope,sans-serif}
+.paimon-feature-copy>span:last-child{font-size:12px;line-height:1.5;color:#d3dbea}
+.paimon-feature-arrow{position:absolute;right:16px;bottom:18px;z-index:2;color:#f2d9a3;font-size:22px}
+.paimon-dialog{width:min(900px,calc(100vw - 28px));height:min(760px,calc(100dvh - 28px));max-width:none;max-height:none;padding:0;border:1px solid rgba(193,211,238,.25);border-radius:24px;background:rgba(8,18,36,.97);color:#eef4ff;box-shadow:0 28px 100px rgba(0,0,0,.55);overflow:hidden}
+.paimon-dialog::backdrop{background:rgba(2,7,18,.72);backdrop-filter:blur(9px)}
+.paimon-chat{height:100%;display:flex;flex-direction:column;min-height:0}
+.paimon-chat-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid rgba(190,210,238,.16);background:linear-gradient(110deg,rgba(40,65,99,.72),rgba(15,29,52,.78))}
+.paimon-chat-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:1px solid rgba(239,211,156,.6);background:#fff}
+.paimon-chat-title{flex:1;min-width:0}.paimon-chat-title strong{display:block;font:800 17px Manrope,sans-serif}.paimon-chat-title small{color:#b9c9df;font-size:11px}
+.paimon-chat-close{width:38px;height:38px;border:1px solid rgba(190,210,238,.24);border-radius:50%;background:rgba(255,255,255,.07);color:#fff;font-size:22px;cursor:pointer}
+.paimon-chat-messages{flex:1;min-height:0;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:14px;overscroll-behavior:contain}
+.paimon-message{max-width:min(82%,650px);padding:12px 15px;border-radius:17px;line-height:1.65;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.paimon-message.assistant{align-self:flex-start;background:linear-gradient(145deg,rgba(65,89,122,.48),rgba(30,47,73,.72));border:1px solid rgba(193,211,238,.16);border-top-left-radius:5px}
+.paimon-message.user{align-self:flex-end;background:linear-gradient(145deg,rgba(185,151,91,.28),rgba(112,91,60,.28));border:1px solid rgba(232,202,145,.25);border-top-right-radius:5px}
+.paimon-message a{color:#f0d49c;text-decoration:underline}
+.paimon-typing{align-self:flex-start;color:#c9d6e8;font-size:12px;padding:3px 8px}
+.paimon-chat-foot{padding:12px 14px max(12px,env(safe-area-inset-bottom));border-top:1px solid rgba(190,210,238,.16);background:rgba(7,16,31,.94)}
+.paimon-privacy-note{margin:0 4px 9px;color:#9eafc7;font-size:10px;line-height:1.45}
+.paimon-chat-form{display:flex;gap:9px;align-items:flex-end}
+.paimon-chat-input{flex:1;min-width:0;max-height:120px;resize:vertical;border:1px solid rgba(190,210,238,.25);border-radius:16px;background:rgba(255,255,255,.07);color:#fff;padding:12px 14px;font:inherit;font-size:14px;outline:none}
+.paimon-chat-input:focus{border-color:rgba(232,202,145,.7)}
+.paimon-chat-send{height:44px;min-width:48px;border:1px solid rgba(232,202,145,.45);border-radius:14px;background:linear-gradient(135deg,#d9bd85,#9d7c49);color:#152238;font-size:19px;font-weight:800;cursor:pointer}
+.paimon-chat-send:disabled{opacity:.5;cursor:wait}
+.paimon-chat-status{min-height:16px;margin:7px 4px 0;color:#b8c8dd;font-size:11px}
+.paimon-chat-suggestions{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}
+.paimon-chat-suggestions button{border:1px solid rgba(193,211,238,.2);border-radius:999px;background:rgba(255,255,255,.05);color:#dce7f6;padding:7px 10px;font-size:11px;cursor:pointer}
+@media(max-width:760px){.feature-hub{grid-template-columns:1fr}.paimon-feature-tile{aspect-ratio:1.25/1;min-height:230px}.paimon-dialog{width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}.paimon-chat-head{padding-top:max(12px,env(safe-area-inset-top))}.paimon-chat-messages{padding:14px}.paimon-message{max-width:90%}}
+@media(prefers-reduced-motion:reduce){.paimon-feature-art{transition:none}}
