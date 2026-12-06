@@ -538,4 +538,66 @@ farming:{talents:["Teachings / Guide / Philosophies of Equity — talent books (
 source:{name:"Genshin Track — Neuvillette Build Guide",url:"https://genshintrack.com/dashboard/guides/neuvillette",updated:"3 September 2026",accessed:"6 December 2026"},
 note:"The guide's standard setup focuses on charged beam damage. His C1 significantly improves interruption resistance and changes which defensive teammates are needed. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+xianyun:{
+name:"Xianyun",recommendedLevel:80,rarity:5,element:"Anemo",weapon:"Catalyst",role:"Anemo party healer / Plunging Attack support",
+overview:"Xianyun is an ATK-scaling Anemo healer and Plunging Attack support. Her Burst heals the entire party, raises the active character's jump height, and enables a limited number of empowered Plunging Attacks. Her passive adds Plunging Attack damage based on her ATK.",
+playstyle:"Use Skill to move through the air and generate particles, then cast Burst to heal the party and enable plunge attacks. Switch to the character who benefits most from plunge damage. Build ATK for healing and buff strength while meeting her substantial Energy Recharge needs.",
+weapons:[
+{name:"Crane's Echoing Call",rank:"Signature / best-in-slot",type:"5★ · ATK",note:"Improves nearby teammates' Plunging Attack damage and restores Energy to Xianyun when they hit with plunges."},
+{name:"Skyward Atlas",rank:"5★ alternative",type:"5★ · ATK",note:"Provides a large ATK stat and Elemental DMG bonus, supporting her healing and plunge buff."},
+{name:"Favonius Codex",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits; use a CRIT Rate circlet to trigger it reliably."},
+{name:"Oathsworn Eye",rank:"Event alternative",type:"4★ · ATK",note:"Skill use increases Energy Recharge, helping her meet Burst requirements. It is event-limited."},
+{name:"Flowing Purity",rank:"Craftable option",type:"4★ · ATK",note:"Provides ATK and an Elemental DMG bonus after Skill use, though its Bond of Life condition may need healing support."}],
+artifacts:[
+{name:"Viridescent Venerer",rank:"Recommended · 4-piece",bonus:"2-piece: Anemo DMG Bonus +15%. 4-piece: increases Swirl damage and reduces enemy RES to the Swirled element.",note:"The standard support option when Xianyun can Swirl an element the main damage dealer uses."},
+{name:"Noblesse Oblige",rank:"ATK-buff alternative · 4-piece",bonus:"2-piece: Elemental Burst DMG +20%. 4-piece: Burst use increases all party members' ATK.",note:"Use when the party benefits from the ATK buff and another teammate does not already carry the set."}],
+stats:{sands:"ATK% or Energy Recharge",goblet:"ATK%",circlet:"ATK%, Healing Bonus, or CRIT Rate with Favonius Codex",substats:"ATK%, Energy Recharge, flat ATK, and CRIT Rate when using Favonius.",targets:"Aim for around 2,500–3,000 ATK, with 3,500 as a high-investment target. Energy Recharge can be about 200–220% without another Anemo teammate, or 160–180% with one; weapon and team particle generation change the requirement. With Favonius Codex, aim for at least 40–50% CRIT Rate."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is her most important talent because it provides party healing and enables the plunge support effect. Skill is second for damage and particle generation; Normal Attack is low priority.",targets:"Normal Attack 1 · Skill 8 · Burst 10."},
+constellations:[
+["C1","Adds one extra charge to her Elemental Skill."],
+["C2","Using Skill grants additional ATK and doubles her Plunging Attack buff."],
+["C3","Increases her Elemental Burst level."],
+["C4","Her special Skill Plunge heals the whole party, with more healing from additional leaps."],
+["C5","Increases her Elemental Skill level."],
+["C6","Skill leaps increase the special Plunge's CRIT DMG; after Burst she can use multiple Skill charges without triggering cooldown."]],
+teams:[
+{name:"Gaming Melt",members:["Gaming — Main DPS","Citlali — Support","Xianyun — Support","Bennett — Support"],note:"Xianyun is central to Gaming's plunge-focused damage loop; Citlali can be replaced by Rosaria or Diona."},
+{name:"Diluc Plunge",members:["Diluc — Main DPS","Citlali — Support","Xianyun — Support","Bennett — Support"],note:"Xianyun enables repeated plunge attacks for Diluc. Furina can replace Citlali for a Vaporize direction."},
+{name:"Varesa plunge support",members:["Varesa — Main DPS","Xianyun — Support","Xilonen — Support","Iansan — Support"],note:"Xilonen can be replaced by Furina."}],
+farming:{talents:["Teachings / Guide / Philosophies of Gold — talent books (Wednesday, Saturday, Sunday)","Lightless Eye of the Maelstrom — weekly boss material","Divining Scroll, Sealed Scroll, Forbidden Curse Scroll — Samachurl drops"],ascension:["Vayuda Turquoise — Anemo gemstones","Cloudseam Scale — normal boss material","Clearwater Jade — Liyue local specialty","Divining Scroll, Sealed Scroll, Forbidden Curse Scroll — Samachurl drops"]},
+source:{name:"Genshin Track — Xianyun Build Guide",url:"https://genshintrack.com/dashboard/guides/xianyun",updated:"5 September 2026",accessed:"6 December 2026"},
+note:"Her best weapon and Energy Recharge needs depend on whether the team uses Plunging Attacks and how many Anemo particles it generates. Recommendations are community guidance, not official HoYoverse instructions."
+},
+ganyu:{
+name:"Ganyu",recommendedLevel:80,rarity:5,element:"Cryo",weapon:"Bow",role:"Cryo charged-shot DPS / off-field Cryo support",
+overview:"Ganyu is a Cryo damage dealer whose fully charged Frostflake Arrows deal a second AoE Cryo hit. She can play as a main DPS in Freeze or Melt teams, or as an off-field support whose Burst applies Cryo and grants a Cryo DMG Bonus to the active character.",
+playstyle:"For charged-shot play, aim Frostflake Arrows at grouped enemies and use Skill to create distance and taunt. In Freeze teams, use Burst consistently for AoE Cryo damage and team support. In Melt teams, prioritize reliable Pyro application and Elemental Mastery.",
+weapons:[
+{name:"The First Great Magic",rank:"Best-in-slot",type:"5★ · CRIT DMG",note:"Increases Charged Attack damage and grants ATK stacks based on party elemental composition."},
+{name:"Aqua Simulacra",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides CRIT DMG, HP, and a damage bonus while opponents are nearby, including off-field."},
+{name:"Polar Star",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Improves Skill and Burst damage and builds ATK stacks through different attack types."},
+{name:"Thundering Pulse",rank:"5★ alternative",type:"5★ · CRIT DMG",note:"Provides ATK and stacking Normal Attack damage; less tailored to Frostflake Charged Attacks than her top options."},
+{name:"Song of Stillness",rank:"Craftable option",type:"4★ · ATK",note:"Being healed temporarily increases damage dealt, including while Ganyu is off-field."},
+{name:"Prototype Crescent",rank:"Craftable option",type:"4★ · ATK",note:"Weak-point Charged Attack hits temporarily increase ATK and Movement Speed."}],
+artifacts:[
+{name:"Blizzard Strayer",rank:"Recommended for Freeze · 4-piece",bonus:"2-piece: Cryo DMG Bonus +15%. 4-piece: attacks against Cryo-affected enemies grant CRIT Rate, with an additional bonus against Frozen enemies.",note:"The Freeze set provides substantial CRIT Rate, allowing Ganyu to invest more heavily in CRIT DMG."},
+{name:"Marechaussee Hunter",rank:"Furina team option · 4-piece",bonus:"2-piece: Normal and Charged Attack DMG +15%. 4-piece: HP changes grant stacking CRIT Rate.",note:"Use when paired with Furina so her HP fluctuations activate the set bonus."}],
+stats:{sands:"ATK% (Elemental Mastery for Melt)",goblet:"Cryo DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, Energy Recharge, ATK%; Elemental Mastery for Melt.",targets:"Freeze can use around 25–30% displayed CRIT Rate due to Blizzard Strayer, Cryo Resonance, and her passive; aim for roughly 180–250% CRIT DMG and 120–130% Energy Recharge. Melt needs more CRIT Rate and Elemental Mastery, so do not use Freeze targets for Melt."},
+talents:{priority:["Normal Attack","Elemental Burst","Elemental Skill"],levels:"Normal Attack is the main priority for charged-shot play. Burst is also valuable, especially in Freeze teams where it contributes significant AoE damage. Skill is third.",targets:"Normal Attack 10 · Skill 8 · Burst 10 (Freeze); Melt can prioritize Normal Attack even more heavily."},
+constellations:[
+["C1","Frostflake Arrows reduce enemy Cryo RES and restore Energy to Ganyu."],
+["C2","Adds an extra charge to her Elemental Skill."],
+["C3","Increases her Elemental Burst level."],
+["C4","Enemies inside her Burst take increased damage the longer they remain in it."],
+["C5","Increases her Elemental Skill level."],
+["C6","Using Skill makes her next Frostflake Arrow fire instantly without charging."]],
+teams:[
+{name:"Burn-Melt Ganyu",members:["Ganyu — Main DPS","Durin — Sub-DPS","Emilie — Sub-DPS","Nicole — Support"],note:"The source guide also lists Nahida/Dehya/Bennett as an alternative, with Dehya replaceable by Mavuika or Xiangling."},
+{name:"Freeze Ganyu",members:["Ganyu — Main DPS","Furina — Sub-DPS","Escoffier — Sub-DPS","Shenhe — Support"],note:"Furina/Escoffier variants can be adjusted with Shenhe, Xilonen, or a dedicated healer depending on the roster."},
+{name:"Melt Ganyu",members:["Ganyu — Main DPS","Xiangling — Sub-DPS","Kaedehara Kazuha — Support","Bennett — Support"],note:"A Pyro application team for Ganyu's Frostflake Arrows; the source guide also lists a Mavuika/Xilonen variant."}],
+farming:{talents:["Teachings / Guide / Philosophies of Diligence — talent books (Tuesday, Friday, Sunday)","Shadow of the Warrior — weekly boss material","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"],ascension:["Shivada Jade — Cryo gemstones","Hoarfrost Core — normal boss material","Qingxin — Liyue local specialty","Whopperflower Nectar, Shimmering Nectar, Energy Nectar — enemy drops"]},
+source:{name:"Genshin Track — Ganyu Build Guide",url:"https://genshintrack.com/dashboard/guides/ganyu",updated:"22 August 2026",accessed:"6 December 2026"},
+note:"Ganyu has separate Freeze and Melt setups. Blizzard Strayer's CRIT Rate bonus only applies in its relevant Cryo/Freeze conditions; the stat targets above are specifically for Freeze. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
