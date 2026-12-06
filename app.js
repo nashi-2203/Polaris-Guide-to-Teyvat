@@ -134,14 +134,29 @@ const completed = new Set(JSON.parse(localStorage.getItem(STORAGE_PROGRESS) || "
 const REGION_ORDER = ["Mondstadt","Liyue","Inazuma","Sumeru","Fontaine","Natlan","Nod-Krai","Snezhnaya"];
 const REGION_INFO = {
 "Mondstadt":{subtitle:"The City of Freedom",description:"A land of open winds, rolling green fields, and songs carried across Cider Lake. Begin the Traveler's story where the journey first took root.",image:"https://1.bp.blogspot.com/-qi_FUXPHiUo/YFRHUR8ulRI/AAAAAAAAAQ4/PY0nMbE7qkQpYrTteNUpznPNNuEZHV5KACLcBGAsYHQ/w1200-h630-p-k-no-nu/2019102811522476460.jpg"},
-"Liyue":{subtitle:"The Harbor of Contracts",description:"A nation of towering stone peaks, ancient traditions, and a bustling harbor where mortals and adepti share a long history.",image:"https://w0.peakpx.com/wallpaper/234/548/HD-wallpaper-video-game-genshin-impact-liyue-genshin-impact.jpg"},
+"Liyue":{subtitle:"The Harbor of Contracts",description:"A nation of towering stone peaks, ancient traditions, and a bustling harbor where mortals and adepti share a long history.",image:"https://img.youtube.com/vi/gJe8sAMb3bE/maxresdefault.jpg"},
 "Inazuma":{subtitle:"The Nation of Eternity",description:"An archipelago shaped by storms, sacred sakura, and the pursuit of eternity beneath the watch of the Shogun.",image:"https://static1-br.millenium.gg/articles/5/15/18/5/%40/162351-imagem-2023-06-28-170422299-full-1.png"},
-"Sumeru":{subtitle:"The Nation of Wisdom",description:"From the rainforest's great tree to the endless desert, knowledge and forgotten history lie beneath every path.",image:"https://media.techtribune.net/uploads/2022/08/genshin-impact-sumeru-1.jpg"},
+"Sumeru":{subtitle:"The Nation of Wisdom",description:"From the rainforest's great tree to the endless desert, knowledge and forgotten history lie beneath every path.",image:"https://img.youtube.com/vi/zZEpU-DbzZU/maxresdefault.jpg"},
 "Fontaine":{subtitle:"The Nation of Justice",description:"A nation of flowing water, grand theatres, elegant cities, and mysteries hidden beneath the surface.",image:"https://static.actugaming.net/media/2023/08/genshin-impact-fontaine-20.jpg"},
 "Natlan":{subtitle:"The Nation of War",description:"A land of blazing valleys, ancient oaths, and courageous tribes who stand together against the Abyss.",image:"https://prod.assets.earlygamecdn.com/images/Genshin-Impact_Natlan.jpg?transform=Article+Webp"},
-"Nod-Krai":{subtitle:"The Land Beneath the Moon",description:"A northern frontier of moonlit shores, competing factions, and secrets that draw the Traveler toward the far north.",image:"https://live.staticflickr.com/65535/54747409135_af4b88803d_h.jpg"},
+"Nod-Krai":{subtitle:"The Land Beneath the Moon",description:"A northern frontier of moonlit shores, competing factions, and secrets that draw the Traveler toward the far north.",image:"https://img.youtube.com/vi/Qhna7jrTQs8/maxresdefault.jpg"},
 "Snezhnaya":{subtitle:"The Nation of Eternal Winter",description:"A frozen land of steel, snowstorms, and the Fatui's influence. The journey's northern chapter awaits.",image:"https://gamedaily.com/.image/MTU6MDAwMDAwMDAwMDQyMTI0/genshin-impact-snezhnaya-capital.png?ar=16-9&profile=w828"}
 };
+
+function prepareRegionImages(){
+  Object.entries(REGION_INFO).forEach(([region,info])=>{
+    if(!info.image.includes("img.youtube.com")) return;
+    const probe=new Image();
+    probe.onload=()=>{};
+    probe.onerror=()=>{
+      info.image=info.image.replace("/maxresdefault.jpg","/hqdefault.jpg");
+      renderRegionTiles();
+      if(selectedRegion===region) $("#journey").style.setProperty("--region-image",'url("'+info.image+'")');
+    };
+    probe.src=info.image;
+  });
+}
+
 let selectedRegion = null;
 function applyTheme(theme){
  const chosen=theme==="light"?"light":"dark";document.documentElement.dataset.theme=chosen;
@@ -215,4 +230,4 @@ function render(){
 $("#back-to-regions").addEventListener("click",showRegionHub);
 $("#next-region").addEventListener("click",()=>{const index=REGION_ORDER.indexOf(selectedRegion);if(index>=0&&index<REGION_ORDER.length-1)openRegion(REGION_ORDER[index+1]);});
 $("#search").addEventListener("input",render);$("#type-filter").addEventListener("change",render);
-renderRegionTiles();updateProgress();
+prepareRegionImages();renderRegionTiles();updateProgress();
