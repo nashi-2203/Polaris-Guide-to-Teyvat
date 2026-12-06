@@ -48,7 +48,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Albedo_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "The Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. Created by the alchemist Rhinedottir, Albedo studies life, alchemy, and the mysteries of his own origin while quietly protecting Mondstadt."
+    }
   },
   "alhaitham": {
     "name": "Alhaitham",
@@ -194,7 +197,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Arlecchino_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "Known as The Knave, Arlecchino is the Fourth of the Fatui Harbingers and the director of the House of the Hearth. She leads the orphanage with a strict code, shaping its children into agents while maintaining her own complicated sense of duty and family."
+    }
   },
   "barbara": {
     "name": "Barbara",
@@ -488,7 +494,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Citlali_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Natlan",
+      "summary": "A senior shaman of the Masters of the Night-Wind, Citlali is known for her knowledge of Natlan's spiritual traditions and her formidable abilities. Her story explores her long life, her role in the tribe, and her bond with Ororon."
+    }
   },
   "clorinde": {
     "name": "Clorinde",
@@ -512,7 +521,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Clorinde_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "Fontaine's celebrated Champion Duelist, Clorinde carries out formal duels on behalf of justice. Her past with Navia and the events surrounding the Spina di Rosula inform her sense of duty and personal loyalty."
+    }
   },
   "collei": {
     "name": "Collei",
@@ -563,7 +575,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Xiangling_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Nod-Krai",
+      "summary": "Known as the Damselette, Columbina was formerly the Third of the Fatui Harbingers. Her story in Nod-Krai reveals a connection to the region's unusual lunar forces; details beyond what released quests and character materials confirm are deliberately left open."
+    }
   },
   "cyno": {
     "name": "Cyno",
@@ -587,7 +602,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Cyno_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Sumeru",
+      "summary": "The General Mahamatra of the Akademiya, Cyno enforces the rules governing researchers and investigates serious violations. His story connects him to the desert, the ancient Hermanubis legacy, and his close friends Tighnari and Collei."
+    }
   },
   "dahlia": {
     "name": "Dahlia",
@@ -638,7 +656,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Dehya_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Sumeru",
+      "summary": "A renowned Eremite mercenary known as the Flame-Mane. Dehya works with the Eremites but follows her own principles, and her service as Dunyarzad's bodyguard places her at the center of Sumeru's struggle against the Akademiya's scheme."
+    }
   },
   "diluc": {
     "name": "Diluc",
@@ -743,7 +764,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Durin_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "A dragon-like being connected to the alchemical work of Rhinedottir and the history of Dragonspine. Durin's story explores the difference between how he was created and how he is understood by the people of Mondstadt, with important details revealed through later events."
+    }
   },
   "emilie": {
     "name": "Emilie",
@@ -875,7 +899,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Fischl_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "An investigator of the Adventurers' Guild who presents herself as the Prinzessin der Verurteilung. Her real name is Amy, and her loyal raven companion Oz helps make her dramatic persona effective in the field."
+    }
   },
   "flins": {
     "name": "Flins",
@@ -953,7 +980,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Furina_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "A celebrated performer who spent centuries playing the public role of Fontaine's Hydro Archon as part of Focalors' plan to avert the prophecy. After the truth is revealed, Furina begins building a life of her own while remaining deeply connected to Fontaine's theater and people."
+    }
   },
   "gaming": {
     "name": "Gaming",
@@ -1004,7 +1034,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Ganyu_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Liyue",
+      "summary": "A half-qilin who serves as secretary to the Liyue Qixing. Having lived for thousands of years and fought in the Archon War, Ganyu balances her adeptal heritage with her commitment to the people and everyday work of Liyue Harbor."
+    }
   },
   "gorou": {
     "name": "Gorou",
@@ -1258,7 +1291,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Kaeya_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "The Cavalry Captain of the Knights of Favonius and an adopted son of the Ragnvindr household. Kaeya's origins are tied to Khaenri'ah and the Alberich clan, leaving him with a complicated relationship between his homeland, his father, and Mondstadt."
+    }
   },
   "kamisato-ayaka": {
     "name": "Kamisato Ayaka",
@@ -1417,7 +1453,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Kinich_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Natlan",
+      "summary": "A saurian hunter associated with the Scions of the Canopy. Kinich takes dangerous commissions with a practical, businesslike attitude, accompanied by Ajaw, an ancient entity whose loud demands contrast with Kinich's reserved manner."
+    }
   },
   "kirara": {
     "name": "Kirara",
@@ -1468,7 +1507,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Klee_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "The Knights of Favonius' Spark Knight, known for her enthusiasm for explosives and frequent accidental destruction. Klee is the daughter of the adventurer Alice and is cared for by the Knights, especially Acting Grand Master Jean."
+    }
   },
   "kujou-sara": {
     "name": "Kujou Sara",
@@ -1682,7 +1724,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Linette_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "A reserved magician's assistant who performs alongside her brother Lyney. The twins were raised in the House of the Hearth and trained under its leadership, and Lynette's quiet manner hides sharp instincts and a strong commitment to her chosen family."
+    }
   },
   "lyney": {
     "name": "Lyney",
@@ -1706,7 +1751,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Liney_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "A famous Fontaine magician who performs with his sister Lynette. The siblings were raised in the House of the Hearth and work within its network, balancing their public stage careers with the secret duties and loyalties that shaped their childhood."
+    }
   },
   "mavuika": {
     "name": "Mavuika",
@@ -1730,7 +1778,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Mavuika_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Natlan",
+      "summary": "The Pyro Archon who led Natlan through its long struggle against the Abyss. Mavuika's plan required an extraordinary sacrifice and a long period of preparation, and her story centers on leadership, collective courage, and the future of her nation."
+    }
   },
   "mika": {
     "name": "Mika",
@@ -1849,7 +1900,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Nahida_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Sumeru",
+      "summary": "The Dendro Archon known as Lesser Lord Kusanali, born from a branch of Irminsul after Greater Lord Rukkhadevata's sacrifice. Imprisoned and isolated by the Akademiya for much of her life, Nahida eventually helps free Sumeru and takes an active role in guiding its people."
+    }
   },
   "navia": {
     "name": "Navia",
@@ -1873,7 +1927,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Navia_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "The president of the Spina di Rosula, an organization based in Poisson that supports Fontaine's people. Navia inherited the group's leadership after her father Callas' death and works to protect her community while uncovering the truth behind the events that shaped her family."
+    }
   },
   "nefer": {
     "name": "Nefer",
@@ -1924,7 +1981,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Neuvillette_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "The Iudex of Fontaine and Chief Justice of the Court of Fontaine. Neuvillette is the Hydro Dragon Sovereign, and the Fontaine Archon Quest reveals how his understanding of humanity and justice changes as he learns the truth about the nation's past."
+    }
   },
   "ningguang": {
     "name": "Ningguang",
@@ -2057,7 +2117,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Olorun_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Natlan",
+      "summary": "A young member of the Masters of the Night-Wind whose unusual outlook and connection to the spirit world set him apart. His story brings him into contact with the Fatui Captain and explores his loyalty to his tribe and the people who raised him."
+    }
   },
   "prune": {
     "name": "Prune",
@@ -2122,7 +2185,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Shougun_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Inazuma",
+      "summary": "The public ruler of Inazuma is a puppet created by the Electro Archon, Ei, who withdrew into the Plane of Euthymia to pursue eternity. The Raiden Shogun and Ei are distinct aspects of Inazuma's rule, and the Traveler's journey reveals the grief and choices behind the Vision Hunt Decree."
+    }
   },
   "razor": {
     "name": "Razor",
@@ -2376,7 +2442,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_SkirkNew_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Other",
+      "summary": "A mysterious warrior from the Abyss who trained Tartaglia after he fell into its depths. She is a disciple of Surtalogi, one of the Five Sinners of Khaenri'ah, and her appearances reveal only fragments of the wider forces operating beyond Teyvat."
+    }
   },
   "sucrose": {
     "name": "Sucrose",
@@ -2427,7 +2496,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Tartaglia_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Snezhnaya",
+      "summary": "The Eleventh of the Fatui Harbingers, also known as Childe. Born Ajax, he fell into the Abyss as a child and was trained by Skirk; he now combines a love of combat with loyalty to his family and his duties to the Fatui."
+    }
   },
   "thoma": {
     "name": "Thoma",
@@ -2478,7 +2550,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Tighnari_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Sumeru",
+      "summary": "A forest ranger and the chief Forest Watcher of Avidya Forest. Tighnari is a knowledgeable botanist who protects the rainforest and trains new rangers, including Collei, while maintaining close friendships with Cyno and the people of Gandharva Ville."
+    }
   },
   "varesa": {
     "name": "Varesa",
@@ -2530,7 +2605,10 @@ window.POLARIS_CHARACTER_DATA = {
     "rarity": null,
     "portrait": "https://enka.network/ui/UI_AvatarIcon_Varka.png",
     "talents": [],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "The Grand Master of the Knights of Favonius and Knight of Boreas. Varka leads the expedition away from Mondstadt, and his reputation as the nation's strongest knight is balanced by his informal manner and deep trust in his fellow knights."
+    }
   },
   "venti": {
     "name": "Venti",
@@ -2554,7 +2632,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Venti_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Mondstadt",
+      "summary": "A wandering bard who is in truth Barbatos, the Anemo Archon. Venti is a wind spirit who helped liberate Mondstadt long ago, but he prefers to let the people govern themselves and rarely acts as a conventional ruler."
+    }
   },
   "vesna": {
     "name": "Vesna",
@@ -2606,7 +2687,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Wanderer_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Sumeru",
+      "summary": "A puppet created by Ei before the Raiden Shogun, later known as Scaramouche and the Balladeer, the Sixth of the Fatui Harbingers. After confronting his past and changing the record of his existence in Irminsul, he continues under a new identity as the Wanderer."
+    }
   },
   "wriothesley": {
     "name": "Wriothesley",
@@ -2630,7 +2714,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Wriothesley_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Fontaine",
+      "summary": "The Duke and administrator of the Fortress of Meropide, Fontaine's underwater prison. Wriothesley maintains order among its residents through practical leadership and a firm sense of responsibility, while keeping his own past largely private."
+    }
   },
   "xiangling": {
     "name": "Xiangling",
@@ -2708,7 +2795,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Xiao_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Liyue",
+      "summary": "The last known active member of the five foremost Yakshas who served Morax during the Archon War. Known as the Conqueror of Demons, Xiao continues to protect Liyue from lingering evil while enduring the karmic burden left by centuries of battle."
+    }
   },
   "xilonen": {
     "name": "Xilonen",
@@ -2813,7 +2903,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Yae_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Inazuma",
+      "summary": "The Guuji of the Grand Narukami Shrine and a kitsune with a long history in Inazuma. She is also the editor-in-chief of Yae Publishing House, and her wit and influence often place her close to the center of the nation's political and spiritual events."
+    }
   },
   "yanfei": {
     "name": "Yanfei",
@@ -2999,7 +3092,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_Zhongli_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Playable · Liyue",
+      "summary": "A consultant at Wangsheng Funeral Parlor who is actually Morax, the Geo Archon and one of the oldest living gods. Having relinquished his rule over Liyue, Zhongli observes the nation as a mortal while preserving its contracts, traditions, and history."
+    }
   },
   "zibai": {
     "name": "Zibai",
@@ -3037,7 +3133,10 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_PlayerWind_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Traveler · Otherworld",
+      "summary": "One of two twins who traveled between worlds before being separated by an unknown god upon arriving in Teyvat. The Traveler searches for their lost sibling while uncovering the history of the nations and the deeper truth behind the world."
+    }
   },
   "traveler-lumine": {
     "name": "Lumine",
@@ -3061,6 +3160,9 @@ window.POLARIS_CHARACTER_DATA = {
         "icon": "https://enka.network/ui/Skill_E_PlayerWind_01.png"
       }
     ],
-    "lore": null
+    "lore": {
+      "status": "Traveler · Otherworld",
+      "summary": "One of two twins who traveled between worlds before being separated by an unknown god upon arriving in Teyvat. The Traveler searches for their lost sibling while uncovering the history of the nations and the deeper truth behind the world."
+    }
   }
 };
