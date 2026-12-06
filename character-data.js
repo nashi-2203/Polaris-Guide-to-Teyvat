@@ -54,11 +54,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Alhaitham",
     "region": "Sumeru",
     "token": "Alhaitham",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Alhaitham.png",
-    "talents": [],
+    "element": "Dendro",
+    "weaponType": "Sword",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Alhatham.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_01.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Alhatham_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Alhatham_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Sumeru",
       "summary": "The Akademiya's Scribe and a highly independent scholar. He values evidence and personal freedom over status, became central to the plan that freed Sumeru from the Akademiya's control of Nahida, and later continues his work while avoiding unnecessary public responsibility."
@@ -109,11 +122,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Amber",
     "region": "Mondstadt",
     "token": "Amber",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Amber.png",
-    "talents": [],
+    "element": "Pyro",
+    "weaponType": "Bow",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Ambor.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_02.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Ambor_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Ambor.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "The only remaining Outrider of the Knights of Favonius. Cheerful, dependable, and skilled at gliding, she helps the Traveler on arrival in Mondstadt and remains one of the city's most active field knights. Her grandfather's disappearance and the decline of the Outrider corps shape her personal history."
@@ -201,11 +227,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Baizhu",
     "region": "Liyue",
     "token": "Baizhu",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Baizhu.png",
-    "talents": [],
+    "element": "Dendro",
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Baizhuer.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_Catalyst_MD.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Baizhuer_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Baizhuer_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Liyue",
       "summary": "The owner and physician of Bubu Pharmacy, known for his expertise in medicine and his talking snake companion Changsheng. Baizhu searches for a way to overcome his fragile health and the limits of mortality, while his Story Quest reveals the cost and history of the contract that binds him to Changsheng."
@@ -1147,11 +1186,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Jean",
     "region": "Mondstadt",
     "token": "Jean",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Jean.png",
-    "talents": [],
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Qin.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_01.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Qin_02.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Qin_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "The Acting Grand Master of the Knights of Favonius and a descendant of the Gunnhildr Clan. She shoulders much of Mondstadt's daily administration while striving to protect its freedom. Her stories reveal the cost of her work ethic and the support she receives from family, friends, and fellow knights."
@@ -1371,11 +1423,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Kirara",
     "region": "Inazuma",
     "token": "Kirara",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Kirara.png",
-    "talents": [],
+    "element": "Dendro",
+    "weaponType": "Sword",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Momoka.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_01.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Momoka_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Momoka_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Inazuma",
       "summary": "A nekomata who works as a courier for the Komaniya Express. She enjoys human society and has adapted her supernatural abilities to the demands of delivery work. Her stories explore her youkai nature, her curiosity about the human world, and the importance of the connections she makes."
@@ -1409,11 +1474,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Kujou Sara",
     "region": "Inazuma",
     "token": "KujouSara",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_KujouSara.png",
-    "talents": [],
+    "element": "Electro",
+    "weaponType": "Bow",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Sara.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_02.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Sara_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Sara_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Inazuma",
       "summary": "A tengu and adopted member of the Kujou Clan who serves as a general of the Tenryou Commission. Fiercely loyal to the Raiden Shogun, she enforced the Vision Hunt Decree before learning the truth behind the decree's manipulation. Her duty and personal convictions remain in tension."
@@ -1450,11 +1528,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Lan Yan",
     "region": "Liyue",
     "token": "LanYan",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_LanYan.png",
-    "talents": [],
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Lanyan.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_Catalyst_MD.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Lanyan_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Lanyan_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Liyue",
       "summary": "A skilled artisan and rattan-weaving craftswoman from the Chenyu Vale area. Her work is rooted in local craft traditions and her connection to the people and landscapes of Liyue. Her character profile supplies the confirmed details of her background and profession."
@@ -1573,22 +1664,48 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Lynette",
     "region": "Fontaine",
     "token": "Lynette",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Lynette.png",
-    "talents": [],
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Linette.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_01.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Linette_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Linette_01.png"
+      }
+    ],
     "lore": null
   },
   "lyney": {
     "name": "Lyney",
     "region": "Fontaine",
     "token": "Lyney",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Lyney.png",
-    "talents": [],
+    "element": "Pyro",
+    "weaponType": "Bow",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Liney.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_02.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Liney_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Liney_01.png"
+      }
+    ],
     "lore": null
   },
   "mavuika": {
@@ -1881,11 +1998,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Noelle",
     "region": "Mondstadt",
     "token": "Noelle",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Noelle.png",
-    "talents": [],
+    "element": "Geo",
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Noel.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_04.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Noel_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Noel_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Mondstadt",
       "summary": "A maid of the Knights of Favonius who trains tirelessly in the hope of becoming a knight. Her strength and kindness make her indispensable, but her eagerness to help can lead her to take on too much. Her Hangout Events explore her confidence, boundaries, and what it means to earn the title she seeks."
@@ -2650,11 +2780,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Yanfei",
     "region": "Liyue",
     "token": "Yanfei",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_Yanfei.png",
-    "talents": [],
+    "element": "Pyro",
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Feiyan.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_Catalyst_MD.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Feiyan_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Feiyan_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Liyue",
       "summary": "A legal adviser in Liyue and the daughter of an illuminated beast and a human. She interprets contracts and laws for clients while avoiding formal positions in the Qixing. Her stories explore her adeptal heritage, her father's travels, and her commitment to fair legal advice."
@@ -2745,11 +2888,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Yumemizuki Mizuki",
     "region": "Inazuma",
     "token": "YumemizukiMizuki",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_YumemizukiMizuki.png",
-    "talents": [],
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Mizuki.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_Catalyst_MD.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Mizuki_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Mizuki_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Inazuma",
       "summary": "A baku and psychological counselor associated with Aisa Bathhouse. Her work combines traditional spiritual knowledge with attentive care for people's emotional struggles. Her profile and story material establish her friendship with Yae Miko and her place in Inazuma's youkai community."
@@ -2759,11 +2915,24 @@ window.POLARIS_CHARACTER_DATA = {
     "name": "Yun Jin",
     "region": "Liyue",
     "token": "YunJin",
-    "element": null,
-    "weaponType": null,
-    "rarity": null,
-    "portrait": "https://enka.network/ui/UI_AvatarIcon_YunJin.png",
-    "talents": [],
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "portrait": "https://enka.network/ui/UI_AvatarIcon_Side_Yunjin.png",
+    "talents": [
+      {
+        "type": "Normal Attack",
+        "icon": "https://enka.network/ui/Skill_A_03.png"
+      },
+      {
+        "type": "Elemental Skill",
+        "icon": "https://enka.network/ui/Skill_S_Yunjin_01.png"
+      },
+      {
+        "type": "Elemental Burst",
+        "icon": "https://enka.network/ui/Skill_E_Yunjin_01.png"
+      }
+    ],
     "lore": {
       "status": "Playable · Liyue",
       "summary": "The director and star performer of the Yun-Han Opera Troupe. She is a master of traditional Liyue opera and also writes plays. Her stories explore the tension between public expectations, artistic freedom, and her desire to preserve and renew the art form."
