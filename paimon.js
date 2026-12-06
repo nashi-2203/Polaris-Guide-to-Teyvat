@@ -163,7 +163,7 @@ BEHAVIOR
   }
 
   async function requestModel(model, messages) {
-    if (!API_URL) throw new Error("Paimon's official Qwen connection is not configured yet. The secure server endpoint still needs to be connected.");
+    if (!API_URL) throw new Error("Paimon's Gemini endpoint is not configured. The Cloudflare Pages API route /api/paimon is unavailable.");
     const response = await fetch(API_URL, {
       method: "POST",
       mode: "cors",
@@ -204,9 +204,9 @@ BEHAVIOR
     try {
       return await requestModel(PRIMARY_MODEL, messages);
     } catch (error) {
-      if (error.status === 429) throw new Error("Qwen is currently rate-limited. Please wait a moment and try again.");
-      if (error.status === 401 || error.status === 403) throw new Error("The secure Qwen connection rejected the request. The server's API key or region configuration needs checking.");
-      if (error instanceof TypeError) throw new Error("Paimon couldn't reach the Qwen server. Check your connection or try again later.");
+      if (error.status === 429) throw new Error("Gemini is currently rate-limited. Please wait a moment and try again.");
+      if (error.status === 401 || error.status === 403) throw new Error("Gemini rejected the request. Check the GEMINI_API_KEY secret in the Cloudflare Pages project.");
+      if (error instanceof TypeError) throw new Error("Paimon couldn't reach the Gemini endpoint. Check your connection or try again later.");
       throw error;
     }
   }
