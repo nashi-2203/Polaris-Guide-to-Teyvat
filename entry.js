@@ -374,6 +374,56 @@
 {title:"A miner's son",body:"Valeriy was born to a mining family and later attended the Royal Military Academy. His background and military service shaped his practical outlook and his understanding of the people who work in Snezhnaya's industrial regions."},
 {title:"The bond with Mitya",body:"Valeriy's duty to protect Mitya becomes personal through their shared experiences and the investigations of Version 7.2. Their different temperaments create a useful balance: Mitya pursues ideas and discoveries, while Valeriy focuses on security and practical consequences."}
 ],
+"Alyosha":[
+{title:"A hunter of Snezhnaya",body:"Alyosha is a hunter from Snezhnaya whose work is connected to the northern wilderness and the communities that survive beyond the major cities. His released character material introduces his skills and the people important to his life."},
+{title:"The northern frontier",body:"Alyosha's appearances place him within the wider story of Snezhnaya and the threats affecting its remote territories. His relationships with Rokot and Tugarin are part of the character information disclosed in his profile and story scenes."},
+{title:"Current confirmed record",body:"The game has established Alyosha's occupation, homeland, and the relationships shown in released material. Further claims about his past or future are not added until supported by in-game text."}
+],
+"Dahlia":[
+{title:"Deacon of the Church of Favonius",body:"Dahlia is a deacon of the Church of Favonius and a servant of Barbatos. His duties connect him to the religious life of Mondstadt and to the Church's role in the city's history."},
+{title:"The Herald of Barbatos",body:"Dahlia's released profile identifies him with the title Herald of Barbatos. His story material establishes his position in the Church and the way he approaches his duties, while leaving some personal details less fully explored than those of older Mondstadt characters."},
+{title:"Confirmed information",body:"This dossier is limited to the profile and story information released in game. Details about his private history and future role remain open unless a quest or character story explicitly reveals them."}
+],
+"Durin":[
+{title:"The artificial dragon",body:"Durin was an artificial dragon created by the alchemist Rhinedottir, also known as Gold. He came to Mondstadt from the direction of Dragonspine and fought Dvalin, leaving poison in the dragon's body. Durin's remains became part of Dragonspine's history."},
+{title:"The chalk prince and the shadow",body:"Albedo's story connects Durin to the same alchemical work that created him. The Dragonspine events reveal that Durin's perspective and memories were not simply those of a mindless monster. The distinction between his intentions and the harm caused by his power is important to the story."},
+{title:"The return and new life",body:"Later released story material revisits Durin and the question of whether an artificial lifeform can be given a new existence. His connection to Albedo, Rhinedottir, and the people of Mondstadt continues to develop, and the full implications of Gold's creations remain part of the wider lore."}
+],
+"Lohen":[
+{title:"A veteran of the Knights of Favonius",body:"Lohen is a member of Mondstadt's Fifth Company and a veteran whose service includes an expedition to Nod-Krai. His experience gives him a place in the Knights' wider northern operations."},
+{title:"The Fifth Company",body:"Lohen's released profile and appearances establish his military role and his relationships with fellow members of the Knights. His history is connected to the institution's work beyond Mondstadt and to the dangers faced by the expeditionary forces."},
+{title:"Current record",body:"The available in-game information confirms Lohen's service, expedition experience, and place within the Knights. Details not disclosed in his profile or quest appearances are left unspecified."}
+],
+"Nicole":[
+{title:"N of the Hexenzirkel",body:"Nicole Reeyn is N, one of the witches of the Hexenzirkel. She is associated with memory and communication, and her nature connects her to beings and events far older than modern Mondstadt. Her presence in the story is often indirect, guiding people through messages and revelations."},
+{title:"The Memory-Witch",body:"Nicole's released lore identifies her as a Memory-Witch and connects her to the history of the Hexenzirkel. Her origins and the nature of her existence are tied to the ancient history of Teyvat and to the survival of beings from earlier eras."},
+{title:"The witches and the fate of Teyvat",body:"Nicole's role among the Hexenzirkel places her in a network of powerful women who have observed and influenced events across the world. Her statements help frame the larger story, but not every mystery surrounding the witches or her own past has been resolved."}
+],
+"Odette":[
+{title:"A prima ballerina of Snezhnaya",body:"Odette is a Snezhnayan prima ballerina whose released profile connects her to the country's artistic institutions and to the Fatui. Her public career and private history intersect with the political world of Snezhnaya."},
+{title:"The Fatui and the past",body:"Odette's character material includes connections to figures and events from the Fatui's history, including a relationship to Rosalyne's story. These details add context to Snezhnaya's culture and the personal histories behind its political organizations."},
+{title:"Confirmed information",body:"This dossier records the details explicitly given in her released profile and appearances. Her future role and any further connection to the Fatui remain subject to what the game reveals."}
+],
+"Prune":[
+{title:"A Witch Hunter",body:"Prune is a Witch Hunter associated with Mondstadt and was raised in Nod-Krai. Her released character material connects her to Descartes and to the history of witch hunting, a subject that intersects with the Hexenzirkel and the older powers of Teyvat."},
+{title:"Nod-Krai and Mondstadt",body:"Prune's background links the northern frontier to Mondstadt's institutions and the people involved in its hidden history. Her profile establishes her upbringing and role, while the wider significance of the Witch Hunters is still being revealed."},
+{title:"Limits of the current lore",body:"Only details disclosed in released in-game material are included here. Unanswered questions about Prune's full history and the Witch Hunters are not filled with speculation."}
+],
+"Sandrone":[
+{title:"The Marionette",body:"Sandrone is the Seventh of the Eleven Fatui Harbingers, known by the title Marionette. She is associated with automata and mechanical research, and is often depicted alongside a large mechanical figure."},
+{title:"The Fatui's mechanical specialist",body:"Sandrone's released appearances establish her position among the Harbingers and her interest in machinery. Her work connects to the Fatui's broader technological ambitions, but the exact nature of her creations and personal history remain only partly known."},
+{title:"Unresolved identity",body:"The game has not yet disclosed every detail of Sandrone's origins, motives, or relationships. This entry distinguishes her confirmed Harbinger status and mechanical interests from theories about her identity or the origins of the machines associated with her."}
+],
+"Vesna":[
+{title:"Commander of the Druzhna",body:"Vesna is a commander of the Druzhna in Snezhnaya. Her released character material connects her to Vila and to the people and institutions responsible for maintaining order in the northern nation."},
+{title:"Service and personal ties",body:"Vesna's role in the Snezhnayan story is established through her command responsibilities and her relationships. Her actions during the events of Version 7.1 add context to the nation's political and military structures."},
+{title:"Confirmed record",body:"The current dossier uses only the information disclosed in the character profile and released story appearances. Further details about her past and future remain to be established in game."}
+],
+"Vodyanitsa":[
+{title:"A Snezhnayan character",body:"Vodyanitsa is a character introduced in Version 7.1 and associated with Snezhnaya's developing story. Her official profile and quest appearances establish her identity and role in the events of the northern nation."},
+{title:"The current story",body:"Her appearances take place amid the growing conflict and the revelations surrounding Snezhnaya. The information released in game provides the basis for her current profile, while her wider personal history remains limited."},
+{title:"What is not yet known",body:"This entry deliberately avoids inventing a complete biography where the game has not supplied one. Any future character stories or quests can be added as official details become available."}
+],
 "Albedo":[
 {title:"Identity and origins",body:"Albedo is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius. He was created through the art of Khemia by the alchemist Rhinedottir, also known as Gold, and is regarded as a synthetic human. He arrived in Mondstadt under the care of the adventurer Alice and was entrusted to the care of her friend, the alchemist known as the Great Scribe."},
 {title:"Khemia, Gold and the Cataclysm",body:"Albedo's origins connect him to the forbidden art of creating life and to the catastrophe in Khaenri'ah five hundred years ago. Rhinedottir created him and later left him with a letter and a task: to travel with his master's master, find the truth of the world, and discover the meaning of his own existence. His relationship to Durin and other creations of Gold remains important to the history of Dragonspine and Mondstadt."},
