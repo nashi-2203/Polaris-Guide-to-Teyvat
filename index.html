@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="A story-first journey through Teyvat, with quest order, prerequisites, and spoiler-aware guidance.">
+  <title>Polaris Guide to Teyvat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Polaris Guide home"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a>
+    <nav><a href="#journey">Journey</a><a href="#how-to">How to use</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> A STORY-FIRST TRAVEL COMPANION</div>
+      <h1>Every story has<br><em>its place in Teyvat.</em></h1>
+      <p class="hero-copy">A carefully ordered journey through the world of Genshin Impact — so no important story, character moment, or hidden prerequisite gets left behind.</p>
+      <a class="primary-link" href="#journey">Begin the journey <span>↘</span></a>
+      <div class="hero-note"><span class="orbit">✧</span> Made for travelers who want the whole story, in context.</div>
+    </section>
+
+    <section class="status-strip" aria-label="Guide features">
+      <div><strong>01</strong><span>Chronological order</span></div>
+      <div><strong>02</strong><span>Quest prerequisites</span></div>
+      <div><strong>03</strong><span>Missable context</span></div>
+      <div><strong>04</strong><span>Personal progress</span></div>
+    </section>
+
+    <section id="journey" class="journey-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TRAVELER'S RECORD</div><h2>The journey through Teyvat</h2><p>Follow the recommended story order, one step at a time.</p></div>
+        <div class="progress-card"><div class="progress-top"><span>Your progress</span><strong id="progress-label">0%</strong></div><div class="progress-track"><span id="progress-fill"></span></div><small id="progress-count">0 of 0 steps completed</small></div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search quests, characters, or regions..." autocomplete="off"></label>
+        <select id="region-filter" aria-label="Filter by region"><option value="all">All regions</option></select>
+        <select id="type-filter" aria-label="Filter by quest type"><option value="all">All quest types</option><option>Archon Quest</option><option>Interlude</option><option>Story Quest</option><option>World Quest</option><option>Hidden Quest</option><option>Daily / Unlock</option></select>
+      </div>
+      <div id="next-gate" class="gate-card"><div class="gate-icon">✧</div><div><small>NEXT STORY GATE</small><h3>Preparing the first steps…</h3><p>The guide will show what to complete before moving on.</p></div></div>
+      <div id="timeline" class="timeline" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>No matching quests. Try another search or filter.</p>
+    </section>
+
+    <section id="how-to" class="how-section">
+      <div class="eyebrow">A NOTE BEFORE YOU TRAVEL</div><h2>Follow the story, not just the markers.</h2>
+      <div class="how-grid">
+        <article><span>✦</span><h3>Read the context</h3><p>Each entry explains why a quest belongs here and what story it connects to.</p></article>
+        <article><span>⌁</span><h3>Respect prerequisites</h3><p>Some quests unlock after character stories, reputation tasks, daily commissions, or hidden world events.</p></article>
+        <article><span>◷</span><h3>Take your time</h3><p>Mark completed steps on this device. Your progress stays in this browser.</p></article>
+      </div>
+      <p class="disclaimer">This is an independent fan-made guide and is not affiliated with HoYoverse. Quest order and unlock requirements will be checked against in-game information and reliable references.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
