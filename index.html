@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261206-glass1">
+  <link rel="stylesheet" href="styles.css?v=20261206-regions1">
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
@@ -22,7 +22,7 @@
       <div class="eyebrow"><span></span> A STORY-FIRST TRAVEL COMPANION</div>
       <h1>Every story has<br><em>its place in Teyvat.</em></h1>
       <p class="hero-copy">A carefully ordered journey through the world of Genshin Impact — so no important story, character moment, or hidden prerequisite gets left behind.</p>
-      <a class="primary-link" href="#journey">Begin the journey <span>↘</span></a>
+      <a class="primary-link" href="#regions">Explore the regions <span>↘</span></a>
       <div class="hero-note"><span class="orbit">✧</span> Made for travelers who want the whole story, in context.</div>
     </section>
 
@@ -33,9 +33,15 @@
       <div><strong>04</strong><span>Personal progress</span></div>
     </section>
 
-    <section id="journey" class="journey-section">
+
+    <section id="region-hub" class="region-hub">
+      <div class="hub-heading"><div><div class="eyebrow">CHOOSE YOUR DESTINATION</div><h2>The journey begins here.</h2><p>Select a nation to open its story route. The regions follow the Traveler's recommended journey.</p></div></div>
+      <div id="region-grid" class="region-grid" aria-label="Teyvat regions"></div>
+    </section>
+
+    <section id="journey" class="journey-section" hidden>
       <div class="section-heading">
-        <div><div class="eyebrow">THE TRAVELER'S RECORD</div><h2>The journey through Teyvat</h2><p>Follow the recommended story order, one step at a time.</p></div>
+        <div class="journey-heading-copy"><button id="back-to-regions" class="back-link" type="button">← All regions</button><div class="eyebrow">THE TRAVELER'S RECORD</div><h2 id="journey-title">Region</h2><p id="journey-description">Follow the recommended story order, one step at a time.</p></div>
         <div class="progress-card"><div class="progress-top"><span>Your progress</span><strong id="progress-label">0%</strong></div><div class="progress-track"><span id="progress-fill"></span></div><small id="progress-count">0 of 0 steps completed</small></div>
       </div>
       <div class="toolbar">
@@ -45,7 +51,7 @@
       </div>
       <div id="next-gate" class="gate-card"><div class="gate-icon">✧</div><div><small>NEXT STORY GATE</small><h3>Preparing the first steps…</h3><p>The guide will show what to complete before moving on.</p></div></div>
       <div id="timeline" class="timeline" aria-live="polite"></div>
-      <p id="empty-state" class="empty-state" hidden>No matching quests. Try another search or filter.</p>
+      <p id="empty-state" class="empty-state" hidden>No matching quests. Try another search or filter.</p>\n      <div class="next-region-wrap"><button id="next-region" class="next-region-button" type="button">Proceed to next region →</button></div>
     </section>
 
     <section id="how-to" class="how-section">
@@ -59,6 +65,6 @@
     </section>
   </main>
   <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>POLARIS <small>GUIDE TO TEYVAT</small></span></a><span>May the stars guide your journey.</span></footer>
-  <script src="app.js?v=20261206-2"></script>
+  <script src="app.js?v=20261206-regions1"></script>
 </body>
 </html>
