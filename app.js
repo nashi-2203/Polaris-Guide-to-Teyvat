@@ -308,6 +308,89 @@ const $ = selector => document.querySelector(selector);
 const STORAGE_PROGRESS = "polaris-teyvat-completed";
 const STORAGE_THEME = "polaris-teyvat-theme";
 const completed = new Set(JSON.parse(localStorage.getItem(STORAGE_PROGRESS) || "[]"));
+
+const STORAGE_STEP_PROGRESS = "polaris-teyvat-step-progress";
+const stepProgress = new Set(JSON.parse(localStorage.getItem(STORAGE_STEP_PROGRESS) || "[]"));
+const QUEST_STEP_GUIDES = {
+ "tatara-tales":[
+  "At Kujou Encampment, speak with Toranosuke and Miyuki about the situation at Tatarasuna.",
+  "Find Xavier at the marked location near the Mikage Furnace.",
+  "Inspect the three marked rifts around the Mikage Furnace. Resolve the local obstacle at each site, then report back to Xavier.",
+  "Obtain the Kamuijima Cannon Map and activate the three cannons.",
+  "Use the cannons to destroy the marked barriers/rifts, then report back to Xavier.",
+  "Defeat the Fatui who confront you and speak with Xavier.",
+  "Approach the Mikage Furnace and photograph the storage device when prompted.",
+  "Return to Xavier and submit the photograph. The next stage, Priority Investigation, becomes available after the daily reset."
+ ],
+ "aranyaka":[
+  "Find Rana being attacked by monsters in Avidya Forest and defeat the attackers.",
+  "Follow Rana and clear the first Withering Zone: summon a Dendrograna, destroy the Withering Branches, defeat the enemies, then destroy the Tumor of the Withering.",
+  "Travel with Rana to Vimara Village and speak with the people she introduces.",
+  "Leave the village with Rana and clear the next marked Withering Zone.",
+  "Go to the Spinocrocodile area and defeat the required creatures.",
+  "Follow Rana to the camp. Collect 3 pieces of firewood nearby.",
+  "Return to Rana, light the campfire with Pyro, and continue the conversation.",
+  "Rest or adjust the in-game clock to the following morning when the quest asks you to.",
+  "Return to Vimara Village, then follow the quest marker into the cave to look for Iotham.",
+  "Defeat the Fatui inside the cave and proceed deeper.",
+  "Attempt to clear the Withering Zone in the cave, then return to Vimara Village and escort Iotham.",
+  "Follow the strange traces to Rana and interact with the scene to finish Part I."
+ ],
+ "ancient-colors":[
+  "Find Mamere near the Statue of The Seven in Elynas and rescue her from the Eremites.",
+  "Follow Mamere and dive through the underwater route into Merusea Village.",
+  "Speak with Mamere and visit her house.",
+  "Examine the sparkling points around the house until the scene advances.",
+  "Follow the quest marker to the first ore site and use the nearby Prisms of Eremite to resonate with the ore.",
+  "Travel to the next marked ore site and repeat the prism-resonance puzzle.",
+  "Return to Mamere's house and watch the scene.",
+  "Defeat the Eremites who arrive, then continue following Mamere's directions."
+ ],
+ "the-moon-bathed-deep":[
+  "Speak with Tsuyuko near Sangonomiya Shrine on Watatsumi Island.",
+  "Visit the locations of the Eye, Fang, Fin, and Tail seals as marked by the quest.",
+  "At each shrine, read the stone tablet and complete its specific puzzle or combat objective.",
+  "Return to Tsuyuko after all four shrine seals have been dealt with.",
+  "Follow the marker to the entrance to Enkanomiya and complete the final interaction."
+ ],
+ "sacred-sakura-cleansing-ritual":[
+  "In Konda Village, speak with the mysterious shrine maiden near the fox statue.",
+  "Use the Ward on the small kitsune statue and investigate the barrier clue.",
+  "Question villagers in Konda and collect the three pieces of evidence.",
+  "Obtain the Old Key, open the well, and descend into the cave.",
+  "Use the Ward at the shrine and solve the 5-node pattern: set the central node to 1, then match the order shown by the glowing symbols.",
+  "Report back to the shrine maiden and continue the cleansing tasks at the marked locations.",
+  "Complete the Araumi, Chinju Forest, and Kamisato Estate barrier rituals, then return for the final cleansing at Mt. Yougou."
+ ],
+ "golden-slumber":[
+  "Speak with Bonifaz in Aaru Village to accept the desert expedition.",
+  "Follow the trail and meet the expedition members near the ruins.",
+  "Travel with the group into the ruins and follow the navigation markers.",
+  "Use the Scarlet Sand Slate's clearance mechanics when prompted to open sealed devices and doors.",
+  "Complete the ruin mechanisms and continue deeper until the group reaches the underground chambers.",
+  "Resolve the final ruin sequence and return to the surface with the expedition."
+ ],
+ "the-dirge-of-bilqis":[
+  "After meeting the unlock requirements, speak with Katheryne in Sumeru City and follow the marker to the Tanit Camps.",
+  "Meet Jeht and the Tanit tribe, then travel with Jeht toward the temple ruins.",
+  "Follow the quest markers through the ruins and solve the mechanisms that open the route forward.",
+  "Acquire the Jinni in the Magic Bottle and use its power where the quest indicates.",
+  "Continue through the temples and underground areas toward the Eternal Oasis.",
+  "Complete the final objective at the Eternal Oasis and return to the Tanit Camps when directed."
+ ],
+ "the-chasm-delvers":[
+  "Speak with Muning near the entrance to The Chasm and accept the investigation.",
+  "Meet the miners and complete the surface-side tasks to obtain access to the Underground Mines.",
+  "Activate the mechanism that removes the seal on the Chasm's entrance.",
+  "Enter the Underground Mines and follow the quest markers to investigate the strange dark mud.",
+  "Locate the missing exploration team members and activate the required teleport waypoints.",
+  "Continue through the connected sub-quests, clear the obstacles, and report your findings to the expedition team."
+ ]
+};
+function getQuestSteps(q){
+ return QUEST_STEP_GUIDES[q.id] || null;
+}
+
 const REGION_ORDER = ["Mondstadt","Liyue","Inazuma","Sumeru","Fontaine","Natlan","Nod-Krai","Snezhnaya"];
 const REGION_INFO = {
 "Mondstadt":{subtitle:"The City of Freedom",description:"A land of open winds, rolling green fields, and songs carried across Cider Lake. Begin the Traveler's story where the journey first took root.",image:"https://1.bp.blogspot.com/-qi_FUXPHiUo/YFRHUR8ulRI/AAAAAAAAAQ4/PY0nMbE7qkQpYrTteNUpznPNNuEZHV5KACLcBGAsYHQ/w1200-h630-p-k-no-nu/2019102811522476460.jpg"},
@@ -374,6 +457,7 @@ function openRegion(region){
  render();window.scrollTo({top:$("#journey").getBoundingClientRect().top+window.scrollY-90,behavior:"smooth"});
 }
 function showRegionHub(){selectedRegion=null;$("#journey").hidden=true;$("#region-hub").hidden=false;renderRegionTiles();window.scrollTo({top:0,behavior:"smooth"});}
+
 function render(){
  if(!selectedRegion)return;
  const term=$("#search").value.trim().toLowerCase(),type=$("#type-filter").value;
@@ -382,22 +466,56 @@ function render(){
  const root=$("#timeline");root.replaceChildren();let lastChapter="";
  filtered.forEach(q=>{
   if(q.chapter!==lastChapter){const heading=document.createElement("div");heading.className="region-heading";const title=document.createElement("h3");title.textContent=q.chapter;const sub=document.createElement("span");sub.textContent=q.type;heading.append(title,sub);root.append(heading);lastChapter=q.chapter;}
-  const card=document.createElement("article");card.className="quest-card"+(completed.has(q.id)?" done":"");
+  const card=document.createElement("article");card.className="quest-card"+(completed.has(q.id)?" done":"");card.dataset.questId=q.id;
   const number=document.createElement("div");number.className="quest-number";number.textContent=String(all.indexOf(q)+1).padStart(2,"0");
   const main=document.createElement("div");main.className="quest-main";const meta=document.createElement("div");meta.className="quest-meta";
   const tag=document.createElement("span");tag.className="tag "+(q.type==="Archon Quest"?"archon":q.type==="Interlude"?"interlude":q.type==="Hidden Quest"?"hidden":"");tag.textContent=q.type;
   const chapter=document.createElement("span");chapter.className="tag";chapter.textContent=q.chapter;meta.append(tag,chapter);
-  const title=document.createElement("h4");title.className="quest-title";title.textContent=q.title;
+  const title=document.createElement("button");title.type="button";title.className="quest-title quest-expand-trigger";title.textContent=q.title;title.setAttribute("aria-expanded","false");
   const desc=document.createElement("p");desc.className="quest-desc";desc.textContent=q.desc;
   const detail=document.createElement("div");detail.className="quest-detail";const whyLabel=document.createElement("strong");whyLabel.textContent="Why here: ";
-  const why=document.createElement("span");why.textContent=q.note;const startLabel=document.createElement("strong");startLabel.textContent="How to start: ";const start=document.createElement("span");start.textContent=q.start||q.gate;const gateLabel=document.createElement("strong");gateLabel.textContent="Unlock condition: ";
-  const gate=document.createElement("span");gate.textContent=q.gate;detail.append(whyLabel,why,document.createElement("br"));if(q.start===q.gate){gateLabel.textContent="How to start / unlock: ";detail.append(gateLabel,gate);}else{detail.append(startLabel,start,document.createElement("br"),gateLabel,gate);}
+  const why=document.createElement("span");why.textContent=q.note;const startLabel=document.createElement("strong");startLabel.textContent="How to start: ";const startText=document.createElement("span");startText.textContent=q.start||q.gate;const gateLabel=document.createElement("strong");gateLabel.textContent="Unlock condition: ";
+  const gate=document.createElement("span");gate.textContent=q.gate;detail.append(whyLabel,why,document.createElement("br"));if(q.start===q.gate){gateLabel.textContent="How to start / unlock: ";detail.append(gateLabel,gate);}else{detail.append(startLabel,startText,document.createElement("br"),gateLabel,gate);}
   const source=document.createElement("a");source.className="quest-source";source.href=q.source;source.target="_blank";source.rel="noopener";source.textContent="Reference ↗";
-  main.append(meta,title,desc,detail,source);
+  const expand=document.createElement("button");expand.type="button";expand.className="quest-open-button";expand.textContent="View steps ↓";expand.setAttribute("aria-expanded","false");
+  main.append(meta,title,desc,detail,source,expand);
   const label=document.createElement("label");label.className="quest-check";const checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.checked=completed.has(q.id);
   const checkText=document.createElement("span");checkText.textContent="Completed";
   checkbox.addEventListener("change",()=>{if(checkbox.checked)completed.add(q.id);else completed.delete(q.id);localStorage.setItem(STORAGE_PROGRESS,JSON.stringify([...completed]));card.classList.toggle("done",checkbox.checked);updateProgress();renderRegionTiles();});
-  label.append(checkbox,checkText);card.append(number,main,label);root.append(card);
+  label.append(checkbox,checkText);
+  const panel=document.createElement("section");panel.className="quest-walkthrough";panel.hidden=true;panel.setAttribute("aria-label","Walkthrough for "+q.title);
+  const panelHead=document.createElement("div");panelHead.className="walkthrough-heading";const panelTitle=document.createElement("h5");panelTitle.textContent="Quest walkthrough";const panelMeta=document.createElement("span");panelMeta.className="walkthrough-count";panelHead.append(panelTitle,panelMeta);
+  const steps=getQuestSteps(q);
+  const list=document.createElement("ol");list.className="walkthrough-steps";
+  if(steps){
+   steps.forEach((step,index)=>{
+    const li=document.createElement("li");const stepLabel=document.createElement("label");stepLabel.className="walkthrough-step";
+    const stepCheck=document.createElement("input");stepCheck.type="checkbox";const stepId=q.id+"::"+index;stepCheck.checked=stepProgress.has(stepId);
+    const stepText=document.createElement("span");stepText.textContent=step;stepLabel.append(stepCheck,stepText);li.append(stepLabel);list.append(li);
+    stepCheck.addEventListener("change",()=>{
+     if(stepCheck.checked)stepProgress.add(stepId);else stepProgress.delete(stepId);
+     localStorage.setItem(STORAGE_STEP_PROGRESS,JSON.stringify([...stepProgress]));
+     const checks=[...list.querySelectorAll('input[type="checkbox"]')],done=checks.filter(x=>x.checked).length;
+     panelMeta.textContent=done+" / "+checks.length+" steps checked";
+     if(done===checks.length){completed.add(q.id);checkbox.checked=true;card.classList.add("done");}
+     else{completed.delete(q.id);checkbox.checked=false;card.classList.remove("done");}
+     localStorage.setItem(STORAGE_PROGRESS,JSON.stringify([...completed]));updateProgress();renderRegionTiles();
+    });
+   });
+   const done=steps.filter((_,index)=>stepProgress.has(q.id+"::"+index)).length;panelMeta.textContent=done+" / "+steps.length+" steps checked";
+  }else{
+   const li=document.createElement("li");li.className="walkthrough-unverified";li.textContent="Start here: "+(q.start||q.gate);list.append(li);
+   const note=document.createElement("p");note.className="walkthrough-note";note.textContent="The complete in-game objective sequence for this quest has not yet been verified for this guide. This panel will be expanded with ordered objectives and puzzle instructions in a later research pass.";panel.append(note);
+   panelMeta.textContent="Starting point available";
+  }
+  panel.append(panelHead,list);
+  if(steps){const tip=document.createElement("p");tip.className="walkthrough-note";tip.textContent="Tick each objective as you complete it. Your step progress is saved in this browser.";panel.append(tip);}
+  const toggle=()=>{
+   const open=!panel.hidden;panel.hidden=open;title.setAttribute("aria-expanded",String(!open));expand.setAttribute("aria-expanded",String(!open));expand.textContent=open?"View steps ↓":"Hide steps ↑";card.classList.toggle("expanded",!open);
+  };
+  title.addEventListener("click",toggle);expand.addEventListener("click",toggle);
+  card.addEventListener("click",event=>{if(event.target.closest("a, input, label, button"))return;toggle();});
+  card.append(number,main,label,panel);root.append(card);
  });
  $("#empty-state").hidden=filtered.length>0;
  const index=REGION_ORDER.indexOf(selectedRegion),next=$("#next-region");
