@@ -666,4 +666,68 @@ farming:{talents:["Teachings / Guide / Philosophies of Elegance — talent books
 source:{name:"Genshin Track — Kuki Shinobu Build Guide",url:"https://genshintrack.com/dashboard/guides/kuki-shinobu",updated:"30 August 2026",accessed:"6 December 2026"},
 note:"The guide presents separate healer, Hyperbloom, and Aggravate/Quicken builds. The stats above distinguish pure healing from Hyperbloom rather than mixing the two. Recommendations are community guidance, not official HoYoverse instructions."
 }
+,
+diluc:{
+name:"Diluc",recommendedLevel:80,rarity:5,element:"Pyro",weapon:"Claymore",role:"On-field Pyro DPS / Plunging Attack carry",
+overview:"Diluc is an on-field Pyro damage dealer who chains his three-part Elemental Skill between Normal Attacks. His Burst deals AoE Pyro damage and infuses his Normal, Charged, and Plunging Attacks with Pyro. He can also be played as a plunge-focused DPS with Xianyun.",
+playstyle:"Weave Normal Attacks between the three Skill slashes to avoid wasting cooldowns, then use Burst to refresh Pyro infusion. In a plunge team, use Xianyun's Burst to enable repeated empowered Plunging Attacks. Build CRIT and ATK, adding Elemental Mastery for Vaporize or Melt.",
+weapons:[
+{name:"A Thousand Blazing Suns",rank:"Best-in-slot",type:"5★ · CRIT Rate",note:"Skill or Burst use increases CRIT DMG and ATK, with stronger bonuses in Nightsoul's Blessing."},
+{name:"Beacon of the Reed Sea",rank:"5★ alternative",type:"5★ · CRIT Rate",note:"Skill hits and taking damage grant ATK bonuses; it also increases HP while the wielder is not shielded."},
+{name:"Verdict",rank:"Geo-team alternative",type:"5★ · CRIT Rate",note:"Provides ATK and gains Elemental Skill damage stacks from Crystallize or Lunar-Crystallize, making it stronger with Geo teammates."},
+{name:"Serpent Spine",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"Builds stacking damage bonuses while on-field; taking damage removes stacks, so shields help preserve them."},
+{name:"Talking Stick",rank:"Battle Pass option",type:"4★ · CRIT Rate",note:"Being affected by Pyro grants ATK, while other elemental auras can grant Elemental DMG Bonus."},
+{name:"Tidal Shadow",rank:"Craftable option",type:"4★ · ATK",note:"Being healed temporarily increases ATK, making it a useful accessible weapon with a healer."}],
+artifacts:[
+{name:"Crimson Witch of Flames",rank:"Recommended for reaction DPS · 4-piece",bonus:"2-piece: Pyro DMG Bonus +15%. 4-piece: increases Overloaded, Burning, Burgeon, Vaporize, and Melt damage; Skill use strengthens the Pyro bonus.",note:"A strong general reaction set for Vaporize and Melt Diluc."},
+{name:"Long Night's Oath",rank:"Plunge Diluc · 4-piece",bonus:"2-piece: Plunging Attack DMG +25%. 4-piece: Plunging Attacks, Charged Attacks, and Skills build stacks that increase Plunging Attack damage.",note:"Use specifically for a plunge-focused Diluc played with Xianyun."}],
+stats:{sands:"ATK% or Elemental Mastery",goblet:"Pyro DMG Bonus",circlet:"CRIT Rate or CRIT DMG",substats:"CRIT Rate, CRIT DMG, ATK%, Elemental Mastery, then Energy Recharge.",targets:"Aim for around 70–80% CRIT Rate and 160–180%+ CRIT DMG. In Vaporize or Melt teams, around 150–300 Elemental Mastery is useful. Roughly 1,800–2,000 ATK is a reasonable baseline, and Energy Recharge is usually low, up to around 130%."},
+talents:{priority:["Normal Attack","Elemental Skill","Elemental Burst"],levels:"Normal Attack and Skill are close priorities because Diluc weaves them together and both contribute heavily to his damage. Burst is secondary, though it should still be leveled.",targets:"Normal Attack 9 · Skill 9 · Burst 8."},
+constellations:[
+["C1","Increases damage dealt to enemies above half HP."],
+["C2","Taking damage grants ATK and Attack Speed stacks."],
+["C3","Increases his Elemental Skill level."],
+["C4","Correctly timed Skill attacks increase the damage of the next Skill hit, though delaying the combo can hurt rotation flow."],
+["C5","Increases his Elemental Burst level."],
+["C6","After Skill use, his next two Normal Attacks become faster and stronger without interrupting the combo."]],
+teams:[
+{name:"Diluc Melt",members:["Diluc — Main DPS","Citlali — Support","Sucrose — Support","Nicole — Support"],note:"Nicole can be replaced by Bennett; Citlali can be replaced by Rosaria. Kazuha, Kaeya, or Diona can fill the Anemo/Cryo support slots."},
+{name:"Diluc Plunge",members:["Diluc — Main DPS","Furina — Sub-DPS","Xianyun — Support","Bennett — Support"],note:"Xianyun enables repeated Plunging Attacks; the source guide also lists Citlali/Bennett plunge variants."},
+{name:"Diluc Vaporize",members:["Diluc — Main DPS","Furina — Sub-DPS","Yelan — Sub-DPS","Bennett — Support"],note:"A Hydro-heavy team for Vaporize; use a healer and enough Hydro application to maintain reactions."}],
+farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent books (Tuesday, Friday, Sunday)","Dvalin's Plume — weekly boss material","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"],ascension:["Agnidus Agate — Pyro gemstones","Everflame Seed — normal boss material","Small Lamp Grass — Mondstadt local specialty","Recruit's Insignia, Sergeant's Insignia, Lieutenant's Insignia — enemy drops"]},
+source:{name:"Genshin Track — Diluc Build Guide",url:"https://genshintrack.com/dashboard/guides/diluc",updated:"Current guide checked 6 December 2026",accessed:"6 December 2026"},
+note:"Diluc has separate standard reaction and plunge builds. Long Night's Oath is for plunge play with Xianyun, not a universal set. Recommendations are community guidance, not official HoYoverse instructions."
+},
+jean:{
+name:"Jean",recommendedLevel:80,rarity:5,element:"Anemo",weapon:"Sword",role:"ATK-scaling Anemo healer / cleanser and support",
+overview:"Jean is an ATK-scaling Anemo healer. Her Burst immediately heals the entire party and creates a field that continues healing characters inside it while damaging enemies who enter or leave. Her Skill can pull and launch smaller enemies, and her Burst restores some of its own Energy cost.",
+playstyle:"Use Skill to deal Anemo damage and generate particles, then cast Burst when the party needs healing or the team needs its field. Swirl an element with Viridescent Venerer to reduce enemy resistance. In Sunfire teams with Bennett, build Elemental Mastery instead of the usual ATK/CRIT setup.",
+weapons:[
+{name:"Freedom-Sworn",rank:"Team-buff option",type:"5★ · Elemental Mastery",note:"Triggers reaction-based Sigils that grant nearby teammates ATK and Normal, Charged, and Plunging Attack damage."},
+{name:"Primordial Jade Cutter",rank:"5★ personal damage option",type:"5★ · CRIT Rate",note:"Provides CRIT Rate, HP, and an ATK bonus based on Max HP."},
+{name:"Favonius Sword",rank:"Team Energy option",type:"4★ · Energy Recharge",note:"Generates particles on CRIT hits; build sufficient CRIT Rate to activate it reliably."},
+{name:"Amenoma Kageuchi",rank:"Craftable option",type:"4★ · ATK",note:"Skill use generates Seeds that restore Energy when Jean casts Burst."},
+{name:"Sapwood Blade",rank:"Dendro-team option",type:"4★ · Energy Recharge",note:"Can create a Leaf after Dendro-related reactions that grants Elemental Mastery to the character who collects it."},
+{name:"Sacrificial Sword",rank:"Energy and Skill option",type:"4★ · Energy Recharge",note:"Can reset Skill cooldown after a hit, giving additional damage and particles."},
+{name:"Festering Desire",rank:"Event alternative",type:"4★ · Energy Recharge",note:"Increases Skill damage and Skill CRIT Rate. It is event-limited."}],
+artifacts:[
+{name:"Viridescent Venerer",rank:"Recommended · 4-piece",bonus:"2-piece: Anemo DMG Bonus +15%. 4-piece: increases Swirl damage and reduces enemy RES to the Swirled element.",note:"The standard elemental support set for Jean."},
+{name:"Noblesse Oblige",rank:"Team ATK-buff alternative · 4-piece",bonus:"2-piece: Elemental Burst DMG +20%. 4-piece: Burst use increases all party members' ATK.",note:"Use when another teammate does not already carry Noblesse and the team benefits from ATK."}],
+stats:{sands:"ATK% or Energy Recharge (Elemental Mastery in Sunfire)",goblet:"Anemo DMG Bonus (Elemental Mastery in Sunfire)",circlet:"CRIT Rate or CRIT DMG (Elemental Mastery in Sunfire)",substats:"ATK%, Energy Recharge, CRIT Rate, CRIT DMG; use CRIT Rate for Favonius.",targets:"Aim for around 1,800–2,000 ATK, up to about 2,200 for stronger healing. Energy Recharge can be around 200–220% as solo Anemo, or 160–180% with another Anemo teammate. With Favonius, about 40–50% CRIT Rate helps trigger the passive."},
+talents:{priority:["Elemental Burst","Elemental Skill","Normal Attack"],levels:"Burst is the first priority because it supplies her party-wide healing. Skill is second for damage and Energy generation; Normal Attack is low priority for support.",targets:"Normal Attack 1 · Skill 8 · Burst 10."},
+constellations:[
+["C1","Holding Skill for over one second increases its pull speed and damage."],
+["C2","Picking up an Elemental Particle or Orb increases party Movement Speed and Attack Speed."],
+["C3","Increases her Elemental Burst level."],
+["C4","Enemies inside her Burst field have reduced Anemo RES."],
+["C5","Increases her Elemental Skill level."],
+["C6","Characters inside her Burst field take reduced damage for a limited number of hits or duration."]],
+teams:[
+{name:"Jean hypercarry",members:["Jean — Main DPS","Furina — Sub-DPS","Faruzan — Sub-DPS","Bennett — Support"],note:"A Jean personal-damage team with Anemo support and buffs; the source guide also lists Durin/Nicole and Venti/Mona variations."},
+{name:"Jean Sunfire",members:["Jean — Support","Yelan — Sub-DPS","Furina — Sub-DPS","Bennett — Support"],note:"Jean and Bennett's overlapping Burst fields create repeated Swirl interactions; the source guide also lists a Rosaria/Chongyun variation."},
+{name:"Anemo support",members:["Wanderer — Main DPS","Faruzan — Sub-DPS","Jean — Support","Bennett — Support"],note:"A practical Anemo team that benefits from Jean's healing and Anemo utility."}],
+farming:{talents:["Teachings / Guide / Philosophies of Resistance — talent books (Tuesday, Friday, Sunday)","Dvalin's Plume — weekly boss material","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"],ascension:["Vayuda Turquoise — Anemo gemstones","Hurricane Seed — normal boss material","Dandelion Seed — Mondstadt local specialty","Damaged Mask, Stained Mask, Ominous Mask — Hilichurl drops"]},
+source:{name:"Genshin Track — Jean Build Guide",url:"https://genshintrack.com/dashboard/guides/jean",updated:"5 September 2026",accessed:"6 December 2026"},
+note:"Jean's standard healer build and Sunfire reaction build use different main stats. Sunfire uses Elemental Mastery, while general healing/support uses ATK and Energy Recharge. Recommendations are community guidance, not official HoYoverse instructions."
+}
 };
