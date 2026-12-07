@@ -5,6 +5,8 @@ const CORE_ASSETS = [
   "./builds.html",
   "./lore.html",
   "./lore-topic.html",
+  "./lore-characters.html",
+  "./lore-world-atlas.html",
   "./lore-topics.js",
   "./entry.html",
   "./build-entry.html",
