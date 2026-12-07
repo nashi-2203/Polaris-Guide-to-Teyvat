@@ -192,8 +192,7 @@ window.POLARIS_WORLD_LORE={
 ["The solar chariot","Records and artifacts refer to a solar chariot and periods when the moon and sun had a different place in the world's order. The Chasm's Lang-Gan material preserves fragments of this era."],
 ["Surviving traces","Enkanomiya, the Chasm, and northern records preserve different fragments of the Three Moons era. These accounts do not yet provide one complete, consistent timeline."],
 ["What is not confirmed","The exact identity of the civilization, its borders, political institutions, and full sequence of the moons' fate are not established. It is treated as a historical era and cultural complex rather than a confirmed unified nation."]
-]}
-
+]},
 "Dragon Sovereigns":{intro:"The ancient dragons and their Sovereigns belong to the Light Realm and ruled Teyvat before the present order. This dossier incorporates the research notes supplied for Polaris; details not yet clearly established in released in-game material are identified as provisional.",sections:[
 ["Nibelung and the old world","Nibelung is identified in ancient dragon lore as the Dragon King. The Seven Sovereigns were elemental dragon rulers who held the elemental Authorities before those powers were taken. Nibelung later returned bearing Forbidden Knowledge and led a war against the Heavenly Principles, called the Funerary War in the supplied notes."],
 ["The Sovereigns","The supplied notes identify Apep as Dendro Sovereign, Xiuhcoatl as Pyro Sovereign, Azhdaha as Geo Sovereign, Neuvillette as the reborn Hydro Sovereign, and Kapatcir the Thunderbird as the Electro Sovereign. Neuvillette regained the Hydro Authority after Focalors destroyed the Hydro Throne. These identifications should be read with care where titles or identities are still being interpreted."],
